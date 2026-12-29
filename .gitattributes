@@ -1,0 +1,2 @@
+# Preserve exact bytes for pinned source and artifact verification.
+* -text
