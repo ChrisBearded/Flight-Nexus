@@ -1,0 +1,22 @@
+# Flight Nexus public launcher candidate — v0.28.0
+
+`PublicLauncher.cs` is the actual per-user first-run GUI launcher. The production build embeds the signed-release archive's exact prep wrapper and config as .NET managed resources, together with the adapter. The outer launcher validates their frozen SHA-256 before placement and installs itself plus the public Start menu shortcut. It prompts before public installation, uses a dedicated current-user ACL-protected local data layout, never opens an existing private installation, and preserves the public profile after reopen. It does not override an existing similarly named shortcut.
+
+The first run asks the fixed version wrapper to `--prepare`, which contains the explicit Microsoft/provider prerequisite prompts. Subsequent opens use the original trusted version's bundled Python as the supervisor; no system Python command is needed. The supervisor invokes the fixed verified release wrapper and then exact bundled Python plus actual app script, with a nonce and exact child PID for health. The app's sidebar only stages and writes a digest-bound consent; normal reopen asks again before applying. PublicTransaction independently authenticates signed metadata and staged archive, extracts into a new version, protects prior profile/active pointer, and rolls back on failed health. It waits for normal child closure. No forced restart, arbitrary command, owner profile, or private repo. The original bootstrap payload must remain installed; do not prune the v0.28.0 version directory until a separately verified bootstrap migration exists.
+
+## Build and trust
+
+Use `build_launcher.ps1 -Wrapper <exact prep exe> -ExpectedSha <independently reviewed SHA256> -ConfigSha <exact config SHA256>`. Compiled candidate output is `build-local/Flight-Nexus-Setup-v0.28.0.exe`; publish only after independent final verification. The update archive remains `Flight-Nexus-v0.28.0-win64.zip` and contains the root `Flight Nexus.exe` prep wrapper. Its manifest is Ed25519-authenticated. The outer setup is **not Authenticode signed**; no certificate was established. Sign only the outer installer if a trusted certificate later becomes available, then rehash; do not append an Authenticode certificate to the inner self-extracting wrapper without updating its payload trailer reader. Users should expect Windows SmartScreen warnings for unsigned downloads; do not claim otherwise.
+
+## Verified here
+
+- Production C# source compiled with tiny inert resource fixture.
+- Separate QA-only compilation with hardcoded synthetic root, no real shortcuts or installation prompts, inert executable child: resource verification, initial pointer/profile creation, installed launcher reopen, synthetic pairing retention, one initial prepare and two supervisor launches all passed.
+- Adapter syntax compiled; existing bootstrap 5/5 tests and independent transaction fixture 14/14 passed (synthetic consent, reverify, cancel, corrupt receipt/archive, replay, data backup and rollback, lock, natural child-exit).
+- Actual full wrapper extraction and guarded hydrated actual application are tracked separately by the Windows packaging reviewer; do not equate those checks to a pristine Windows machine.
+
+## Remaining boundaries
+
+A genuinely clean Windows VM first-time dependency download/install, real network public update, code signing, and complete in-app feature testing are not established by synthetic tests. The initial launcher starts with a user-controlled installation path from Windows Known Folder, not an editable setting; it relies on normal user Windows ACLs and checks reparse points. The pid marker and lease reject stale or possibly live children, but they are not a kernel-held child lease: an abrupt supervisor death immediately after process creation and before PID publication still needs a future native suspended-child/lease handshake. The existing transaction profile backup deliberately has conservative size/file limits; a larger public profile declines the update rather than truncating. The prep wrapper checks extracted payload marker/entry files on normal reopen, not full immutable-tree SHA verification each time; signed archive verification is at installation/staging, not a same-user malware defense.
+
+QA binaries, fake fixtures, transient test roots, and build-local outputs are not source publication content. Include reviewed build sources only. No signing key, private repository, actual profile, live application, or actual provider installation was accessed by these tests.
