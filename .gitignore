@@ -1,0 +1,13 @@
+*.dpapi
+*.jks
+*.keystore
+*.pfx
+*.p12
+*.key
+.env
+.env.*
+UserData/
+*.apk
+*.exe
+*.zip
+__pycache__/

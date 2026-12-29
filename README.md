@@ -1,0 +1,80 @@
+# Flight Nexus
+
+**One cockpit ecosystem for Star Citizen.**
+
+Flight Nexus is a Windows companion that brings flight utilities, voice commands,
+camera head tracking and cargo planning into one focused workspace. Pair Flight
+Deck on your Android phone or tablet for an intuitive second-screen MFD, or use
+the included desktop tools independently.
+
+> Fly your way. Organize your cargo. Keep the cockpit focused.
+
+![Flight Nexus banner](docs/images/flight-nexus-banner.svg)
+
+## See it in action
+
+![Flight Deck shared cockpit, shown offline in an isolated UI preview](docs/images/flight-deck-cockpit.png)
+
+*Flight Deck — shared cockpit layout, with the Manifest crate icon beside Views.*
+
+![Nexus Cargo Organizer, mixed-resource 3D view with synthetic demo contract](docs/images/cargo-organizer-3d.png)
+
+*Nexus Cargo Organizer — actual shared interface with a synthetic two-resource contract auto-organized on the Ironclad grid.*
+
+
+
+## Download and install
+
+**Release staging:** The Windows installer and Android Flight Deck APK will appear in [Releases](https://github.com/ChrisBearded/Flight-Nexus/releases) after the first stable build completes verification.
+
+
+
+1. Download the Windows installer from the latest stable release and run it.
+2. Complete first-time setup, including any optional locally installed voice or
+   camera dependencies.
+3. Open Flight Nexus. Choose the modules you want to use.
+4. For a second screen, install Flight Deck on your Android device, connect to
+   the same trusted home network, and follow the pairing instructions in Flight Nexus.
+5. In Star Citizen, enable the relevant game telemetry and input options
+   described in the module-specific setup guides. No account password is needed.
+
+## What's inside
+
+| Module | What it does |
+| --- | --- |
+| Epic Arrival | Custom quantum-travel audio, timing and arrival effects. |
+| Head Tracker | Webcam-based head tracking, calibration, response curves and recentering. |
+| Voice Command | Local voice command recognition and configurable game controls. |
+| Flight Assistant | Search and route to supported destinations using the game navigation interface. |
+| Flight Deck MFD | Phone and tablet cockpit controls, supported telemetry, camera views, AFK reminder and cargo manifest. |
+| Nexus Cargo Organizer | Ship-specific cargo grids, 2D/3D planning, color-coded resources and independent delivery contracts, with per-contract auto-organize. Available in desktop Tools and Flight Deck. |
+| Nexus Hangar | External ship loadout and 3D ship viewer. |
+| Nexus Beacon | External mission and blueprint reward search across Stanton, Pyro and Nyx. |
+
+Cargo planning works without pairing to a PC. Live cockpit controls require
+the paired companion. Grid fit is not a guarantee that a crate clears physical
+ship doors, ramps or aisles. The local AFK estimate is a reminder, not a reading
+of the game's internal disconnect timer.
+
+## Tools
+
+- [Nexus Hangar](https://nexus-hangar-guest.fabledhaven2048.chatgpt.site/) — ship loadouts.
+- [Nexus Beacon](https://nexus-beacon.fabledhaven2048.chatgpt.site/) — missions and blueprint rewards.
+- Nexus Cargo Organizer — bundled desktop tool and Flight Deck Manifest.
+
+## Updates and support
+
+
+Stable releases will appear on this project's Releases page. Update notifications
+are optional: install when you're ready, or continue your current flight and update later.
+Include the application version, affected module, and reproduction steps when
+reporting a problem. Never attach pairing credentials, voice recordings, or logs
+containing private information.
+
+## Credits and licensing
+
+Flight Nexus is an independent fan utility, not affiliated with or endorsed by
+Cloud Imperium Games or Roberts Space Industries. Star Citizen names and marks
+belong to their respective owners. Third-party code, models, fonts, art and data
+retain their own licenses; final notices and attributions will accompany each
+release. See [credits and sources](THIRD_PARTY_ATTRIBUTIONS.md). Final releases will include exact third-party notices.
