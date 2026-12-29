@@ -1,0 +1,545 @@
+{
+  "unsigned_apk_sha256": "b64e55ae4289cebe35ac93eb3abd45e49ce3d870efd26a56871699f3a21f1946",
+  "entries": [
+    {
+      "path": "src/AndroidGithubSource.java",
+      "bytes": 753,
+      "sha256": "0d54218edb0399ce0070bdc2deefcf544b7c9eab01dac4265e113d5eb231a2b8",
+      "staged": true,
+      "apk_entry_exact": null,
+      "provenance": "Exact shared tested candidate source."
+    },
+    {
+      "path": "src/AndroidManifest.xml",
+      "bytes": 1130,
+      "sha256": "574d55846385f1fb8ec318886789063bec214ff7335f8ede12ba38bec040f419",
+      "staged": true,
+      "apk_entry_exact": null,
+      "provenance": "Exact shared tested candidate source."
+    },
+    {
+      "path": "src/assets/alarm_loop.ogg",
+      "bytes": 47299,
+      "sha256": "bee944cd9dd1626d83300befb469fab9fdf6d59c27c9d3e9bf9a399e4676f000",
+      "staged": false,
+      "apk_entry_exact": "assets/alarm_loop.ogg",
+      "provenance": "Exact raw alarm source/redistribution permission not independently established; obtain authorized original separately."
+    },
+    {
+      "path": "src/assets/cockpit_art.webp",
+      "bytes": 167476,
+      "sha256": "688b77e81e787adcb7d75f41cb1624c802ec4a44c82aeb29253fee2a52845fdb",
+      "staged": true,
+      "apk_entry_exact": "assets/cockpit_art.webp",
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "src/assets/cockpit_art_aegis.webp",
+      "bytes": 165206,
+      "sha256": "88c4c2311d519515bd7c000edc134ad4d4944ef0df91c5b3cffd9e35cb427581",
+      "staged": true,
+      "apk_entry_exact": "assets/cockpit_art_aegis.webp",
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "src/assets/cockpit_art_anvil.webp",
+      "bytes": 167402,
+      "sha256": "11fac5c779a9ecb21d573af222c42429c71660aa426d2ebaf7f0902ffa550756",
+      "staged": true,
+      "apk_entry_exact": "assets/cockpit_art_anvil.webp",
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "src/assets/cockpit_art_argo.webp",
+      "bytes": 168668,
+      "sha256": "8a359b87f23d027a74aea64addd593ea3919e1230f819d7f8885254f59f466e9",
+      "staged": true,
+      "apk_entry_exact": "assets/cockpit_art_argo.webp",
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "src/assets/cockpit_art_banu.webp",
+      "bytes": 168388,
+      "sha256": "74869216d2e029c339e8c892c27cc9947f951a1597dab100c6e7aab13a057ea8",
+      "staged": true,
+      "apk_entry_exact": "assets/cockpit_art_banu.webp",
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "src/assets/cockpit_art_crusader.webp",
+      "bytes": 167670,
+      "sha256": "996fd52f166911abfc18d34b18074d865926194f85a05c44ac6da245f6ea3645",
+      "staged": true,
+      "apk_entry_exact": "assets/cockpit_art_crusader.webp",
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "src/assets/cockpit_art_drake.webp",
+      "bytes": 173070,
+      "sha256": "fbb0a78d80a6690e05b41e9e0688de4ffed30889885f671263810944e058556f",
+      "staged": true,
+      "apk_entry_exact": "assets/cockpit_art_drake.webp",
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "src/assets/cockpit_art_gatac.webp",
+      "bytes": 169220,
+      "sha256": "f537681c7554149b28ba848acfb087c90697d23480322b1cf39fe8c463753686",
+      "staged": true,
+      "apk_entry_exact": "assets/cockpit_art_gatac.webp",
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "src/assets/cockpit_art_grey.webp",
+      "bytes": 165356,
+      "sha256": "bac7446309c45e89789814e08751b9a794d4c08f659c709765330e4bf3914536",
+      "staged": true,
+      "apk_entry_exact": "assets/cockpit_art_grey.webp",
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "src/assets/cockpit_art_kruger.webp",
+      "bytes": 161594,
+      "sha256": "50c215b26ae0b80e7c59acfb6e0917491dfc0f99c705d00bbdbdfc955960bbd5",
+      "staged": true,
+      "apk_entry_exact": "assets/cockpit_art_kruger.webp",
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "src/assets/cockpit_art_misc.webp",
+      "bytes": 163940,
+      "sha256": "c9091dcc154c9eb43b61ec160862f97432e6e4d5fb46bb8296a0bead026366fa",
+      "staged": true,
+      "apk_entry_exact": "assets/cockpit_art_misc.webp",
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "src/assets/cockpit_art_origin.webp",
+      "bytes": 159102,
+      "sha256": "6ead6f28b0250748fcff18956fe90099d6496daffc77d58a38dbe6c80ae118a5",
+      "staged": true,
+      "apk_entry_exact": "assets/cockpit_art_origin.webp",
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "src/assets/cockpit_art_rsi.webp",
+      "bytes": 170366,
+      "sha256": "c01499d59839765e44727e4c6a3dfc3387b0dc290d936c992eb1ce6d9ee24cff",
+      "staged": true,
+      "apk_entry_exact": "assets/cockpit_art_rsi.webp",
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "src/assets/corner_lights_aegis.png",
+      "bytes": 11315,
+      "sha256": "db2ba8f48ef1b5d5cf859a4990751f46b5b5f90c9d327869ccfb4dc15404a3cd",
+      "staged": true,
+      "apk_entry_exact": "assets/corner_lights_aegis.png",
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "src/assets/corner_lights_anvil.png",
+      "bytes": 11096,
+      "sha256": "12a5f2fad5a4340a183a435c01618f0995058ce70b546ba618cbf5fdc14b4530",
+      "staged": true,
+      "apk_entry_exact": "assets/corner_lights_anvil.png",
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "src/assets/corner_lights_argo.png",
+      "bytes": 10437,
+      "sha256": "b89acc2bb9a5048c756b5d3669624075d905ea29ef6adf0d3d1039c11c34a373",
+      "staged": true,
+      "apk_entry_exact": "assets/corner_lights_argo.png",
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "src/assets/corner_lights_banu.png",
+      "bytes": 11246,
+      "sha256": "d29c8d72d786947955d3728ba14fe1d3062c3a3fda8dcd368d6916251bde962a",
+      "staged": true,
+      "apk_entry_exact": "assets/corner_lights_banu.png",
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "src/assets/corner_lights_crusader.png",
+      "bytes": 11000,
+      "sha256": "ce3e703eaa94b190455982727d2805392748cec749ba1760ab1ac6cfea3c394c",
+      "staged": true,
+      "apk_entry_exact": "assets/corner_lights_crusader.png",
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "src/assets/corner_lights_default.png",
+      "bytes": 10987,
+      "sha256": "d596f89084ccbf66333ff78d64f60cc97d891cf058e9569a2b70c28f0e43d2a0",
+      "staged": true,
+      "apk_entry_exact": "assets/corner_lights_default.png",
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "src/assets/corner_lights_drake.png",
+      "bytes": 10608,
+      "sha256": "e7cea26337bfd5a182a5662369b6fb9081c5354db37c984e94b7ddfcc9db206a",
+      "staged": true,
+      "apk_entry_exact": "assets/corner_lights_drake.png",
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "src/assets/corner_lights_gatac.png",
+      "bytes": 11307,
+      "sha256": "da2a18cbe07d1039cf7e3e10f281f73205546510ada27dddf1585c8002539b3d",
+      "staged": true,
+      "apk_entry_exact": "assets/corner_lights_gatac.png",
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "src/assets/corner_lights_grey.png",
+      "bytes": 11356,
+      "sha256": "600b22795ac03e6e4588ce6101ebc3c8460a5bfad6c6aff8a6839d54eb281681",
+      "staged": true,
+      "apk_entry_exact": "assets/corner_lights_grey.png",
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "src/assets/corner_lights_kruger.png",
+      "bytes": 11377,
+      "sha256": "33b0732002627ca429b2e01671c79a6f0312eeb0ae317c49c151ea40995dcb09",
+      "staged": true,
+      "apk_entry_exact": "assets/corner_lights_kruger.png",
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "src/assets/corner_lights_misc.png",
+      "bytes": 11439,
+      "sha256": "a162a7817182d5b76d9a8adb7ee80b1cb0dcf21e2b13346a14dcbac13ce53306",
+      "staged": true,
+      "apk_entry_exact": "assets/corner_lights_misc.png",
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "src/assets/corner_lights_origin.png",
+      "bytes": 10945,
+      "sha256": "c74482e9b95f36dc06c599fbeff3dff20d17b0ceef2ac877de863adea556580d",
+      "staged": true,
+      "apk_entry_exact": "assets/corner_lights_origin.png",
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "src/assets/corner_lights_rsi.png",
+      "bytes": 11023,
+      "sha256": "c8697198543f6c149a0facf7066b02de87bdfa403481315c678f2985ab0425bd",
+      "staged": true,
+      "apk_entry_exact": "assets/corner_lights_rsi.png",
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "src/assets/emma-exit.webp",
+      "bytes": 381182,
+      "sha256": "d0fcbbccd6d81f6d22f8352bb68eccd32b88887485d14f3d7b30c1270b0614ce",
+      "staged": true,
+      "apk_entry_exact": "assets/emma-exit.webp",
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "src/assets/emma-listen.webp",
+      "bytes": 61400,
+      "sha256": "97d4bce1ad585fa37f2d9902298f895ffc6bf05a55176c374700b8c8786d66a6",
+      "staged": true,
+      "apk_entry_exact": "assets/emma-listen.webp",
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "src/assets/emma-wake.webp",
+      "bytes": 872412,
+      "sha256": "c803bd2146c5e4de9e798851b7879bafb06322adc6cb07317929867aa444845b",
+      "staged": true,
+      "apk_entry_exact": "assets/emma-wake.webp",
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "src/assets/fd-ai-gunblue.webp",
+      "bytes": 8746,
+      "sha256": "11a6dc2237bd2901bdc487f280601b0dba19cfb1f94190b873a9780de89c7fb0",
+      "staged": true,
+      "apk_entry_exact": "assets/fd-ai-gunblue.webp",
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "src/assets/fd-ai-overlay.js",
+      "bytes": 15379,
+      "sha256": "c9ba16d8916ad98ba06060393bb18afc8aba0ab179083ecdfbf373033b719a6c",
+      "staged": true,
+      "apk_entry_exact": "assets/fd-ai-overlay.js",
+      "provenance": "Exact shared tested candidate source."
+    },
+    {
+      "path": "src/assets/fd-ai-violet.webp",
+      "bytes": 9384,
+      "sha256": "f017d013784129542df1b64c45ec4c0b4def10af2af19bc22ac53637b924d1c9",
+      "staged": true,
+      "apk_entry_exact": "assets/fd-ai-violet.webp",
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "src/assets/fd-idle.js",
+      "bytes": 7372,
+      "sha256": "5b4bcd7ee1707c9ddb1f6a8ff1435a523e8c285fcf741719f9e3fd1b05bf1c1c",
+      "staged": true,
+      "apk_entry_exact": "assets/fd-idle.js",
+      "provenance": "Exact shared tested candidate source."
+    },
+    {
+      "path": "src/assets/fd-owner-surfaces.css",
+      "bytes": 2566,
+      "sha256": "8ac8b80f25984b3bff78a4e52016a569dd7f7ce95453bf7f418a63448711e118",
+      "staged": true,
+      "apk_entry_exact": "assets/fd-owner-surfaces.css",
+      "provenance": "Exact shared tested candidate source."
+    },
+    {
+      "path": "src/assets/fd-owner-surfaces.js",
+      "bytes": 657,
+      "sha256": "8c6544fe2b3fd00c02d1cb6dcca236a8f2b69baa2e2b03a2aee9c0b31d6681be",
+      "staged": true,
+      "apk_entry_exact": "assets/fd-owner-surfaces.js",
+      "provenance": "Exact shared tested candidate source."
+    },
+    {
+      "path": "src/assets/fd-ship-revamp.css",
+      "bytes": 11420,
+      "sha256": "bd700e81f5bb7c4a017f9d3c63304c1058245da445401d7d069b80ad1ec1b49b",
+      "staged": true,
+      "apk_entry_exact": "assets/fd-ship-revamp.css",
+      "provenance": "Exact shared tested candidate source."
+    },
+    {
+      "path": "src/assets/fd-ship-revamp.js",
+      "bytes": 9377,
+      "sha256": "12eb8c2712fa127eee4f9b66e6f3e9199d573a1cb2f9f9a026545d1ee77ebaee",
+      "staged": true,
+      "apk_entry_exact": "assets/fd-ship-revamp.js",
+      "provenance": "Exact shared tested candidate source."
+    },
+    {
+      "path": "src/assets/mfd.html",
+      "bytes": 982169,
+      "sha256": "92e45c1719e6ab8f64e42e2b36a94876f6b187da47fda5934078ffddd4773f41",
+      "staged": true,
+      "apk_entry_exact": "assets/mfd.html",
+      "provenance": "Exact shared tested UI source; contains embedded shared interface visuals and pinned Star Citizen game data. See credits. No stock audio data URI."
+    },
+    {
+      "path": "src/assets/nexus_user_click.mp3",
+      "bytes": 11520,
+      "sha256": "60e089eeac138ce5301fb59dc9d649c0404a556499c8f78c15c81a7cdfde1969",
+      "staged": false,
+      "apk_entry_exact": "assets/nexus_user_click.mp3",
+      "provenance": "Pixabay stock click; acquire original permitted integrated-use input separately; raw redistribution not established."
+    },
+    {
+      "path": "src/assets/onyx-exit.webp",
+      "bytes": 732376,
+      "sha256": "caf18b19dd903e155c51939e7813f573e41f26b24b3990d8dec16b9fd429e22d",
+      "staged": true,
+      "apk_entry_exact": "assets/onyx-exit.webp",
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "src/assets/onyx-listen.webp",
+      "bytes": 385062,
+      "sha256": "63c56c193ae3e84d2f3c496de56f87f13466411d2c69f80864a9567465d2bcdd",
+      "staged": true,
+      "apk_entry_exact": "assets/onyx-listen.webp",
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "src/assets/onyx-wake.webp",
+      "bytes": 949524,
+      "sha256": "4a18718cac480a1ee0d2d36df1f48ad320bb9d2f99df5ea4a91a0018393f4507",
+      "staged": true,
+      "apk_entry_exact": "assets/onyx-wake.webp",
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "src/DeckInterfaceUpdates.java",
+      "bytes": 1408,
+      "sha256": "d97993db6b892302568d5bce0ecdedc79554752fd9e49a46e7a1768556f7effb",
+      "staged": true,
+      "apk_entry_exact": null,
+      "provenance": "Exact shared tested candidate source."
+    },
+    {
+      "path": "src/FlightDeckUpdatePanel.java",
+      "bytes": 5673,
+      "sha256": "62bca2c16377cf69cc288c68c3de0c5ca7b9b3897507e0c8f0210c6a9589c3e6",
+      "staged": true,
+      "apk_entry_exact": null,
+      "provenance": "Exact shared tested candidate source."
+    },
+    {
+      "path": "src/FlightDeckUpdateReceiver.java",
+      "bytes": 1618,
+      "sha256": "81ad2c14836c91840ce8dfec86e126970b5b68bcb0e786dbe1218993ffe8fc5c",
+      "staged": true,
+      "apk_entry_exact": null,
+      "provenance": "Exact shared tested candidate source."
+    },
+    {
+      "path": "src/FlightDeckUpdates.java",
+      "bytes": 5448,
+      "sha256": "d4bb944092890c5e4906a12d1763233a45347c6245ca46c54c04a8c45ebae393",
+      "staged": true,
+      "apk_entry_exact": null,
+      "provenance": "Exact shared tested candidate source."
+    },
+    {
+      "path": "src/GithubPublicSource.java",
+      "bytes": 17878,
+      "sha256": "44c1c4d98a93395e2ebd92d1866b18d47f34a1fc6b30bd9628586728741f0834",
+      "staged": true,
+      "apk_entry_exact": null,
+      "provenance": "Exact shared tested candidate source."
+    },
+    {
+      "path": "src/MainActivity.java",
+      "bytes": 44845,
+      "sha256": "65cd2a32749d500459319942340e61802989b076c6fae734c2428beec3dfe38b",
+      "staged": true,
+      "apk_entry_exact": null,
+      "provenance": "Exact shared tested candidate source."
+    },
+    {
+      "path": "src/PairScanActivity.java",
+      "bytes": 4575,
+      "sha256": "831292e0c6f8c4dc8e6c2138c8669895f7bb96f31d948680b04f9bed01bca9f8",
+      "staged": true,
+      "apk_entry_exact": null,
+      "provenance": "Exact shared tested candidate source."
+    },
+    {
+      "path": "src/PublicInstallHandoff.java",
+      "bytes": 2776,
+      "sha256": "0942d1555bed71927dddf7d0db4910719df96c3b912ed8131e3edbde494d13e5",
+      "staged": true,
+      "apk_entry_exact": null,
+      "provenance": "Exact shared tested candidate source."
+    },
+    {
+      "path": "src/PublicNativeUpdater.java",
+      "bytes": 4947,
+      "sha256": "141288707f01d855215b024f4938055c33f550bc7dc9de510f7974cbecb1f276",
+      "staged": true,
+      "apk_entry_exact": null,
+      "provenance": "Exact shared tested candidate source."
+    },
+    {
+      "path": "src/PublicReleaseConfig.java",
+      "bytes": 2222,
+      "sha256": "0b8bb939f9339bd116e5b8d70308fef7b966a68dce008b4c5b102ad56b0ab36f",
+      "staged": true,
+      "apk_entry_exact": null,
+      "provenance": "Exact shared tested candidate source."
+    },
+    {
+      "path": "src/PublicStableVerifier.java",
+      "bytes": 8603,
+      "sha256": "2c1f161c80b9580cb474f8115af3860629aa70d89dd9d519776180a180dee0d9",
+      "staged": true,
+      "apk_entry_exact": null,
+      "provenance": "Exact shared tested candidate source."
+    },
+    {
+      "path": "src/res/drawable-nodpi/fd_launcher_foreground.png",
+      "bytes": 67563,
+      "sha256": "691c9a8ea271467c0d0a21ae0312fd501c80918dd9f95fdcaa82cf97e7de5601",
+      "staged": true,
+      "apk_entry_exact": null,
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "src/res/mipmap-anydpi-v26/ic_launcher.xml",
+      "bytes": 208,
+      "sha256": "440fb0adeca115172958646345635b84aad60aa01a2526ae845e13c45a225762",
+      "staged": true,
+      "apk_entry_exact": null,
+      "provenance": "Exact shared tested candidate source."
+    },
+    {
+      "path": "src/res/mipmap-hdpi/ic_launcher.png",
+      "bytes": 4338,
+      "sha256": "45914078aeda8921c51434d03ee12241eee3480544839fc899a408c147103f00",
+      "staged": true,
+      "apk_entry_exact": null,
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "src/res/mipmap-mdpi/ic_launcher.png",
+      "bytes": 2188,
+      "sha256": "9f7cba43ba5cfc1997cef7d522e7202f4abc8ecf107a94f5df75cdb70abde701",
+      "staged": true,
+      "apk_entry_exact": null,
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "src/res/mipmap-xhdpi/ic_launcher.png",
+      "bytes": 6885,
+      "sha256": "74b0582124ee0895c0f6e051829f58c9122d0068fcc92857459d43d61cb34268",
+      "staged": true,
+      "apk_entry_exact": null,
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "src/res/mipmap-xxhdpi/ic_launcher.png",
+      "bytes": 13384,
+      "sha256": "6b656d3290411833a7b12da88f34c8bd2a258a2ca7e181f47ede41c6bf2de5ba",
+      "staged": true,
+      "apk_entry_exact": null,
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "src/res/mipmap-xxxhdpi/ic_launcher.png",
+      "bytes": 21486,
+      "sha256": "93acd87f590f1a3d4232e5e34e28ac78deac499e63f4c7650db3e739504c859a",
+      "staged": true,
+      "apk_entry_exact": null,
+      "provenance": "Shared Flight Nexus project visual/branding staged from exact tested common-tag candidate; Emma/Onyx are approved shared holograms. Star Citizen design/name rights retained by CIG; no claim that third-party rights are relicensed."
+    },
+    {
+      "path": "third-party/core-3.5.3.jar",
+      "bytes": 607650,
+      "sha256": "8d8064c1636fdaef7189dd9055c7d59950a8940a12f2293956446ec3c109fd82",
+      "staged": false,
+      "provenance": "Acquire ZXing 3.5.3 core binary from official Maven Central; Apache-2.0 notices included."
+    },
+    {
+      "path": "third-party/zxing-3.5.3-notices/LICENSE",
+      "bytes": 13320,
+      "sha256": "3f62881f0566227a24b12e5a754cc79f39aaa94883038e95c94812e1f50af42f",
+      "staged": true,
+      "provenance": "ZXing Apache-2.0 upstream notice"
+    },
+    {
+      "path": "third-party/zxing-3.5.3-notices/NOTICE",
+      "bytes": 664,
+      "sha256": "4db4b60aace29ec6c5c4f13ca9cac1930d3c0c54bcc67dceead0c10771120e66",
+      "staged": true,
+      "provenance": "ZXing Apache-2.0 upstream notice"
+    },
+    {
+      "path": "tests/GithubPublicSourceTest.java",
+      "bytes": 16127,
+      "sha256": "5d8eefde52a7f5dc030c7b4f2973c0763e89e905da72301dde1ff8d7a26afa72",
+      "staged": true,
+      "provenance": "Exact JVM test source; ephemeral test keypairs generated at runtime, no keys bundled."
+    },
+    {
+      "path": "tests/PublicStableVerifierTest.java",
+      "bytes": 6231,
+      "sha256": "b30f36ba786804236a39d82f77ad0430d93074915f7d986d811d46f2ba2bddbb",
+      "staged": true,
+      "provenance": "Exact JVM test source; ephemeral test keypairs generated at runtime, no keys bundled."
+    }
+  ],
+  "comparison": "Every remaining APK member byte-identical to preceding common-tag artifact. Only three unreferenced QA HTML members removed."
+}

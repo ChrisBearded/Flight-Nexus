@@ -1,0 +1,22 @@
+{
+  "repository_id": 1517315364,
+  "repository": "ChrisBearded/Flight-Nexus",
+  "channel": "stable",
+  "keys": {
+    "windows-release-ed25519": {
+      "public_spki_der_base64": "MCowBQYDK2VwAyEAOqyX7SDJ7vEMK4TNIKSLSKv3veM0/HGf7F6AVsuWMyw=",
+      "public_key_sha256": "bea182f334e2f57c72a17bf993c7803d5ac1e459511f1768b4518c4b04074b46"
+    },
+    "android-release-rsa": {
+      "public_spki_der_base64": "MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAsO9RtxiEW6TrR8jb2gzqq5jxEXotQnoI9LCpVtrfxvlIvxy3JH3psHYRXL025644AeXMnKh010Pm9WK9uHOus+smphO+zkZfrHqU5Gd/Q96oTZsROCqQcihtPRLjMQEg9ZxQsxZ4//K31Fk97kYQ6C4wAHko7onvArYSVQofLqn4kA0Ul5OdCCCO6LD1ZkUE0+dvlNi8HEEfEXnrces3VUKK+dCYKzLZZhU5oKal/ULwL4TZerPw/PMd+N+Hqs75aILW7N1ev8z7rbPZRQupURPNweaTsdfO8OOxWc6gQazxX7NAh3SzvjuBj1GQ0G1vgtrrr2kGsWMN/arRdQN1gwmp6n1uz+EhBldAooUoEtjtYIkGOF72CVmt5k6e2s/FEv2fNlltxZEKYVEmddbviLIvein3z5iEYeU/+p2ij2FHp2e1R2TdSJszXIqOzZMtbSgcryzkerTOR/Pw5r+mRklnmrkivJcJiL0xZUUOrBZWPTf/U+L0PZhDHjfwqw+hAgMBAAE=",
+      "public_key_sha256": "cc727a5b22885ca7e3526a6c92a0856ecabb7975bb0d5bb68bca9fe83d85faf3"
+    },
+    "android-interface-rsa": {
+      "public_spki_der_base64": "MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAplRNHa/zF6jdTNgakUMQ/Df6hxX/ZYYJLWD/FwX8wE2xc7dB0CNKMYWHI/QMKV66S2PrtuaR7kl92JTKknT/9XCjtiGY17+OKhjun28nyiJzry7XOrO4dMz7FwCPM0yhE7sRFu0s64s0l6LzORLNg588JcR7D9vSjkgVcLjr1MIxT0mntWPu2QqdgQrGZNzUo5tSPNUQqQFnyrwOVwTqUQ9P2CMKpFCQC2VWHU2Ul1p/TGtaE0NHfxYDzxv+GruE0BgfqmVFa2Yitw5IiFLE02tNSjrlQ7FSsAfi4qPduCnLWoHI7CJwj1KozWguzgOpiNDO71LaeWZaE1vLEVzW5gUgfJ7DVsTYKu7WiLpI06OvqM4YuJ0c/GoMEmJ7oTHN7u0Xj3ffFJ0bZUd25MD7j6QoNEoyzIz0sZKFekcSJu7SLV4VLwN54Q8dexdumWCJjhcTIQIXq2g1cdhiKeggY+pAM8/rbTVGXBr3Bvv/qRyOLC4nZvjq7DNh9D9bO849AgMBAAE=",
+      "public_key_sha256": "f72a7e7b5e570f81613bc6d314eee6820c74a5c57eb79109d3b8df60d6f046dc"
+    }
+  },
+  "public_configuration_only": true,
+  "activation": "disabled until final stable release approved checks pass",
+  "key_custody": "Current-user Windows DPAPI; private keys never committed; recovery and rotation documentation pending"
+}

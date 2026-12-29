@@ -1,0 +1,18 @@
+/* Flight Deck owner surface. Only paint is changed; original slots stay in place. */
+:root[data-fd-surface]{--owner-accent:var(--mfd-icon,var(--accent,#39e5eb));--owner-ink:#e9f6fb;--owner-line:color-mix(in srgb,var(--owner-accent) 52%,#354652)}
+:root[data-fd-surface] #v28-stage{border-radius:clamp(7px,1.2vw,16px)}
+:root[data-fd-surface] #v28-stage #v45-header-deck,:root[data-fd-surface] #v28-stage #v45-tab-deck{border-radius:8px}
+:root[data-fd-surface] #v28-stage .v33-physical-button:not([data-control=settings]){border-radius:clamp(5px,.9vw,13px)}
+:root[data-fd-surface] #v28-menu #fd-owner-appearance{min-height:40px;border:1px solid var(--owner-line);white-space:normal;line-height:1.2;color:var(--owner-ink)}
+:root[data-fd-surface] #v28-menu #fd-owner-appearance:focus-visible{outline:2px solid var(--owner-accent);outline-offset:1px}
+:root[data-fd-surface="lit"] #v28-stage{background:linear-gradient(160deg,#102837,#050c16);box-shadow:0 0 22px #000c,0 0 14px var(--tint,#39e5eb24)}
+:root[data-fd-surface="lit"] #v28-stage>img{filter:contrast(1.055) brightness(.92) saturate(1.1)}
+:root[data-fd-surface="lit"] #v28-stage #v45-header-deck,:root[data-fd-surface="lit"] #v28-stage #v45-tab-deck{background:linear-gradient(145deg,var(--tint,#39e5eb24),#071420 68%);box-shadow:inset 0 0 0 1px var(--owner-line),inset 0 0 13px var(--tint,#39e5eb24)}
+:root[data-fd-surface="lit"] #v28-stage .v33-physical-button[data-state=on]:not([disabled]){box-shadow:inset 0 0 15px #4ef68c70,0 0 8px #4ef68c66!important}
+:root[data-fd-surface="lit"] #v28-menu #fd-owner-appearance{background:linear-gradient(145deg,var(--tint,#39e5eb24),#09141f)}
+:root[data-fd-surface="metal"] #v28-stage{background:linear-gradient(155deg,#394955,#111923 53%,#080d12);box-shadow:0 0 24px #000d,0 0 0 1px #7f909b}
+:root[data-fd-surface="metal"] #v28-stage>img{filter:saturate(.75) contrast(1.04)}
+:root[data-fd-surface="metal"] #v28-stage #v45-header-deck,:root[data-fd-surface="metal"] #v28-stage #v45-tab-deck{background:linear-gradient(155deg,#405260,#1b2630 45%,#0c141d);box-shadow:inset 0 1px #dbefff4d,inset 0 -2px #020305,0 2px #000}
+:root[data-fd-surface="metal"] #v28-stage .v33-physical-button:not(.v45-header-button):not([data-state=on]):not([data-state=pending]){box-shadow:inset 0 1px #dbefff52,inset 0 -2px #05090e,0 2px 2px #0009!important}
+:root[data-fd-surface="metal"] #v28-menu #fd-owner-appearance{background:linear-gradient(155deg,#405260,#18232d 48%,#0c141d)}
+@media(prefers-reduced-motion:reduce){:root[data-fd-surface] #fd-owner-appearance{transition:none!important}}

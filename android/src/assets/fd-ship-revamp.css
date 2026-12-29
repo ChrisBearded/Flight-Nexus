@@ -1,0 +1,99 @@
+#v28-stage.fd-ship-revamp .fd-owner-ai,#v28-stage.fd-ship-revamp .fd-projection-from-preview,#v28-stage.fd-ship-revamp>button[data-control=scan]{display:none!important}
+#v28-stage #fd-ship-defense{box-sizing:border-box;left:73%;top:24%;width:25%;height:46%;z-index:23;pointer-events:auto;display:grid;grid-template-rows:auto 1fr auto;gap:7%}
+#fd-ship-defense h2{font:inherit;letter-spacing:.13em;margin:0}
+#fd-ship-defense .fd-defense-counts{display:grid;grid-template-columns:1fr 1fr;gap:6%;min-height:0}
+#fd-ship-defense .fd-defense-counts button{display:grid;align-content:center;justify-items:center;gap:.65em;border:1px solid var(--owner-line);border-radius:6px;background:linear-gradient(162deg,color-mix(in srgb,var(--fd-tone) 13%,#20363f),#0a151e 70%)}
+#fd-ship-defense output{font-size:clamp(12px,2.1vw,32px);font-variant-numeric:tabular-nums}
+#fd-ship-defense button,#fd-rear-view{color:inherit;font:inherit;border:1px solid var(--owner-line);border-radius:7px;background:linear-gradient(162deg,color-mix(in srgb,var(--fd-tone) 15%,#20363f),#0a151e 69%);padding:.5em}
+#fd-ship-defense button:disabled,#fd-rear-view:disabled{opacity:.65}
+#fd-ship-defense button[data-state=on]{border-color:#57ee8b}
+#v28-stage #fd-rear-view{position:absolute;left:57%;top:55%;width:14%;height:12%;z-index:25;display:grid;justify-items:center;place-content:center;gap:3%;font:750 clamp(7px,1.08vw,15px)/1 system-ui;letter-spacing:.04em;color:var(--fd-tone,#6ef0eb)}
+#fd-rear-view svg{width:clamp(13px,2vw,27px);fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+#v28-stage #fd-cooler-row{box-sizing:border-box;position:absolute;left:3%;top:74.8%;width:21%;height:5%;z-index:25;display:flex;justify-content:space-between;align-items:center;padding:0 6px;border:1px solid #527488;border-radius:5px;color:var(--fd-tone,#6ef0eb);background:#111e28;letter-spacing:.05em;font:750 clamp(7px,.85vw,13px)/1 system-ui}
+#fd-cooler-row[data-status=on] output{color:#fff} #fd-cooler-row[data-status=off] output{color:#f58d91} #fd-cooler-row[data-status=warning] output{color:#ffc369}
+#v28-stage:is([data-preview-layout="on-foot"],.ship-status-open,.ship-projector-open) :is(#fd-ship-defense,#fd-rear-view,#fd-cooler-row),#v28-stage:is(.utility-open,:has(#v28-shield-page:not([hidden]))) #fd-rear-view{display:none!important}
+@media(max-height:850px){#v28-stage #fd-ship-defense{height:39%}#v28-stage #fd-rear-view{top:51%;height:10%}}
+#v28-stage.fd-coolers-integrated .fd-owner-systems{height:58%!important}
+#v28-stage.fd-coolers-integrated .fd-owner-systems #fd-cooler-row{left:4.35%;right:4.35%;top:68.15%;width:auto;height:6.35%;padding:0 4%;border:0;border-top:1px solid var(--owner-line,#527488);border-radius:0;background:none;box-shadow:none}
+#v28-stage.fd-coolers-integrated .fd-sys-target{top:68%!important;height:3.2%!important}
+#v28-stage.fd-coolers-integrated:is([data-fd-power=engines],[data-fd-power=weapons],[data-fd-power=shield])>button.v33-physical-button.v43-adjust{top:72%!important;height:7.5%!important}
+#v28-stage #fd-cooler-row[hidden]{display:none!important}
+#v28-stage.fd-coolers-integrated .fd-owner-systems #fd-cooler-row{left:4.35%;right:4.35%;top:68.1%;height:13.27%;padding:0;border:0;display:grid;grid-template-columns:minmax(0,14.5fr) minmax(0,6fr);gap:2.4%;pointer-events:auto}
+#fd-cooler-row .fd-cooler-tile,#fd-cooler-row .fd-cooler-select{height:100%;box-sizing:border-box;display:flex;align-items:center;justify-content:center;border:1px solid var(--owner-line,#67889a);border-radius:clamp(6px,1vw,14px);background:linear-gradient(155deg,color-mix(in srgb,var(--fd-tone,#68d7dd) 15%,#20363f),#0a151e 72%);color:inherit}
+#fd-cooler-row .fd-cooler-tile{flex-direction:column;gap:8%;font:800 clamp(7px,1.1vw,14px)/1 system-ui}
+#fd-cooler-row .fd-cooler-tile output{font-size:.84em}
+#fd-cooler-row .fd-cooler-select{font:750 clamp(6px,.85vw,12px)/1 system-ui;padding:0}
+#fd-cooler-row .fd-cooler-select[aria-pressed=true]{outline:1px solid var(--fd-tone,#6ef0eb);background:#294958}
+:root[data-fd-surface=metal] #fd-cooler-row :is(.fd-cooler-tile,.fd-cooler-select){background:linear-gradient(161deg,#43515b,#1b2731 60%,#101821)}
+#v28-stage.fd-coolers-integrated .fd-sys-target{display:none!important}
+#v28-stage #fd-cooler-adjust{position:absolute;left:3%;top:72%;width:21%;height:7.5%;z-index:26;display:grid;grid-template-columns:1fr 1fr;gap:4.8%;pointer-events:none}
+#v28-stage #fd-cooler-adjust button{color:var(--fd-tone,#6ef0eb);border:1px solid var(--owner-line,#67889a);border-radius:clamp(6px,1vw,14px);background:#142630;opacity:.52;font:800 clamp(10px,1.65vw,22px)/1 system-ui}
+#v28-stage #fd-cooler-adjust[hidden],#v28-stage:is([data-preview-layout="on-foot"],.ship-status-open,.ship-projector-open) #fd-cooler-adjust{display:none!important}
+:root[data-fd-surface=metal] #v28-stage :is(#fd-ship-defense button,#fd-ship-defense .fd-defense-counts button,#fd-rear-view){background:linear-gradient(161deg,#43515b,#1b2731 60%,#101821)}
+/* Move the fictional cockpit rail as a unit; existing interactions remain unchanged. */
+#v28-stage.fd-ship-revamp > #v44-emergency-deck{top:84.5%!important}
+#v28-stage.fd-ship-revamp > #v30-red-flash{top:84.72%!important}
+#v28-stage.fd-ship-revamp > #v30-hazard{top:85.1%!important}
+#v28-stage.fd-ship-revamp > :is(#v28-emergency-track,#v28-hold,#v28-emergency-state){top:88.95%!important}
+#v28-stage.fd-ship-revamp :is(.fd-owner-flight,#fd-ship-defense){height:41.5%!important}
+#v28-stage.fd-ship-revamp :is(.fd-owner-utility,.fd-owner-work){top:66.5%!important;height:15.5%!important}
+#v28-stage.fd-ship-revamp > button.v33-physical-button:is([data-control="decoupled"],[data-control="cruise"]),#v28-stage.fd-ship-revamp #fd-rear-view{top:52%!important;height:10%!important}
+#v28-stage.fd-ship-revamp:not(.utility-open):not(:has(#v28-shield-page:not([hidden]))) > button.v40-utility-button:is([data-control="cargo"],[data-control="lights"],[data-control="atc"]){top:69.3%!important;height:5.4%!important}
+#v28-stage.fd-ship-revamp:not(.utility-open):not(:has(#v28-shield-page:not([hidden]))) > button.v40-utility-button:is([data-control="doors"],[data-control="port-lock"]){top:75.5%!important;height:5.4%!important}
+#v28-stage.fd-ship-revamp > button.v33-physical-button:is([data-control="mining"],[data-control="salvage"]){top:70.2%!important;height:10.5%!important}
+#v28-stage.fd-ship-revamp:not(.utility-open):not(:has(#v28-shield-page:not([hidden]))) .fd-owner-utility{top:66.5%!important;height:15.5%!important}
+#v28-stage #v28-status.fd-has-crime{gap:clamp(3px,.4vw,6px)}
+#v28-stage #v28-status.fd-has-crime > span{font-size:clamp(6px,1.05vw,14px);letter-spacing:.01em}
+#v28-stage #fd-crime-badge[hidden]{display:none!important}
+#v28-stage #fd-crime-badge{position:relative;flex:0 0 auto;display:grid;place-items:center;width:clamp(16px,2.5vw,31px);aspect-ratio:1;line-height:1;color:#5be7a1}
+#fd-crime-badge svg{position:absolute;inset:0;width:100%;height:100%;stroke:currentColor;stroke-width:2;fill:color-mix(in srgb,currentColor 13%,#111a20)}
+#fd-crime-badge .fd-crime-side{fill:none;stroke-width:1.4}
+#fd-crime-badge b{position:relative;z-index:1;font:850 clamp(8px,1.25vw,16px)/1 system-ui;color:inherit}
+#v28-stage #fd-crime-badge[data-tone=yellow]{color:#f4db65}
+#v28-stage #fd-crime-badge[data-tone=orange]{color:#ffab5a}
+#v28-stage #fd-crime-badge[data-tone=red]{color:#ff787f}
+/* Cooler state paints the entire tile, not the separate Select button. */
+#v28-stage #fd-cooler-row[data-status="on"] .fd-cooler-tile {
+ background:linear-gradient(145deg,#246549,#174f38 55%,#123d2c);
+ border-color:#57ee8b;
+ box-shadow:inset 0 0 16px #52fb8a55,0 0 8px #52fb8a66;
+ color:#edfff4;
+}
+
+#v28-stage #fd-cooler-adjust button{pointer-events:auto}
+#v28-stage :is(#fd-ship-defense [data-fd-pending],#fd-rear-view,#fd-cooler-adjust button):active{filter:brightness(1.3)}
+#fd-cooler-row .fd-cooler-tile{position:relative;padding-inline:14%}
+#fd-cooler-row .fd-cooler-icon{position:absolute;left:6%;top:50%;transform:translateY(-50%);width:clamp(10px,1.42vw,21px);height:auto;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+
+/* A known setup state replaces the panel title briefly, never the flight tabs. */
+#v28-stage #fd-ship-defense h2{position:relative;min-width:0;white-space:nowrap}
+#v28-stage #fd-ship-defense h2 [hidden]{display:none!important}
+#v28-stage #fd-ship-setup-hint{display:block;color:#eaf9ff;font-size:clamp(7px,1vw,14px);letter-spacing:.02em;line-height:inherit}
+#v28-stage :is(#fd-ship-defense button,#fd-rear-view){color:#eaf9ff;letter-spacing:.045em}
+#v28-stage #fd-ship-defense .fd-defense-counts button{gap:.32em;padding:.3em;min-width:0}
+#v28-stage #fd-ship-defense button[data-fd-pending]>span,#v28-stage #fd-ship-defense .fd-defense-scanner>span{font:800 clamp(8px,1.22vw,17px)/1 system-ui}
+#v28-stage #fd-ship-defense .fd-defense-scanner{display:flex;justify-content:center;align-items:center;gap:.4em}
+#v28-stage #fd-ship-defense .fd-ship-control-icon,#v28-stage #fd-rear-view svg,#v28-stage #fd-cooler-row .fd-cooler-icon{color:var(--fd-tone,#72ecf0);fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+#v28-stage #fd-ship-defense .fd-ship-control-icon{width:clamp(15px,2.05vw,31px);height:clamp(15px,2.05vw,31px);stroke-width:4.4}
+#v28-stage #fd-ship-defense .fd-defense-scanner .fd-ship-control-icon{width:clamp(11px,1.4vw,21px);height:clamp(11px,1.4vw,21px)}
+#v28-stage #fd-cooler-row .fd-cooler-icon{left:9%;width:clamp(12px,min(2.2vw,3.8vh),30px)}
+#v28-stage #fd-cooler-row .fd-cooler-select{outline:none;border:1px solid var(--owner-line);border-radius:8px;background:var(--fd-shell);color:#eaf9ff;font:700 clamp(8px,1.04vw,16px)/1 system-ui;padding:0}
+#v28-stage #fd-cooler-row .fd-cooler-select[aria-pressed=true]{color:var(--fd-tone);border-color:var(--fd-tone);background:color-mix(in srgb,var(--fd-tone) 25%,#10202a)}
+
+#v28-stage #fd-ship-defense{grid-template-rows:auto minmax(0,1fr) minmax(18px,13%) auto;gap:4%}
+#v28-stage #fd-ship-defense .fd-decoy-adjust{display:grid;grid-template-columns:1fr 1fr;gap:7%;width:47%;min-height:0}
+#v28-stage #fd-ship-defense .fd-decoy-adjust button{display:grid;place-items:center;min-width:0;min-height:0;padding:0;color:var(--fd-tone,#72ecf0);font:800 clamp(10px,1.55vw,21px)/1 system-ui}
+
+@media (orientation:landscape) and (max-height:560px) and (min-aspect-ratio:19/10){
+#v28-stage #fd-owner-main-caption{max-width:30%;font-size:clamp(8px,min(1.5vw,3.25vh),17px);letter-spacing:.055em}
+#v28-stage #fd-owner-main-caption span{min-width:0;overflow:hidden;text-overflow:ellipsis}
+#v28-stage .fd-modebar{height:8%;padding:2px;gap:2px}
+#v28-stage .fd-modebar button{min-height:0!important;height:100%!important;min-width:0;line-height:1;padding:0!important}
+#v28-stage.fd-coolers-integrated .fd-owner-systems #fd-cooler-row{height:11.8%;grid-template-rows:minmax(0,1fr)}
+#v28-stage #fd-cooler-row :is(.fd-cooler-tile,.fd-cooler-select),#v28-stage #fd-cooler-adjust button{min-height:0!important;min-width:0;padding-block:0}
+#v28-stage #fd-cooler-adjust{grid-template-rows:minmax(0,1fr)}
+}
+
+@media (orientation:landscape) and (max-height:560px) and (min-aspect-ratio:19/10){
+#v28-stage.fd-ship-revamp:not(.utility-open):not(:has(#v28-shield-page:not([hidden]))) > button.v40-utility-button[data-control="doors"]{top:69.3%!important;height:5.4%!important}
+}

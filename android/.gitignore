@@ -1,0 +1,15 @@
+*.apk
+*.class
+*.dex
+*.jar
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+*.pfx
+/out/
+/.build/
+/src/assets/nexus_user_click.mp3
+/src/assets/alarm_loop.ogg
+__pycache__/
