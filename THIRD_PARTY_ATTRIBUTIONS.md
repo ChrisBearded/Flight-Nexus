@@ -31,4 +31,4 @@ The original source license and each third-party component's own license remain 
 - RapidOCR/PaddleOCR models — [Apache-2.0 model notice](https://github.com/RapidAI/RapidOCR/blob/main/python/MODEL_LICENSES.md), separately verify dictionaries and fonts.
 - Vosk, FlatBuffers, pygame-ce, OpenCV, NumPy, Shapely, Tesseract and other providers — see actual release-specific pinned provider manifest and included upstream notices.
 
-Before publication: assemble final notices from exact shipped dependencies, resolve the specific media attribution/provenance exceptions in the audit, and verify permissions for any raw asset that will be republished. No broad licensed-rights claim is made by this file.
+The release includes the matching third-party notice archive and corresponding source materials. Raw stock audio, runtime binaries and separately licensed asset inputs are not included as standalone source-repository downloads. The relevant rights holders' terms and exact source/build manifests apply.

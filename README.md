@@ -11,6 +11,23 @@ the included desktop tools independently.
 
 ![Flight Nexus banner](docs/images/flight-nexus-banner.svg)
 
+## Download Flight Nexus
+
+**[Download Windows Setup v0.28.0](https://github.com/ChrisBearded/Flight-Nexus/releases/download/v0.28.0/Flight-Nexus-Setup-v0.28.0.exe)** · 541 MB  
+**[Download Flight Deck for Android v1.1.45](https://github.com/ChrisBearded/Flight-Nexus/releases/download/v0.28.0/Flight-Deck-v164-6943180d823aa1080ad1516e0ed79d7b.apk)** · 6.7 MB
+
+[Release notes, update packages, checksums and notices](https://github.com/ChrisBearded/Flight-Nexus/releases/tag/v0.28.0)
+
+### First-time setup
+
+1. On Windows 11/10 x64, download the Setup executable above and run it. Follow the first-run prompts; pinned prerequisites may require internet and administrator consent. The installer is not Authenticode-signed, so Windows may report an unknown publisher; download only from this repository and verify the listed SHA-256 if needed.
+2. Open Flight Nexus from its Start menu shortcut. Choose the modules you want to use. The app has its own local public-release profile.
+3. For Flight Deck, install the signed Android APK on your phone or tablet. Connect both devices to your trusted home network.
+4. In Flight Nexus choose **Flight Deck MFD**, enable the secure connection, and approve the scoped Windows firewall permission if needed. A secure pairing QR appears for an unpaired device. Open **Pair** on Flight Deck and scan the QR. Keep firewall protection enabled.
+5. Cargo planning works independently, including away from the PC. Live controls use your paired PC and game controls/telemetry as configured.
+
+For future releases, the Windows sidebar notifies you when an authenticated update is available. Prepare it when convenient and confirm installation on normal reopen. On Android, use **Settings → Check for Updates** and follow the download and Android installer prompts.
+
 ## See it in action
 
 ![Flight Nexus 0.28.0 desktop Overview](docs/images/flight-nexus-desktop.png)
@@ -24,23 +41,6 @@ the included desktop tools independently.
 ![Nexus Cargo Organizer, mixed-resource 3D view with synthetic demo contract](docs/images/cargo-organizer-3d.png)
 
 *Nexus Cargo Organizer — actual shared interface with a synthetic two-resource contract auto-organized on the Ironclad grid.*
-
-
-
-## Download and install
-
-**Release staging:** The Windows installer and Android Flight Deck APK will appear in [Releases](https://github.com/ChrisBearded/Flight-Nexus/releases) after the first stable build completes verification.
-
-
-
-1. Download the Windows installer from the latest stable release and run it.
-2. Complete first-time setup, including any optional locally installed voice or
-   camera dependencies.
-3. Open Flight Nexus. Choose the modules you want to use.
-4. For a second screen, install Flight Deck on your Android device, connect to
-   the same trusted home network, and follow the pairing instructions in Flight Nexus.
-5. In Star Citizen, enable the relevant game telemetry and input options
-   described in the module-specific setup guides. No account password is needed.
 
 ## What's inside
 
@@ -69,7 +69,7 @@ of the game's internal disconnect timer.
 ## Updates and support
 
 
-Stable releases will appear on this project's Releases page. Update notifications
+Stable releases are available on this project's Releases page. Update notifications
 are optional: install when you're ready, or continue your current flight and update later.
 Include the application version, affected module, and reproduction steps when
 reporting a problem. Never attach pairing credentials, voice recordings, or logs
@@ -80,6 +80,4 @@ containing private information.
 Flight Nexus is an independent fan utility, not affiliated with or endorsed by
 Cloud Imperium Games or Roberts Space Industries. Star Citizen names and marks
 belong to their respective owners. Third-party code, models, fonts, art and data
-retain their own licenses; final notices and attributions will accompany each
-release. See [credits and sources](THIRD_PARTY_ATTRIBUTIONS.md). Final releases will include exact third-party notices.
-
+retain their own licenses; notices and attributions accompany each release. See [credits and sources](THIRD_PARTY_ATTRIBUTIONS.md) and the release's third-party notice archive.
