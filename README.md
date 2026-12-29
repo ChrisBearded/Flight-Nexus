@@ -13,6 +13,10 @@ the included desktop tools independently.
 
 ## See it in action
 
+![Flight Nexus 0.28.0 desktop Overview](docs/images/flight-nexus-desktop.png)
+
+*Flight Nexus desktop workspace - actual stable Overview from isolated startup verification.*
+
 ![Flight Deck shared cockpit, shown offline in an isolated UI preview](docs/images/flight-deck-cockpit.png)
 
 *Flight Deck — shared cockpit layout, with the Manifest crate icon beside Views.*
@@ -78,3 +82,4 @@ Cloud Imperium Games or Roberts Space Industries. Star Citizen names and marks
 belong to their respective owners. Third-party code, models, fonts, art and data
 retain their own licenses; final notices and attributions will accompany each
 release. See [credits and sources](THIRD_PARTY_ATTRIBUTIONS.md). Final releases will include exact third-party notices.
+
