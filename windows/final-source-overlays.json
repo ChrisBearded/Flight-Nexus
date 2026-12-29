@@ -1,0 +1,1152 @@
+[
+  {
+    "entry": "android-secure-test/all-states-reader.cjs",
+    "bytes": 18718,
+    "sha256": "68c093aa4ae3d13489afba69346d3d4a68185156d746079596f5c371f09ef7c7"
+  },
+  {
+    "entry": "android-secure-test/all_ship_states_preview.py",
+    "bytes": 2161,
+    "sha256": "5e7a1df3bf2ba3617293ff8f86ff2f51f2793641d12e23faa365e1ad787f73f6"
+  },
+  {
+    "entry": "android-secure-test/deck_joystick_bindings.py",
+    "bytes": 3169,
+    "sha256": "f53ac997a95ace62271baffb915abecf9d7dd2adb7c537d1e9214aa6541a03b7"
+  },
+  {
+    "entry": "android-secure-test/emergency_control_v30.py",
+    "bytes": 3862,
+    "sha256": "34a7708793a3c23490d5ee212b04f575fefc1e164cd583ba8e5840efebdc1c1d"
+  },
+  {
+    "entry": "android-secure-test/emma_phase_state.py",
+    "bytes": 2396,
+    "sha256": "6861686c1f295a990bfcfcf98ad9de8242ec003ddb37faf31d898ccaea8e6158"
+  },
+  {
+    "entry": "android-secure-test/fd_ai_state.py",
+    "bytes": 1102,
+    "sha256": "a57323839fd0c514f716761f7c3e20d889dba4f7873641f6162b3bbc679d759b"
+  },
+  {
+    "entry": "android-secure-test/flightdeck_owner_guard.py",
+    "bytes": 1682,
+    "sha256": "2bdcb86c44c4a9a73ecbfdf11a54d8564602a9d59ffbb1c2721037289e57fba3"
+  },
+  {
+    "entry": "android-secure-test/idle_estimate.py",
+    "bytes": 2728,
+    "sha256": "b1d05f26cd7bd235f07580e7c86ce94cfa8ea7fb404261ea423aad57b32c6d81"
+  },
+  {
+    "entry": "android-secure-test/idle_sampler.py",
+    "bytes": 7600,
+    "sha256": "71fd143a5b19671129c6d1b3e2bb5821772a3f8fd4900f4af6e91e11611ae42b"
+  },
+  {
+    "entry": "android-secure-test/joystick_output.py",
+    "bytes": 3325,
+    "sha256": "12d3f0a9e2f7ead0b35bd66d144da5c8250491a4aa4db9159a3362a6bb73fae5"
+  },
+  {
+    "entry": "android-secure-test/manual_cockpit_v60.py",
+    "bytes": 5201,
+    "sha256": "95511fd93f816131c57fa4f6a859a20b33218072176b6c9ca4d71b3d3e368c27"
+  },
+  {
+    "entry": "android-secure-test/on_foot_context.py",
+    "bytes": 3824,
+    "sha256": "07322b48c62cc388a37b17e06050638b2b35b74c8499ad57645d3fbac4655a19"
+  },
+  {
+    "entry": "android-secure-test/pair_qr_window_v51.py",
+    "bytes": 872,
+    "sha256": "557ccf6432d48c4d59e315cb79094b2e052a3691e3cebcd80ebeab8e878d2768"
+  },
+  {
+    "entry": "android-secure-test/pair_qr_window_v56.py",
+    "bytes": 1067,
+    "sha256": "3d57a9080b651441ddb276e566dd84d1f0ce13d5b271d7c327d7475a5803783c"
+  },
+  {
+    "entry": "android-secure-test/power_control_v26.py",
+    "bytes": 2132,
+    "sha256": "f3850aa52e90f4820c55bafc20271227073179e009dcc9d042d909ad75b9a418"
+  },
+  {
+    "entry": "android-secure-test/power_trial.py",
+    "bytes": 3368,
+    "sha256": "84a2f862e7c9f9295ef96b20e290c61a42e437a1e2a0557ea59a9d8b26365eca"
+  },
+  {
+    "entry": "android-secure-test/quick_controls_v26.py",
+    "bytes": 3306,
+    "sha256": "64d6da36baf1bc22822aa5df49bddb8357cc92aad4737de66803eecd60768a00"
+  },
+  {
+    "entry": "android-secure-test/secure_bridge_manual_v60.py",
+    "bytes": 23013,
+    "sha256": "a2ef18886e3d2a0202ce9a9ca51e48ff14626c0a12f06266a2c2973879ff7afa"
+  },
+  {
+    "entry": "android-secure-test/shield_trial.py",
+    "bytes": 5210,
+    "sha256": "7bd6b003e29484b2ac5df8486e6233040ae499ed23c5cfe80d6d4d705932afc2"
+  },
+  {
+    "entry": "android-secure-test/ship_lights_preview.py",
+    "bytes": 774,
+    "sha256": "f53c5967315dff3e3a3c6defad72bb5694cce1313914eb9d7821b0c4ff8bb2c2"
+  },
+  {
+    "entry": "android-secure-test/ship_states_preview.py",
+    "bytes": 975,
+    "sha256": "7bc93f8f9bac2ae2e676799804fe0683305e939bafb679737109504f510024db"
+  },
+  {
+    "entry": "android-secure-test/ship_states_worker.py",
+    "bytes": 3603,
+    "sha256": "a8fe08c3182be41ff9b78778c7b2f378a25bfa601e5ef614a29d817b4dcd3b7d"
+  },
+  {
+    "entry": "android-secure-test/ship_status_owner.py",
+    "bytes": 1755,
+    "sha256": "f3df2d0a0ac974cedab4f777e8283b2d2983fd62a65f99a58e81fed17a45fffc"
+  },
+  {
+    "entry": "android-secure-test/telemetry_credential.py",
+    "bytes": 1467,
+    "sha256": "d942b99521ad808616ef20e17caa6877b22020bfce3c9e52f34b9730ddac1bc7"
+  },
+  {
+    "entry": "android-secure-test/universal_bindings.py",
+    "bytes": 5507,
+    "sha256": "b1e18b1f338850e17690bcea2e80ea1cff42d5ee78bb722c37196c748273d85d"
+  },
+  {
+    "entry": "android-secure-test/universal_digital.py",
+    "bytes": 3728,
+    "sha256": "0e60aef241ba314636c8a1f47e69b976bf3138ceb5a1b8361eacb4eb57772ca6"
+  },
+  {
+    "entry": "app/apply_fixture.py",
+    "bytes": 14908,
+    "sha256": "00efd6b51f1d35cec7353c4a24704493a09bf24270fb6d14bf98d0c7b0e9e08d"
+  },
+  {
+    "entry": "app/auto_cockpit_theme.py",
+    "bytes": 7221,
+    "sha256": "6fddcb380c1b1d9cc7a30883abefc94c792b0a13e87962256454ed80b0e04af5"
+  },
+  {
+    "entry": "app/auto_voice.py",
+    "bytes": 5412,
+    "sha256": "ec11cd27b8c8862e8a72b56bc4b6feeec8af83f61f0a925c1d42713900032680"
+  },
+  {
+    "entry": "app/auto_voice_worker.py",
+    "bytes": 6587,
+    "sha256": "9977dd8e1ed31440fdaf77999055c20990f1bd84af1c83394d408d8f5d69b632"
+  },
+  {
+    "entry": "app/binding_suggestions.py",
+    "bytes": 2520,
+    "sha256": "a948a6fae55f18d47716f97a5f1b980b1c9c14ea32f38f1167441745496324b2"
+  },
+  {
+    "entry": "app/camera_device_picker.py",
+    "bytes": 2673,
+    "sha256": "66f2d5cb8d610993cabea6d2109dc5c5cdacf79d48734cef80b9f16c21c87266"
+  },
+  {
+    "entry": "app/cities.json",
+    "bytes": 9414,
+    "sha256": "17e6d18dc7a1b281a07acd4f93afade34b4f5a467eb94de1532d1e6af3d0f6aa"
+  },
+  {
+    "entry": "app/cockpit_theme_detector.py",
+    "bytes": 13417,
+    "sha256": "06cc8987a7b1c906c0a8fe460e2d06754804f63ab26527eb33d6391b94731baa"
+  },
+  {
+    "entry": "app/command_center.py",
+    "bytes": 16095,
+    "sha256": "f43cb2eafcf912f3426b917f57fb2a4f17a785f738d50ce22649fa1713af0e37"
+  },
+  {
+    "entry": "app/command_center_app.py",
+    "bytes": 4989,
+    "sha256": "7deb03870fdb7e830fed0fc44c43a5e19433ca72805ed6212d6e483627ac151a"
+  },
+  {
+    "entry": "app/command_center_privacy.py",
+    "bytes": 643,
+    "sha256": "f1d374a02af0d54752a3cdf42902e9cd386877f8434bf41259fd8bbb0fd43947"
+  },
+  {
+    "entry": "app/dashboard.py",
+    "bytes": 9534,
+    "sha256": "78738d558fe9e8cd7f4f74bd31bfadf559b6b0e421ad302e75d63514360e3697"
+  },
+  {
+    "entry": "app/deck_joystick_bindings.py",
+    "bytes": 3169,
+    "sha256": "f53ac997a95ace62271baffb915abecf9d7dd2adb7c537d1e9214aa6541a03b7"
+  },
+  {
+    "entry": "app/dialog_chrome.py",
+    "bytes": 1109,
+    "sha256": "1b30c6a06c02c587aaa4cd7ebb18c5a99a2ab7340ba719c7263c01ff002948f2"
+  },
+  {
+    "entry": "app/docking.py",
+    "bytes": 4812,
+    "sha256": "fb0449f94baf64b5ba3768ef8a07dd2d707341a65448a08ba6d204028f3f6758"
+  },
+  {
+    "entry": "app/DRIVE_CATALOG_NOTICE.txt",
+    "bytes": 418,
+    "sha256": "77110f7def32eacac4752e3eb401a31b138a3460d981f98978b195c215f36327"
+  },
+  {
+    "entry": "app/emma_desktop_portrait.py",
+    "bytes": 2886,
+    "sha256": "fbba5d85c94bf1446dfaf4491164aef3f19cf1c724e9148621436bbc05552870"
+  },
+  {
+    "entry": "app/emma_phase_state.py",
+    "bytes": 2396,
+    "sha256": "6861686c1f295a990bfcfcf98ad9de8242ec003ddb37faf31d898ccaea8e6158"
+  },
+  {
+    "entry": "app/emma_visual_controller.py",
+    "bytes": 3015,
+    "sha256": "7bf96551e3ecda61df01548d4ee948e142de28d663ad4656fe7258885f31cbed"
+  },
+  {
+    "entry": "app/epic_accordion_ui.py",
+    "bytes": 13986,
+    "sha256": "889453b37a47bb0dbf7ef76934b92ca2a82a389b877c5b2620e3dcc318d07d3f"
+  },
+  {
+    "entry": "app/epic_native.py",
+    "bytes": 1536,
+    "sha256": "208f6522a6ee307e03e4d7b2fcbb66db56114a21264a4f51ad50d9713272510d"
+  },
+  {
+    "entry": "app/epic_native_v11.py",
+    "bytes": 16316,
+    "sha256": "c8e4b3969e7dd5e6ced20b9d3dd5b943c8c63f813eea354e9982d1f13274fdc0"
+  },
+  {
+    "entry": "app/epic_premium_ui.py",
+    "bytes": 10647,
+    "sha256": "d8e76b95afb0240e31dd73ac8fcf5e27991c083cc3b9d0f4273d475b2c0d4259"
+  },
+  {
+    "entry": "app/fd_ai_state.py",
+    "bytes": 1102,
+    "sha256": "a57323839fd0c514f716761f7c3e20d889dba4f7873641f6162b3bbc679d759b"
+  },
+  {
+    "entry": "app/flightdeck_dialog_palette.py",
+    "bytes": 1814,
+    "sha256": "f9c3a22b4e25253bc938f092abb22d36682607a8a433aa9c8f52e0dc43748d8d"
+  },
+  {
+    "entry": "app/flightdeck_install_artwork.py",
+    "bytes": 10275,
+    "sha256": "ef2ea89f851f42b7b935e94704aced73c931fe1bddef3975bd4258414d2f00d5"
+  },
+  {
+    "entry": "app/flightdeck_release_panel_v62.py",
+    "bytes": 698,
+    "sha256": "739b19cd6bbda7b77096218f40dd7a7d90df1e168b957dae599430d8a8f8a3f4"
+  },
+  {
+    "entry": "app/flightdeck_setup_nexus_v62.py",
+    "bytes": 23162,
+    "sha256": "1981bbff0fa2887e8a88fdb7e6a12fa76fe70ee2ad93b84b3473e3630419e959"
+  },
+  {
+    "entry": "app/flightdeck_setup_v60.py",
+    "bytes": 27053,
+    "sha256": "b1d99d376f892f2f2a79990b6194e077f5af9e5e0b343558d7eebe9551f8e627"
+  },
+  {
+    "entry": "app/flight_nexus_owner_head_v26.py",
+    "bytes": 10432,
+    "sha256": "dcd97a0ed4a6c443665d012ed48bc995d03c7f01a1c929fa22c261bc71270da6"
+  },
+  {
+    "entry": "app/flight_nexus_v04.py",
+    "bytes": 6146,
+    "sha256": "c0a24e1f945741f3e803b0f20c92bfe34be2a0d3fc51f8d4ae75cc82b1fc1b21"
+  },
+  {
+    "entry": "app/flight_nexus_v05.py",
+    "bytes": 2591,
+    "sha256": "3ce687dff4bf532d3da9245b51a86f0ab45c9e6d39d734b75e5b217ced3d6f31"
+  },
+  {
+    "entry": "app/flight_nexus_v06.py",
+    "bytes": 5282,
+    "sha256": "d6520a7e63dd8febdd45ee5160e9c4b85497c22911510bfaff4f97c5193dc66b"
+  },
+  {
+    "entry": "app/flight_nexus_v07.py",
+    "bytes": 2014,
+    "sha256": "45d31ff1eb2aed6c0bac54978f7f75cf22ccf06e0441a3cd4b997713f33a7d7a"
+  },
+  {
+    "entry": "app/flight_nexus_v08.py",
+    "bytes": 1962,
+    "sha256": "68dd3f747f70490c1451a9cafe37eb3179f0c56bd47495b437dcc7e66c11854e"
+  },
+  {
+    "entry": "app/flight_nexus_v09.py",
+    "bytes": 2004,
+    "sha256": "8312be3191550121a9e5a6f46cc6ad47b9a26ff500d37ee2553c7850bacaa1c8"
+  },
+  {
+    "entry": "app/flight_nexus_v10.py",
+    "bytes": 7590,
+    "sha256": "f1b6f3007edca2930b4993ee85be23993a27550faf5ef25bb33a057912ebb30b"
+  },
+  {
+    "entry": "app/flight_nexus_v11.py",
+    "bytes": 6162,
+    "sha256": "b2207f02a9239ea618dcb5a87ccabf72d8f13111dd8f206dc027c9b9edfd0b07"
+  },
+  {
+    "entry": "app/flight_nexus_v12.py",
+    "bytes": 4314,
+    "sha256": "c334e90afdc5a0bb292914dcd5bcea311c4d012b012aba7415c311e75b856111"
+  },
+  {
+    "entry": "app/flight_nexus_v13.py",
+    "bytes": 4176,
+    "sha256": "7f06d258911d665aa205dd27f0bfff6dafbf62218e0c8c6efba6e2d6fd234456"
+  },
+  {
+    "entry": "app/flight_nexus_v14.py",
+    "bytes": 3244,
+    "sha256": "f520b9658c6cd0954db692672fed290487b4b2096eafb388c5188e614ecd6ade"
+  },
+  {
+    "entry": "app/flight_nexus_v15.py",
+    "bytes": 2310,
+    "sha256": "e08737e54ef2d0cd0c77a4dcf2d623e128f00812cb7bb34fff26d2c080b0bb5a"
+  },
+  {
+    "entry": "app/flight_nexus_v16.py",
+    "bytes": 4252,
+    "sha256": "a0a8f73fcb4ca2ea2af8b9a5fe085bdff5b3d27a5dd7d9447dbd34644ae5237f"
+  },
+  {
+    "entry": "app/flight_nexus_v17.py",
+    "bytes": 15034,
+    "sha256": "4ffebdf20d1d4ab9e8c6e185415cf301dec6a3720896ced7430cbcb8b6c29a0a"
+  },
+  {
+    "entry": "app/flight_nexus_v18.py",
+    "bytes": 10980,
+    "sha256": "aff4d04e3b9cce8bf2e2b2a078120eb3c21c408f6b24f1dfae30c346a383ef11"
+  },
+  {
+    "entry": "app/flight_nexus_v19.py",
+    "bytes": 2389,
+    "sha256": "c53fa06a6beae592664af45b1af6ff3511c7e4ed77a3fe771cef5f36faf79fa5"
+  },
+  {
+    "entry": "app/fps_compass.py",
+    "bytes": 1566,
+    "sha256": "6f55f7dd4e5cf42332b1f895f6060f81f6307cabd7edba04d63cf96f13ce880c"
+  },
+  {
+    "entry": "app/generator.html",
+    "bytes": 5927,
+    "sha256": "7928f05b597a3e9da1d96624f4f3f3740a87f82889f03e4bc944918602915244"
+  },
+  {
+    "entry": "app/github_transport.py",
+    "bytes": 11059,
+    "sha256": "675296d20ebe330a6a274ca25e83394af9bc428da06f508b6629a29ca135e40b"
+  },
+  {
+    "entry": "app/head_integrated_owner_v26.py",
+    "bytes": 24044,
+    "sha256": "d1e0d3fa476933f4bbab3a24437d8cc279e71f05d8d894977e45dd02b3444685"
+  },
+  {
+    "entry": "app/head_native.py",
+    "bytes": 5922,
+    "sha256": "052a1567fcafe04cbfeb81d9a79c13bb563ee4783c133fdf559f8e962f884ec9"
+  },
+  {
+    "entry": "app/head_native_v08.py",
+    "bytes": 9686,
+    "sha256": "796fdea1323b1257d1c3ffa1a130a9c199b1f798b65f2cfa6868942d9e4315ce"
+  },
+  {
+    "entry": "app/head_native_v09.py",
+    "bytes": 10860,
+    "sha256": "6b6676daed0b4a2f2660c9def2f492a52c8ec0ef1c4fa34e48c097aa462ddd2e"
+  },
+  {
+    "entry": "app/head_optical_ui.py",
+    "bytes": 10893,
+    "sha256": "6797d737bbc0b1ba1ed59f0467eadece75777a218c3cd3c6ade04273860d3484"
+  },
+  {
+    "entry": "app/head_premium_ui.py",
+    "bytes": 13624,
+    "sha256": "c614548a996c6fcd008f2802b00c90535c25974c2ed2a269735cf74b115f0530"
+  },
+  {
+    "entry": "app/head_privacy.py",
+    "bytes": 4305,
+    "sha256": "70301c776c08f506ff3727202b884f88ff02c5e78f19605392cfac0c698080ba"
+  },
+  {
+    "entry": "app/head_profile.py",
+    "bytes": 4536,
+    "sha256": "9c056cd9d6d16a812877f64a9a19ebbed56efc8b3ef5f3614d61b38510affa7f"
+  },
+  {
+    "entry": "app/head_starter_profile.py",
+    "bytes": 3326,
+    "sha256": "0fb0b14cd93d34caa6a2d476011be1fa2354f2464da73d4fd4d9967c8cb66a54"
+  },
+  {
+    "entry": "app/joystick_capture.py",
+    "bytes": 865,
+    "sha256": "6defeb093c490d9c826c149d7391f4a1ba6e083c15ea718b07f5e09d8a92e358"
+  },
+  {
+    "entry": "app/joystick_output.py",
+    "bytes": 3325,
+    "sha256": "12d3f0a9e2f7ead0b35bd66d144da5c8250491a4aa4db9159a3362a6bb73fae5"
+  },
+  {
+    "entry": "app/joystick_reader.py",
+    "bytes": 2463,
+    "sha256": "00256f034e6d02ca1df94677d79f47e228054625b3aed723130c433f65634c57"
+  },
+  {
+    "entry": "app/keybind_review_ui.py",
+    "bytes": 4965,
+    "sha256": "0e2470ccd209bfe0e7f6bf32fec1e7daf4cc571975d70878fb5d56adfdde4a1a"
+  },
+  {
+    "entry": "app/launch_candidate.py",
+    "bytes": 4238,
+    "sha256": "eb0378f17bcab436acdcd30f0c55f88b3b2c37816899f3935349d03c80e7a1dd"
+  },
+  {
+    "entry": "app/live_palette.py",
+    "bytes": 10998,
+    "sha256": "d048668207b7b606eed13c3d090e7ae9ced63be99056eb5478a343949e00e8a0"
+  },
+  {
+    "entry": "app/MEDIAPIPE_PRIVACY_NOTICE.txt",
+    "bytes": 1621,
+    "sha256": "11badfdf17dc313425858f3b6f5e3c2f396a69f41e882a813999a6f317dddce3"
+  },
+  {
+    "entry": "app/mfd_companion_ui.py",
+    "bytes": 384,
+    "sha256": "931b2568cdaddad68f982f16857b5931baf8c5f188c3619b95fbfd6ac25dba95"
+  },
+  {
+    "entry": "app/mfd_display_state.py",
+    "bytes": 1308,
+    "sha256": "4fc16ab0b8a0405bfa81e45e54c6c6bbb6b5d11c185f6d7502aaa1bcb8615e2e"
+  },
+  {
+    "entry": "app/modules.json",
+    "bytes": 507,
+    "sha256": "b7e09d91e7a6bfb6ad68d7e724a32f20478a4007dd927f4eca4087eb25dde667"
+  },
+  {
+    "entry": "app/module_hero_banner.py",
+    "bytes": 2143,
+    "sha256": "2ade7b72f7fe50c44363afe04a1d4d2fc193dc080d6576623f892ab1cb459f09"
+  },
+  {
+    "entry": "app/moons.json",
+    "bytes": 67851,
+    "sha256": "6ba33921637e20c77f297f227b696bcadaee7309ee50a310a63829c1ace86f73"
+  },
+  {
+    "entry": "app/navigation_catalog.py",
+    "bytes": 6367,
+    "sha256": "0637caacc619ed3a1a8624334da29dd760a9ab66e7b20e22236e49891d058fea"
+  },
+  {
+    "entry": "app/navigation_live.py",
+    "bytes": 25363,
+    "sha256": "a63177ca6a28b59fa462441ea9a071d561985f22a110b8137b84799c2f6cdd82"
+  },
+  {
+    "entry": "app/nexus_scroll_theme.py",
+    "bytes": 1867,
+    "sha256": "a27deef81d1fc87ab1d4824932603630b80cb415f7a782edf54751225aed0f3b"
+  },
+  {
+    "entry": "app/nexus_workspace_refresh.py",
+    "bytes": 3058,
+    "sha256": "ce89f85c119fc901a49ce2799c0812f0f1794c6f58ebf198029f38bbcff63a7d"
+  },
+  {
+    "entry": "app/on_foot_keybind_ui.py",
+    "bytes": 5552,
+    "sha256": "53f0cf29c3adb7be02227f39017be30583e345e8b6b656899c8ffd024d7dec71"
+  },
+  {
+    "entry": "app/outposts.json",
+    "bytes": 216612,
+    "sha256": "4d70c756c98aa2a12df32d771c0f14eb4b3b936e0d92f3382979ef8e335db639"
+  },
+  {
+    "entry": "app/planets.json",
+    "bytes": 245536,
+    "sha256": "aa46e9f7c4e8e0bb39ed7a2a68259d33629211b68c43a622843ba87ef9908fc6"
+  },
+  {
+    "entry": "app/poi.json",
+    "bytes": 513544,
+    "sha256": "ea719edaba97ef9eaee91e1e26dab7ac52ee249965d73117c7112a4cf4e0a301"
+  },
+  {
+    "entry": "app/provider-manifest.json",
+    "bytes": 156638,
+    "sha256": "a0232193841498b2391f59c0ec685f0fc34bce74f6bbbad5189a7a8fc35572ed"
+  },
+  {
+    "entry": "app/provider_setup.py",
+    "bytes": 14989,
+    "sha256": "8f0fcec614babe6cf754a40bdb137884e72544e0c2d1a0a7225dc2464dcbf797"
+  },
+  {
+    "entry": "app/public-fixture-notice.txt",
+    "bytes": 413,
+    "sha256": "e7e7a9ff3badbab390d867d8261b89043b77019f966e98870a291f90f4126801"
+  },
+  {
+    "entry": "app/public_bootstrap.py",
+    "bytes": 7845,
+    "sha256": "b433cb0f8a85d87edb9df11a743e0fa83af5cbafb346191d8878c87ea2789c2d"
+  },
+  {
+    "entry": "app/public_update_card.py",
+    "bytes": 3921,
+    "sha256": "2d09ba6fe51423da21d3229cc9649e6e98e34ce2528f2b73f9250e472f71c7a1"
+  },
+  {
+    "entry": "app/public_update_notice.py",
+    "bytes": 6455,
+    "sha256": "ed9a0bedcc942a3ab5f2b6a7006558e16aa780e16d5f0cb1a0c1b66a01ca12b4"
+  },
+  {
+    "entry": "app/public_update_provider.py",
+    "bytes": 4354,
+    "sha256": "8dee79a096bebb58ec6abbf989e97242c41f807ad18da2c019494a1a9e02df04"
+  },
+  {
+    "entry": "app/recenter_bindings_v28.py",
+    "bytes": 10611,
+    "sha256": "7832ca1427e81c47e434f7facf5d6d171ee2f0ee1e5e1d57676ecf7a70c8d3f8"
+  },
+  {
+    "entry": "app/route_plotter.py",
+    "bytes": 23198,
+    "sha256": "b78110e472c5dfee047797d967c8880f10bfb8e2e7cb6c09a6ad06d193c834b1"
+  },
+  {
+    "entry": "app/sc_keybind_import.py",
+    "bytes": 3555,
+    "sha256": "ba1ca4bd3a2a07f0f74a358f6672dac2010787a2cabd1cd21e0112d5b5f87632"
+  },
+  {
+    "entry": "app/ship_voice_ui.py",
+    "bytes": 41653,
+    "sha256": "3b131f20cb64a12c0bb8744d0e4627b58ed23884fe028204f0a4312b887474c5"
+  },
+  {
+    "entry": "app/space_stations.json",
+    "bytes": 120239,
+    "sha256": "a2279e425435d68cb8d2b30fcf7f52e13b12689c6eeb2d3dfdf0e380b0ee9d4a"
+  },
+  {
+    "entry": "app/stable_provider.py",
+    "bytes": 18990,
+    "sha256": "29611eaf2b7164ce99965c5d292c649d6cd18a1b9edb7d7b7ba5aff08e19295e"
+  },
+  {
+    "entry": "app/starter_seed.py",
+    "bytes": 3132,
+    "sha256": "82fd2a4e7f75243965f0108e223dccd97d61157d1043bb6dd0ae989da247fce0"
+  },
+  {
+    "entry": "app/system_requirements.py",
+    "bytes": 7015,
+    "sha256": "af0830e7a3ce97ed0fa6ec8421f5c84ed9961546cf634578c07c4586be0acb40"
+  },
+  {
+    "entry": "app/telemetry_auto_theme.py",
+    "bytes": 2135,
+    "sha256": "cd44a85f8b08087f54baa7c47fbc0ba5feff86dd3a12fc2394cf7f46b5739c67"
+  },
+  {
+    "entry": "app/telemetry_session.py",
+    "bytes": 1723,
+    "sha256": "be54d092342f5521f46e2f70f405d48c3a0c3fb50eb6fa03ad770108d7d75e03"
+  },
+  {
+    "entry": "app/theme_engine.py",
+    "bytes": 9964,
+    "sha256": "04e26a9806094c6e523f3c5cb4973b1eae0ec41ca280e1d91b4a7da01d7ef7fd"
+  },
+  {
+    "entry": "app/THIRD_PARTY_ACCELA_NOTICE.txt",
+    "bytes": 1030,
+    "sha256": "9de77d47d324f42f7f008d01b5b1d077c8b1913b0203921b4f4cdaaac8f30fc0"
+  },
+  {
+    "entry": "app/universal_bindings.py",
+    "bytes": 5507,
+    "sha256": "b1e18b1f338850e17690bcea2e80ea1cff42d5ee78bb722c37196c748273d85d"
+  },
+  {
+    "entry": "app/universal_ui.py",
+    "bytes": 18775,
+    "sha256": "bd62c4342f6d52a7a6956b48df120863ef75134f3da100767006778377139412"
+  },
+  {
+    "entry": "app/updates_hotfixes_preview.py",
+    "bytes": 10180,
+    "sha256": "9a76ab93607e58efefd9b3935296a09538d36e4dbd46be34bfb9e719f733e9cc"
+  },
+  {
+    "entry": "app/visual_chrome_v2.py",
+    "bytes": 2837,
+    "sha256": "0d65695ccb5898f3fb5705640f8e760b17b15ec380ab76913c5d392c51d087d2"
+  },
+  {
+    "entry": "app/voice_command_portrait_v28.py",
+    "bytes": 5484,
+    "sha256": "c62bcb82c65a88495261626d9e20c7f12229c12d62ce5f0c4a7ec7037195effb"
+  },
+  {
+    "entry": "app/voice_layout_v15.py",
+    "bytes": 5064,
+    "sha256": "3c5766ddda28aeb96e745f59bcaabcd1212162f0955d0e2344b43a3bc0b7a6dc"
+  },
+  {
+    "entry": "app/voice_native.py",
+    "bytes": 9311,
+    "sha256": "48114368542915cd04ee4417ba9107ea1b78242fd633c795182cec8a1085a85c"
+  },
+  {
+    "entry": "companion/bridge.py",
+    "bytes": 7660,
+    "sha256": "2b22edacbcbea5664939e9bfef582583902bab84634ee3bc6f23ba7f25ced260"
+  },
+  {
+    "entry": "companion/mfd_palette_catalog.json",
+    "bytes": 4271,
+    "sha256": "67f266641343dd36ef8cfce07ea17d88bdb411e6c2c73dfb1d2551fa1e23899d"
+  },
+  {
+    "entry": "companion/mfd_palette_source.py",
+    "bytes": 867,
+    "sha256": "5ef9a08d4968eeb67d56466f7a66a975b4c2ace27aeb635bb04f4c445f7827bb"
+  },
+  {
+    "entry": "remembered-device-prototype/mfd_remembered_devices.py",
+    "bytes": 6295,
+    "sha256": "452c18686854e82387c454256ea72996d352470fcf7f8710c7a090b8dd2f5dd2"
+  },
+  {
+    "entry": "app/assets/CUSTOM_CLICK_LICENSE.txt",
+    "bytes": 511,
+    "sha256": "b8b4902024e114b2db777c531b4aaf6f0c2a64736bd2c2dc465b8a6f000c2d37"
+  },
+  {
+    "entry": "app/assets/nexus-cargo-organizer.html",
+    "bytes": 127380,
+    "sha256": "963cd94274047ca9299f7f0aceedac3449b2685c668c313c46d093a511e1c8cc"
+  },
+  {
+    "entry": "app/head_custom_v26/accela_filter_qa.py",
+    "bytes": 4428,
+    "sha256": "dbc913308ef6ae735950e20a1985b6e8c9728a59cc30a4da93f89861c8a7857e"
+  },
+  {
+    "entry": "app/head_custom_v26/baseline-v20.json",
+    "bytes": 523,
+    "sha256": "8f1d87598461a04d60ce6f97384171a206c0f1334030ad9436d895ced3306bad"
+  },
+  {
+    "entry": "app/head_custom_v26/center_deadzone_v14.py",
+    "bytes": 1833,
+    "sha256": "7fd32c37bc14b3bdce157f053b657f0376f4e271e3d7de8b2a8b23d13495cffd"
+  },
+  {
+    "entry": "app/head_custom_v26/curve_preview_v27.py",
+    "bytes": 3975,
+    "sha256": "bd8f2734e834074a94497a87c2fd83449bc3d619f792488d87840819f310a136"
+  },
+  {
+    "entry": "app/head_custom_v26/face_overlay_v26.py",
+    "bytes": 1814,
+    "sha256": "716c5505a86a1d86fbda4c6e8e0b2f10792c652eecdc7a633e65a3093a4999d5"
+  },
+  {
+    "entry": "app/head_custom_v26/freetrack_output_v2.py",
+    "bytes": 6388,
+    "sha256": "a1edba8d8d14c51f8302c257ad9cfb323abe1b87bd0657604e9402e5b84b5a3a"
+  },
+  {
+    "entry": "app/head_custom_v26/game_orientation_v8.py",
+    "bytes": 370,
+    "sha256": "389eb9203f042af62584ee67c41a474a686da612d72ee0ba04ffb65d734d7689"
+  },
+  {
+    "entry": "app/head_custom_v26/joystick_reader.py",
+    "bytes": 2463,
+    "sha256": "00256f034e6d02ca1df94677d79f47e228054625b3aed723130c433f65634c57"
+  },
+  {
+    "entry": "app/head_custom_v26/joystick_response_v15.py",
+    "bytes": 2535,
+    "sha256": "ed1654e1d125df44857b2d6ceedb3284585974dbe8d9e9e3e17c446ba14df299"
+  },
+  {
+    "entry": "app/head_custom_v26/mediapipe_pose_adapter.py",
+    "bytes": 4492,
+    "sha256": "3f9f4f2dc68338d51a95b6c3ecff841dac5bfb846afe9699c88dd0eb1b53f131"
+  },
+  {
+    "entry": "app/head_custom_v26/motion_profile.py",
+    "bytes": 3350,
+    "sha256": "edfb7738e90b0c7c0d312bf233cba80a539a84ad5b18ff9cb88e39faab7fdacf"
+  },
+  {
+    "entry": "app/head_custom_v26/neural_pose_v11.py",
+    "bytes": 6143,
+    "sha256": "16ced9e120706db3d65262f736ac036ecdede8d2ebfb5d201b3e30363b6cf29b"
+  },
+  {
+    "entry": "app/head_custom_v26/neural_pose_v13.py",
+    "bytes": 3997,
+    "sha256": "021e13f0ebad941cc1ef8ccb74480eddea3ee8c8c71adf2ba64a268240eaaae7"
+  },
+  {
+    "entry": "app/head_custom_v26/outer_stability.py",
+    "bytes": 2363,
+    "sha256": "6e44716c23c3daa06812646bb83193fb48d89e942a50d0adf33d939afa43df60"
+  },
+  {
+    "entry": "app/head_custom_v26/pitch_continuity_v13.py",
+    "bytes": 1317,
+    "sha256": "ae36949b25819423b07ef119c275505a63936428ea57e73cb9002cd1f20dd42d"
+  },
+  {
+    "entry": "app/head_custom_v26/pitch_hold_v17.py",
+    "bytes": 2018,
+    "sha256": "d47930e8074e370f2d8a9664c9cc6da0f8d4c388653c16f634e122090c026686"
+  },
+  {
+    "entry": "app/head_custom_v26/pitch_stability.py",
+    "bytes": 2811,
+    "sha256": "cf7d2664d2144494e3514872ec09976b5edc808c846b914dd9665365c9ad277d"
+  },
+  {
+    "entry": "app/head_custom_v26/response_v9.py",
+    "bytes": 3524,
+    "sha256": "2f7014588e64462c4a708cc0a28470b660a90cfda6eb19b14903ecb3cbdacdfa"
+  },
+  {
+    "entry": "app/head_custom_v26/side_stability_v16.py",
+    "bytes": 3681,
+    "sha256": "c4dcc1c1c279c5a410ac983ba7b6fe6a8d941b7588144a77af9f365d910f5ebf"
+  },
+  {
+    "entry": "app/head_custom_v26/stable-starter-v1.json",
+    "bytes": 309,
+    "sha256": "9226600fbbafcc5d253f3e27bd0be47271ef732e7a65c159831cc3ffc0851ea2"
+  },
+  {
+    "entry": "app/head_custom_v26/stable_angles.py",
+    "bytes": 2633,
+    "sha256": "4775b19fe5f539e11f31dd0e90f5124779866e96f3c35a40935c7a701fa97225"
+  },
+  {
+    "entry": "app/head_custom_v26/stable_angles_v9.py",
+    "bytes": 1634,
+    "sha256": "341ebcc6c1355ac3181cd7c4ca66673091e84b4bc1174ca97b70be8578122583"
+  },
+  {
+    "entry": "app/head_custom_v26/tracking_core_v26.py",
+    "bytes": 48739,
+    "sha256": "fc1d37a7a233439f1294c57b2c4c19f8cb56790b5717e63191a85c59794209a2"
+  },
+  {
+    "entry": "app/head_custom_v26/yaw_curve_v18.py",
+    "bytes": 2053,
+    "sha256": "d36121a0ea78f41d8d315d7cb95d17839d8a77a014374cf4b1d1bd8bc6531cc6"
+  },
+  {
+    "entry": "app/third_party/README_NOTICES.md",
+    "bytes": 2697,
+    "sha256": "563638eb2dcbe00361d2a9ea8d368e23b73a02b735b6c312006fd1b3578f508d"
+  },
+  {
+    "entry": "app/third_party/third_party_packages_qa.json",
+    "bytes": 23993,
+    "sha256": "dcbc611051aec1aabfe20af34ad553706dca59b5ebe42ad2ca7e8e04f4955631"
+  },
+  {
+    "entry": "app/voice_module/build_support.py",
+    "bytes": 2989,
+    "sha256": "72494da17a48fdb31d2368dd4406839633877c39f3b1ba43bdf8d5be6ef2569f"
+  },
+  {
+    "entry": "app/voice_module/continuous_hold.py",
+    "bytes": 3195,
+    "sha256": "77dc7007d1e974a203779cf4ff5de0f650f0068c5b21f0d62a30cd7a374a05dd"
+  },
+  {
+    "entry": "app/voice_module/door_overlay.py",
+    "bytes": 6796,
+    "sha256": "a879cf5f397806a19d20a8a0d9a670e3574afbdc559b46449059ef80b0da550e"
+  },
+  {
+    "entry": "app/voice_module/dynamic_chain.py",
+    "bytes": 6484,
+    "sha256": "fbc396aca85b69116b84d3e2749fa5ffd2fd5ecd659adb4ad64367fba7957062"
+  },
+  {
+    "entry": "app/voice_module/fast_wake_bridge.py",
+    "bytes": 3119,
+    "sha256": "af070a07fa76090b74843b032ba349d4d5ba242dca288c65c7f32c22fdcda1b4"
+  },
+  {
+    "entry": "app/voice_module/holographic_mic_owner.py",
+    "bytes": 7898,
+    "sha256": "73c5e20655c9065a6b2da68226a2fb024ae0ddfbe04d7bb908f87d4d69f31ea8"
+  },
+  {
+    "entry": "app/voice_module/hybrid_decoder.py",
+    "bytes": 3265,
+    "sha256": "ee254296d761fe26dd2cebbfaeb50239321d1b860ca8ce5f991aa7bfc764bfae"
+  },
+  {
+    "entry": "app/voice_module/hybrid_handoff.py",
+    "bytes": 4792,
+    "sha256": "481a5f426469a8e469b248cb11fb101d7cbd430fec477a6fca8bf9c608b895a6"
+  },
+  {
+    "entry": "app/voice_module/hybrid_speech_test.py",
+    "bytes": 13856,
+    "sha256": "b45e06f569c51ef7aebe8c11cc5e9fd881beee886c15aec58697f0a6847c92fc"
+  },
+  {
+    "entry": "app/voice_module/joystick_tools.py",
+    "bytes": 8341,
+    "sha256": "e9d82288981e3fc22367a77a79d2d1b1843200878ccc4672d954335aca89b335"
+  },
+  {
+    "entry": "app/voice_module/mic_meter_ui.py",
+    "bytes": 2767,
+    "sha256": "9e41fc6b4c5d900ac80e50b7157311376db8f86e6ab48fabede9eb959c8c2590"
+  },
+  {
+    "entry": "app/voice_module/owner_voice_halo.py",
+    "bytes": 16958,
+    "sha256": "09bdc151da2f6c21c7d1feecd06f27dfff08329694db6c2c8569b2483a77eeee"
+  },
+  {
+    "entry": "app/voice_module/repeat_tools.py",
+    "bytes": 2143,
+    "sha256": "2c54617234d6424829549d2a030a0d1828c1237005ec3ab6ed6a9d04e1194cef"
+  },
+  {
+    "entry": "app/voice_module/sequence_editor.py",
+    "bytes": 10368,
+    "sha256": "cc360d0cc4baf7f11063086b9c5fe156a126eab51ad684190d9abd3c2205c58b"
+  },
+  {
+    "entry": "app/voice_module/sequence_tools.py",
+    "bytes": 2249,
+    "sha256": "74c85e28964d398df729ceb3c35063d8d60bcc26507c4403d8e8eb11b35c7e1a"
+  },
+  {
+    "entry": "app/voice_module/serenity_companion.py",
+    "bytes": 140501,
+    "sha256": "8bfbb2243268af8fef33d36572f6f93f87ae8ada9297b8de03b3bb273649f926"
+  },
+  {
+    "entry": "app/voice_module/serenity_core.py",
+    "bytes": 39869,
+    "sha256": "9dda39bc672500f03ab9d738d3cd54ca9bcad94309f19e15782bc93fc583cae9"
+  },
+  {
+    "entry": "app/voice_module/serenity_modern_ui.py",
+    "bytes": 64044,
+    "sha256": "ba6392e414a6184adf1ff310a681b5b7c8489a74a9393d251122ee286a33ae18"
+  },
+  {
+    "entry": "app/voice_module/sherpa_bridge.py",
+    "bytes": 2006,
+    "sha256": "3b2eeae3355440ecc78e54d5a76d4c6c65c14b93f6c32eefdbaf3007f0cbf75f"
+  },
+  {
+    "entry": "app/voice_module/sherpa_worker.py",
+    "bytes": 3945,
+    "sha256": "35aca6d6f52a99f14bbebbe59ac2239b38914326eeb0370bd9c2d3e8647faeed"
+  },
+  {
+    "entry": "app/voice_module/verify_sherpa_model.py",
+    "bytes": 1206,
+    "sha256": "aa8b1d0640fb0c75cab101786827745f5911071e1a061fd5d47cbbe36cc1583e"
+  },
+  {
+    "entry": "app/voice_module/voice_engine.py",
+    "bytes": 12258,
+    "sha256": "cb5410193c8bfd7504d2a74d79442be2925a0090c5a611b5ae364e8c75199a00"
+  },
+  {
+    "entry": "app/voice_module/wake_only_gate.py",
+    "bytes": 982,
+    "sha256": "5304bd6645b904dce7e40cd4660a31a7fa0b17543b9e33e233c839b17be48077"
+  },
+  {
+    "entry": "app/voice_module/wake_spotter.py",
+    "bytes": 2683,
+    "sha256": "84939d298aa4d3fb766e3f40b04ed90b3ca118bbba1d0402f9d2ce6047c27180"
+  },
+  {
+    "entry": "app/voice_module/whisper_live_gate.py",
+    "bytes": 2397,
+    "sha256": "b90948256aeb65602409ad1173b595e32d80a58c955a2ff712d6efb2889cd2da"
+  },
+  {
+    "entry": "app/voice_module/whisper_preview.py",
+    "bytes": 14935,
+    "sha256": "bd0427fc2c5995e9613521b1f7eac074ac0c0ffbb819e1f69cfcca1a8395c120"
+  },
+  {
+    "entry": "app/voice_module/whisper_vad.py",
+    "bytes": 2872,
+    "sha256": "0367af2d6db08b19e984d193f1e7e5004a3316127ea3de889c0b4cecefca3ae7"
+  },
+  {
+    "entry": "app/voice_module/windows_keys.py",
+    "bytes": 14669,
+    "sha256": "5b632d378dda240eba91f64237de186e9ada2bf2303ecaa61721a3bb4a724a82"
+  },
+  {
+    "entry": "app/voice_module/assets/interface_sfx/activation-source.json",
+    "bytes": 1417,
+    "sha256": "595db90cd114c756b506809e96b059d9bd0c7826e42890af1276d595c4ef01b3"
+  },
+  {
+    "entry": "app/voice_module/assets/interface_sfx/confirmation_accepted.json",
+    "bytes": 1428,
+    "sha256": "18d889921ff12c5118c3b9d1337ee049b68eddfda4c1e24d4a9e2db86a3ec9d6"
+  },
+  {
+    "entry": "app/third_party/licenses/flatbuffers-Apache-2.0.txt",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "entry": "app/third_party/licenses/Mozilla-MPL-2.0.txt",
+    "bytes": 16726,
+    "sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04"
+  },
+  {
+    "entry": "app/third_party/licenses/pygame-ce-LGPL-2.1.txt",
+    "bytes": 26430,
+    "sha256": "a190dc9c8043755d90f8b0a75fa66b9e42d4af4c980bf5ddc633f0124db3cee7"
+  },
+  {
+    "entry": "app/third_party/licenses/RapidOCR-Apache-2.0.txt",
+    "bytes": 11422,
+    "sha256": "3e0af25fdd06aa9586ae97adb00ea927ebe5a3805ac77d2d3a81ce5f55693333"
+  },
+  {
+    "entry": "app/third_party/licenses/RapidOCR-MODEL_LICENSES.md",
+    "bytes": 11005,
+    "sha256": "7eb62bd5765467f8b6f1b610054b414c0e21cb9e32b1b70fb487b13363e6798a"
+  },
+  {
+    "entry": "app/third_party/licenses/tqdm-LICENCE.txt",
+    "bytes": 1985,
+    "sha256": "fcff87c3a47ce8028a8512aa182d4fcf0ad1c90544ee75cf9b343684cac194de"
+  },
+  {
+    "entry": "app/third_party/licenses/vosk-api-Apache-2.0.txt",
+    "bytes": 10173,
+    "sha256": "bb618af833c817ab01c1564bd3ec75ba4b4f9cf30910a4a2168e30a674ee8cc6"
+  },
+  {
+    "entry": "app/factory_defaults/epic/experimental_settings.json",
+    "bytes": 58,
+    "sha256": "44d072d2ecfc0e83b320fe335dbfba02915f7021ca58cfd275362fd272466cba"
+  },
+  {
+    "entry": "app/factory_defaults/epic/interface_sound_settings.json",
+    "bytes": 23,
+    "sha256": "a5bfd271c44b556b271cd94c8b30ad527bc76d02bd4bfca7fdb595662df69b06"
+  },
+  {
+    "entry": "app/factory_defaults/epic/music_volume.json",
+    "bytes": 23,
+    "sha256": "a5bfd271c44b556b271cd94c8b30ad527bc76d02bd4bfca7fdb595662df69b06"
+  },
+  {
+    "entry": "app/factory_defaults/epic/ship_profiles.json",
+    "bytes": 277,
+    "sha256": "34f96879a2fcb29eedc69dcc55d066cadb5df8e98a76da9f44c703b736ade6fa"
+  },
+  {
+    "entry": "app/factory_defaults/epic/timing_offset.json",
+    "bytes": 36,
+    "sha256": "7668bf396de2747f25e6c1aca2517d29f6ed511e87da624fe10b2611058f27b1"
+  },
+  {
+    "entry": "app/factory_defaults/epic/travel_display_settings.json",
+    "bytes": 30,
+    "sha256": "59d1abaa8284ac3b4482c80ffb6c40603914c58b94a6acb9aca8e25350d2707d"
+  },
+  {
+    "entry": "app/factory_defaults/epic/ui_settings.json",
+    "bytes": 30,
+    "sha256": "5285e6596b0d556e7a785062006b0da8888fdc2f884d70f71befb249b34561f8"
+  },
+  {
+    "entry": "app/factory_defaults/epic/warhorn_broadcast_settings.json",
+    "bytes": 189,
+    "sha256": "e21d64846373267c835cb249872402d7edba2b6134ce6a07b9f1bf7eff36a47f"
+  },
+  {
+    "entry": "app/factory_defaults/epic/warhorn_settings.json",
+    "bytes": 95,
+    "sha256": "b1fd25de8f694abd6449e61a1a85264517809b021aa8a69321d63e2bec3106c9"
+  },
+  {
+    "entry": "app/factory_defaults/head-tracker/profile.json",
+    "bytes": 304,
+    "sha256": "b3f3d2243fe13da1b5dc6d8ee886161672d8598019c9c491feae88a8360f0389"
+  },
+  {
+    "entry": "app/factory_defaults/voice/settings.json",
+    "bytes": 3420,
+    "sha256": "4f3d257ad317ff28cea9ed676b4611d26dc5e77368f5b3087a8b62596b1dbde6"
+  },
+  {
+    "entry": "app/epic_module/src/built_in_drives.py",
+    "bytes": 2941,
+    "sha256": "c24cdb503b1e1fd6e7b860ef7df771fcccafe152675d68e66a832e948fac303c"
+  },
+  {
+    "entry": "app/epic_module/src/cue_guard.py",
+    "bytes": 2112,
+    "sha256": "b572c1b570b6d13a1af146d143ab8844b6f0fc11321b2a58b8bd2ac195011fb6"
+  },
+  {
+    "entry": "app/epic_module/src/discord_soundtrack.py",
+    "bytes": 7748,
+    "sha256": "a78ce50eaaa28faaca0cd6a6d762795e77c1e06a56b5179d40ad2098afa9105a"
+  },
+  {
+    "entry": "app/epic_module/src/drive_catalog.py",
+    "bytes": 2195,
+    "sha256": "f8a4c2e9adb091e20c98a9c0937a658910a2b4f9770d313311a8dc4dac157c36"
+  },
+  {
+    "entry": "app/epic_module/src/engine_auto.py",
+    "bytes": 64538,
+    "sha256": "708446787d232bf11c0ffcc3bc6154e6667f337d087bddc081a0d1d8302d77fe"
+  },
+  {
+    "entry": "app/epic_module/src/engine_ironclad.py",
+    "bytes": 44193,
+    "sha256": "e3617812bc2bfd4891eece0afa9f3a8a4defe43cee9132fcbe996bce17c84ab5"
+  },
+  {
+    "entry": "app/epic_module/src/experimental_sensors.py",
+    "bytes": 8480,
+    "sha256": "26c86ff518db6767c258a5b4475af59a86729667b6d12836f89b6e976258265d"
+  },
+  {
+    "entry": "app/epic_module/src/fast_input_control.py",
+    "bytes": 7093,
+    "sha256": "4383dd69fdba2b2d6ef6c3bfc3758e9fce1c9b27398d4ab283acabed73beac5b"
+  },
+  {
+    "entry": "app/epic_module/src/interface_feedback.py",
+    "bytes": 7189,
+    "sha256": "d306892548052f79d91c45f0428c5d97f22f9d3aeb95686951883f72a6a5dbcb"
+  },
+  {
+    "entry": "app/epic_module/src/ocr_async_fallback.py",
+    "bytes": 2537,
+    "sha256": "683a5f1f248969b3bbd6a35c6221f1a1bcb14dcb0b29d5a0b44f33f3c0fae42b"
+  },
+  {
+    "entry": "app/epic_module/src/quantum_drives_builtin.json",
+    "bytes": 25788,
+    "sha256": "03c6a2a8b8fce09b8fda5aaf7f5df889f20d53f6320ca3fb37a44fd63c3366c6"
+  },
+  {
+    "entry": "app/epic_module/src/rapidocr_experimental.py",
+    "bytes": 3209,
+    "sha256": "704bf2723ae9b5dea49fd49d223b45f1903d9ae87b43aa99d090ee244b33b185"
+  },
+  {
+    "entry": "app/epic_module/src/serenity_desktop.py",
+    "bytes": 101435,
+    "sha256": "8069e5c9f57cbb5233ba72f588b06d48e033c785359aaf5bcc67a76d918d7888"
+  },
+  {
+    "entry": "app/epic_module/src/storage_paths.py",
+    "bytes": 1985,
+    "sha256": "fbe2f855267974d29df06bc0a707a1240bda2b5ae5381881d0a5e4ffcc2e53e1"
+  },
+  {
+    "entry": "app/epic_module/src/travel_planner.py",
+    "bytes": 25754,
+    "sha256": "382bf17e2cefc95a68882337a8a796468672223cde8c303b3d2db09c0bacfb7f"
+  },
+  {
+    "entry": "app/epic_module/src/voip_ptt.py",
+    "bytes": 1243,
+    "sha256": "9ef3d9298700ddafdd7e8bce5ccd1cc5094a5558c21c84a0ced12c56c1c44f67"
+  },
+  {
+    "entry": "app/epic_module/src/warhorn.py",
+    "bytes": 9984,
+    "sha256": "75da86e150d84971b8898e04db110c82dd4556423b93954e15f200887389b698"
+  },
+  {
+    "entry": "app/epic_module/src/warhorn_broadcast.py",
+    "bytes": 11590,
+    "sha256": "62b9a1ea24a30fc5cf7eb0c0dc585009a6be5040f958d23236e7a58e78e71b72"
+  },
+  {
+    "entry": "app/epic_module/src/warhorn_profiles.py",
+    "bytes": 2415,
+    "sha256": "19a47c6e829fa24e08cf46462e1742887964ff807944aa631ab5e93420e31b85"
+  },
+  {
+    "entry": "app/assets/original_abstract_banners/asset_manifest.json",
+    "bytes": 4616,
+    "sha256": "cfe20e6909d914f46403c1debbe13bc97fbf6aa242f308be305f9ef69c4ae0dc"
+  }
+]

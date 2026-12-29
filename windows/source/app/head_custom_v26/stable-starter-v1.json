@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "roll_enabled": false,
+  "settings": {
+    "yaw_gain": 1.6,
+    "pitch_gain": 2.2,
+    "smoothness": 8,
+    "center_deadzone": 2,
+    "head_sensitivity": 1.0,
+    "yaw_curve_strength": 0.7,
+    "pitch_curve_strength": 0.35,
+    "anti_jitter": 4,
+    "pitch_stability": 5
+  }
+}

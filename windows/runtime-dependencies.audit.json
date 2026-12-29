@@ -1,0 +1,1146 @@
+{
+  "audit_only": true,
+  "exact_payload": "payload-beta43.zip",
+  "packages": [
+    {
+      "metadata_path": "app/voice_deps/certifi-2026.11.20.dist-info/METADATA",
+      "name": "certifi",
+      "version": "2026.11.20",
+      "declared_license_expression": null,
+      "declared_license": "MPL-2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)"
+      ],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "app/voice_deps/certifi-2026.11.20.dist-info/licenses/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "app/voice_deps/cffi-2.1.1.dist-info/METADATA",
+      "name": "cffi",
+      "version": "2.1.1",
+      "declared_license_expression": "MIT-0",
+      "declared_license": "",
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "app/voice_deps/cffi-2.1.1.dist-info/licenses/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "app/voice_deps/charset_normalizer-3.5.3.dist-info/METADATA",
+      "name": "charset-normalizer",
+      "version": "3.5.3",
+      "declared_license_expression": null,
+      "declared_license": "MIT",
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "app/voice_deps/charset_normalizer-3.5.3.dist-info/licenses/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "app/voice_deps/colorama-0.4.6.dist-info/METADATA",
+      "name": "colorama",
+      "version": "0.4.6",
+      "declared_license_expression": null,
+      "declared_license": "",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "declared_license_files": [
+        "LICENSE.txt"
+      ],
+      "actual_dist_info_notice_files": [
+        "app/voice_deps/colorama-0.4.6.dist-info/licenses/LICENSE.txt"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "app/voice_deps/idna-3.20.dist-info/METADATA",
+      "name": "idna",
+      "version": "3.20",
+      "declared_license_expression": "BSD-3-Clause",
+      "declared_license": "",
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE.md"
+      ],
+      "actual_dist_info_notice_files": [
+        "app/voice_deps/idna-3.20.dist-info/licenses/LICENSE.md"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "app/voice_deps/pycparser-3.12.dist-info/METADATA",
+      "name": "pycparser",
+      "version": "3.12",
+      "declared_license_expression": "BSD-3-Clause",
+      "declared_license": "",
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "app/voice_deps/pycparser-3.12.dist-info/licenses/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "app/voice_deps/requests-2.34.2.dist-info/METADATA",
+      "name": "requests",
+      "version": "2.34.2",
+      "declared_license_expression": null,
+      "declared_license": "Apache-2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "declared_license_files": [
+        "LICENSE",
+        "NOTICE"
+      ],
+      "actual_dist_info_notice_files": [
+        "app/voice_deps/requests-2.34.2.dist-info/licenses/LICENSE",
+        "app/voice_deps/requests-2.34.2.dist-info/licenses/NOTICE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "app/voice_deps/sounddevice-0.5.6.dist-info/METADATA",
+      "name": "sounddevice",
+      "version": "0.5.6",
+      "declared_license_expression": "MIT",
+      "declared_license": "",
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "app/voice_deps/sounddevice-0.5.6.dist-info/licenses/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "app/voice_deps/srt-3.5.3.dist-info/METADATA",
+      "name": "srt",
+      "version": "3.5.3",
+      "declared_license_expression": null,
+      "declared_license": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "app/voice_deps/srt-3.5.3.dist-info/licenses/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "app/voice_deps/tqdm-4.70.1.dist-info/METADATA",
+      "name": "tqdm",
+      "version": "4.70.1",
+      "declared_license_expression": null,
+      "declared_license": "MPL-2.0 AND MIT",
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENCE"
+      ],
+      "actual_dist_info_notice_files": [
+        "app/voice_deps/tqdm-4.70.1.dist-info/licenses/LICENCE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "app/voice_deps/urllib3-2.8.0.dist-info/METADATA",
+      "name": "urllib3",
+      "version": "2.8.0",
+      "declared_license_expression": "MIT",
+      "declared_license": "",
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE.txt"
+      ],
+      "actual_dist_info_notice_files": [
+        "app/voice_deps/urllib3-2.8.0.dist-info/licenses/LICENSE.txt"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "app/voice_deps/vosk-0.3.45.dist-info/METADATA",
+      "name": "vosk",
+      "version": "0.3.45",
+      "declared_license_expression": null,
+      "declared_license": "UNKNOWN",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "declared_license_files": [],
+      "actual_dist_info_notice_files": [],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "app/voice_deps/websockets-17.4.dist-info/METADATA",
+      "name": "websockets",
+      "version": "17.4",
+      "declared_license_expression": "BSD-3-Clause",
+      "declared_license": "",
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "app/voice_deps/websockets-17.4.dist-info/licenses/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/absl_py-2.5.1.dist-info/METADATA",
+      "name": "absl-py",
+      "version": "2.5.1",
+      "declared_license_expression": "Apache-2.0",
+      "declared_license": "",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "declared_license_files": [
+        "AUTHORS",
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/absl_py-2.5.1.dist-info/licenses/AUTHORS",
+        "runtime/Lib/site-packages/absl_py-2.5.1.dist-info/licenses/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/altgraph-0.17.5.dist-info/METADATA",
+      "name": "altgraph",
+      "version": "0.17.5",
+      "declared_license_expression": null,
+      "declared_license": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/altgraph-0.17.5.dist-info/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/certifi-2026.10.23.dist-info/METADATA",
+      "name": "certifi",
+      "version": "2026.10.23",
+      "declared_license_expression": null,
+      "declared_license": "MPL-2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)"
+      ],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/certifi-2026.10.23.dist-info/licenses/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/cffi-2.1.1.dist-info/METADATA",
+      "name": "cffi",
+      "version": "2.1.1",
+      "declared_license_expression": "MIT-0",
+      "declared_license": "",
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/cffi-2.1.1.dist-info/licenses/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/charset_normalizer-3.5.2.dist-info/METADATA",
+      "name": "charset-normalizer",
+      "version": "3.5.2",
+      "declared_license_expression": null,
+      "declared_license": "MIT",
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/charset_normalizer-3.5.2.dist-info/licenses/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/colorama-0.4.6.dist-info/METADATA",
+      "name": "colorama",
+      "version": "0.4.6",
+      "declared_license_expression": null,
+      "declared_license": "",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "declared_license_files": [
+        "LICENSE.txt"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/colorama-0.4.6.dist-info/licenses/LICENSE.txt"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/colorlog-6.12.0.dist-info/METADATA",
+      "name": "colorlog",
+      "version": "6.12.0",
+      "declared_license_expression": null,
+      "declared_license": "MIT License",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/colorlog-6.12.0.dist-info/licenses/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/contourpy-1.4.0.dist-info/METADATA",
+      "name": "contourpy",
+      "version": "1.4.0",
+      "declared_license_expression": "BSD-3-Clause",
+      "declared_license": "",
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/contourpy-1.4.0.dist-info/licenses/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/cycler-0.12.1.dist-info/METADATA",
+      "name": "cycler",
+      "version": "0.12.1",
+      "declared_license_expression": null,
+      "declared_license": "Copyright (c) 2015, matplotlib project\n        All rights reserved.\n        \n        Redistribution and use in source and binary forms, with or without\n        modification, are permitted provided that the following conditions are met:\n        \n        * Redistributions of source code must retain the above copyright notice, this\n          list of conditions and the following disclaimer.\n        \n        * Redistributions in binary form must reproduce the above copyright notice,\n          this list of conditions and the following disclaimer in the documentation\n          and/or other materials provided with the distribution.\n        \n        * Neither the name of the matplotlib project nor the names of its\n          contributors may be used to endorse or promote products derived from\n          this software without specific prior written permission.\n        \n        THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\n        AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\n        IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE\n        DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE\n        FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL\n        DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR\n        SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER\n        CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,\n        OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE\n        OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/cycler-0.12.1.dist-info/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/flatbuffers-25.12.19.dist-info/METADATA",
+      "name": "flatbuffers",
+      "version": "25.12.19",
+      "declared_license_expression": null,
+      "declared_license": "Apache 2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "declared_license_files": [],
+      "actual_dist_info_notice_files": [],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/fonttools-4.69.1.dist-info/METADATA",
+      "name": "fonttools",
+      "version": "4.69.1",
+      "declared_license_expression": null,
+      "declared_license": "MIT",
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE",
+        "LICENSE.external"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/fonttools-4.69.1.dist-info/licenses/LICENSE",
+        "runtime/Lib/site-packages/fonttools-4.69.1.dist-info/licenses/LICENSE.external"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/idna-3.20.dist-info/METADATA",
+      "name": "idna",
+      "version": "3.20",
+      "declared_license_expression": "BSD-3-Clause",
+      "declared_license": "",
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE.md"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/idna-3.20.dist-info/licenses/LICENSE.md"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/kiwisolver-1.5.1.dist-info/METADATA",
+      "name": "kiwisolver",
+      "version": "1.5.1",
+      "declared_license_expression": null,
+      "declared_license": "=========================\r\n         The Kiwi licensing terms\r\n        =========================\r\n        Kiwi is licensed under the terms of the Modified BSD License (also known as\r\n        New or Revised BSD), as follows:\r\n        \r\n        Copyright (c) 2013-2026, Nucleic Development Team\r\n        \r\n        All rights reserved.\r\n        \r\n        Redistribution and use in source and binary forms, with or without\r\n        modification, are permitted provided that the following conditions are met:\r\n        \r\n        Redistributions of source code must retain the above copyright notice, this\r\n        list of conditions and the following disclaimer.\r\n        \r\n        Redistributions in binary form must reproduce the above copyright notice, this\r\n        list of conditions and the following disclaimer in the documentation and/or\r\n        other materials provided with the distribution.\r\n        \r\n        Neither the name of the Nucleic Development Team nor the names of its\r\n        contributors may be used to endorse or promote products derived from this\r\n        software without specific prior written permission.\r\n        \r\n        THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\" AND\r\n        ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED\r\n        WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE\r\n        DISCLAIMED.  IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE\r\n        FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL\r\n        DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR\r\n        SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER\r\n        CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,\r\n        OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE\r\n        OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\r\n        \r\n    ",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/kiwisolver-1.5.1.dist-info/licenses/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/matplotlib-3.11.2.dist-info/METADATA",
+      "name": "matplotlib",
+      "version": "3.11.2",
+      "declared_license_expression": null,
+      "declared_license": "License agreement for matplotlib versions 1.3.0 and later\n         =========================================================\n         \n         1. This LICENSE AGREEMENT is between the Matplotlib Development Team\n         (\"MDT\"), and the Individual or Organization (\"Licensee\") accessing and\n         otherwise using matplotlib software in source or binary form and its\n         associated documentation.\n         \n         2. Subject to the terms and conditions of this License Agreement, MDT\n         hereby grants Licensee a nonexclusive, royalty-free, world-wide license\n         to reproduce, analyze, test, perform and/or display publicly, prepare\n         derivative works, distribute, and otherwise use matplotlib\n         alone or in any derivative version, provided, however, that MDT's\n         License Agreement and MDT's notice of copyright, i.e., \"Copyright (c)\n         2012- Matplotlib Development Team; All Rights Reserved\" are retained in\n         matplotlib  alone or in any derivative version prepared by\n         Licensee.\n         \n         3. In the event Licensee prepares a derivative work that is based on or\n         incorporates matplotlib or any part thereof, and wants to\n         make the derivative work available to others as provided herein, then\n         Licensee hereby agrees to include in any such work a brief summary of\n         the changes made to matplotlib .\n         \n         4. MDT is making matplotlib available to Licensee on an \"AS\n         IS\" basis.  MDT MAKES NO REPRESENTATIONS OR WARRANTIES, EXPRESS OR\n         IMPLIED.  BY WAY OF EXAMPLE, BUT NOT LIMITATION, MDT MAKES NO AND\n         DISCLAIMS ANY REPRESENTATION OR WARRANTY OF MERCHANTABILITY OR FITNESS\n         FOR ANY PARTICULAR PURPOSE OR THAT THE USE OF MATPLOTLIB\n         WILL NOT INFRINGE ANY THIRD PARTY RIGHTS.\n         \n         5. MDT SHALL NOT BE LIABLE TO LICENSEE OR ANY OTHER USERS OF MATPLOTLIB\n          FOR ANY INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES OR\n         LOS",
+      "license_classifiers": [
+        "License :: OSI Approved :: Python Software Foundation License"
+      ],
+      "declared_license_files": [],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/matplotlib-3.11.2.dist-info/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/mediapipe-1.2.3.dist-info/METADATA",
+      "name": "mediapipe",
+      "version": "1.2.3",
+      "declared_license_expression": null,
+      "declared_license": "Apache 2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "declared_license_files": [
+        "LICENSE",
+        "NOTICE"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/mediapipe-1.2.3.dist-info/licenses/LICENSE",
+        "runtime/Lib/site-packages/mediapipe-1.2.3.dist-info/licenses/NOTICE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/mss-10.2.0.dist-info/METADATA",
+      "name": "mss",
+      "version": "10.2.0",
+      "declared_license_expression": null,
+      "declared_license": "MIT License\n        Copyright (c) 2013-2026, Micka\ufffd\ufffdl 'Tiger-222' Schoentgen\n        \n        Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n        \n        The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n        \n        THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "declared_license_files": [
+        "LICENSE.txt"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/mss-10.2.0.dist-info/licenses/LICENSE.txt"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/omegaconf-2.4.0.dist-info/METADATA",
+      "name": "omegaconf",
+      "version": "2.4.0",
+      "declared_license_expression": null,
+      "declared_license": "",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "declared_license_files": [
+        "LICENSE",
+        "ATTRIBUTION/LICENSE-antlr4"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/omegaconf-2.4.0.dist-info/licenses/ATTRIBUTION/LICENSE-antlr4",
+        "runtime/Lib/site-packages/omegaconf-2.4.0.dist-info/licenses/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/onnxruntime-1.32.0.dist-info/METADATA",
+      "name": "onnxruntime",
+      "version": "1.32.0",
+      "declared_license_expression": null,
+      "declared_license": "MIT License",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "declared_license_files": [],
+      "actual_dist_info_notice_files": [],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/packaging-26.3.dist-info/METADATA",
+      "name": "packaging",
+      "version": "26.3",
+      "declared_license_expression": "Apache-2.0 OR BSD-2-Clause",
+      "declared_license": "",
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE",
+        "LICENSE.APACHE",
+        "LICENSE.BSD"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/packaging-26.3.dist-info/licenses/LICENSE",
+        "runtime/Lib/site-packages/packaging-26.3.dist-info/licenses/LICENSE.APACHE",
+        "runtime/Lib/site-packages/packaging-26.3.dist-info/licenses/LICENSE.BSD"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/pefile-2024.8.26.dist-info/METADATA",
+      "name": "pefile",
+      "version": "2024.8.26",
+      "declared_license_expression": null,
+      "declared_license": "MIT",
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/pefile-2024.8.26.dist-info/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/pillow-12.3.0.dist-info/METADATA",
+      "name": "pillow",
+      "version": "12.3.0",
+      "declared_license_expression": "MIT-CMU",
+      "declared_license": "",
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/pillow-12.3.0.dist-info/licenses/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/pip-26.2.2.dist-info/METADATA",
+      "name": "pip",
+      "version": "26.2.2",
+      "declared_license_expression": "MIT",
+      "declared_license": "",
+      "license_classifiers": [],
+      "declared_license_files": [
+        "AUTHORS.txt",
+        "LICENSE.txt",
+        "src/pip/_vendor/cachecontrol/LICENSE.txt",
+        "src/pip/_vendor/certifi/LICENSE",
+        "src/pip/_vendor/distlib/LICENSE.txt",
+        "src/pip/_vendor/distro/LICENSE",
+        "src/pip/_vendor/idna/LICENSE.md",
+        "src/pip/_vendor/msgpack/COPYING",
+        "src/pip/_vendor/packaging/LICENSE",
+        "src/pip/_vendor/packaging/LICENSE.APACHE",
+        "src/pip/_vendor/packaging/LICENSE.BSD",
+        "src/pip/_vendor/pkg_resources/LICENSE",
+        "src/pip/_vendor/platformdirs/LICENSE",
+        "src/pip/_vendor/pygments/LICENSE",
+        "src/pip/_vendor/pyproject_hooks/LICENSE",
+        "src/pip/_vendor/requests/LICENSE",
+        "src/pip/_vendor/resolvelib/LICENSE",
+        "src/pip/_vendor/rich/LICENSE",
+        "src/pip/_vendor/tomli/LICENSE",
+        "src/pip/_vendor/tomli_w/LICENSE",
+        "src/pip/_vendor/truststore/LICENSE",
+        "src/pip/_vendor/urllib3/LICENSE.txt"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/AUTHORS.txt",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/LICENSE.txt",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/cachecontrol/LICENSE.txt",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/certifi/LICENSE",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/distlib/LICENSE.txt",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/distro/LICENSE",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/idna/LICENSE.md",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/msgpack/COPYING",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/packaging/LICENSE",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/packaging/LICENSE.APACHE",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/packaging/LICENSE.BSD",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/pkg_resources/LICENSE",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/platformdirs/LICENSE",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/pygments/LICENSE",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/pyproject_hooks/LICENSE",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/requests/LICENSE",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/resolvelib/LICENSE",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/rich/LICENSE",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/tomli/LICENSE",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/tomli_w/LICENSE",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/truststore/LICENSE",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/urllib3/LICENSE.txt"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/protobuf-7.36.2.dist-info/METADATA",
+      "name": "protobuf",
+      "version": "7.36.2",
+      "declared_license_expression": null,
+      "declared_license": "3-Clause BSD License",
+      "license_classifiers": [],
+      "declared_license_files": [],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/protobuf-7.36.2.dist-info/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/pyclipper-1.4.0.dist-info/METADATA",
+      "name": "pyclipper",
+      "version": "1.4.0",
+      "declared_license_expression": null,
+      "declared_license": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved",
+        "License :: OSI Approved :: MIT License"
+      ],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/pyclipper-1.4.0.dist-info/licenses/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/pycparser-3.12.dist-info/METADATA",
+      "name": "pycparser",
+      "version": "3.12",
+      "declared_license_expression": "BSD-3-Clause",
+      "declared_license": "",
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/pycparser-3.12.dist-info/licenses/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/pyinstaller-6.22.3.dist-info/METADATA",
+      "name": "pyinstaller",
+      "version": "6.22.3",
+      "declared_license_expression": null,
+      "declared_license": "GPLv2-or-later with a special exception which allows to use PyInstaller to build and distribute non-free programs (including commercial ones)",
+      "license_classifiers": [
+        "License :: OSI Approved :: GNU General Public License v2 (GPLv2)"
+      ],
+      "declared_license_files": [
+        "COPYING.txt"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/pyinstaller-6.22.3.dist-info/licenses/COPYING.txt"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/pyinstaller_hooks_contrib-2026.9.dist-info/METADATA",
+      "name": "pyinstaller-hooks-contrib",
+      "version": "2026.9",
+      "declared_license_expression": null,
+      "declared_license": "",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License",
+        "License :: OSI Approved :: GNU General Public License v2 (GPLv2)"
+      ],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/pyinstaller_hooks_contrib-2026.9.dist-info/licenses/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/pyparsing-3.3.3.dist-info/METADATA",
+      "name": "pyparsing",
+      "version": "3.3.3",
+      "declared_license_expression": "MIT",
+      "declared_license": "",
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/pyparsing-3.3.3.dist-info/licenses/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/pytesseract-0.3.13.dist-info/METADATA",
+      "name": "pytesseract",
+      "version": "0.3.13",
+      "declared_license_expression": null,
+      "declared_license": "Apache License 2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/pytesseract-0.3.13.dist-info/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/python_dateutil-4.0.0.dist-info/METADATA",
+      "name": "python-dateutil",
+      "version": "4.0.0",
+      "declared_license_expression": "BSD-3-Clause",
+      "declared_license": "",
+      "license_classifiers": [],
+      "declared_license_files": [
+        "AUTHORS.md",
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/python_dateutil-4.0.0.dist-info/licenses/AUTHORS.md",
+        "runtime/Lib/site-packages/python_dateutil-4.0.0.dist-info/licenses/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/pywin32_ctypes-0.2.3.dist-info/METADATA",
+      "name": "pywin32-ctypes",
+      "version": "0.2.3",
+      "declared_license_expression": null,
+      "declared_license": "BSD-3-Clause",
+      "license_classifiers": [],
+      "declared_license_files": [],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/pywin32_ctypes-0.2.3.dist-info/LICENSE.txt"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/pyyaml-6.0.3.dist-info/METADATA",
+      "name": "PyYAML",
+      "version": "6.0.3",
+      "declared_license_expression": null,
+      "declared_license": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/pyyaml-6.0.3.dist-info/licenses/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/rapidocr-3.10.0.dist-info/METADATA",
+      "name": "rapidocr",
+      "version": "3.10.0",
+      "declared_license_expression": "Apache-2.0",
+      "declared_license": "",
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE",
+        "MODEL_LICENSES.md"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/rapidocr-3.10.0.dist-info/licenses/LICENSE",
+        "runtime/Lib/site-packages/rapidocr-3.10.0.dist-info/licenses/MODEL_LICENSES.md"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/requests-2.34.2.dist-info/METADATA",
+      "name": "requests",
+      "version": "2.34.2",
+      "declared_license_expression": null,
+      "declared_license": "Apache-2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "declared_license_files": [
+        "LICENSE",
+        "NOTICE"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/requests-2.34.2.dist-info/licenses/LICENSE",
+        "runtime/Lib/site-packages/requests-2.34.2.dist-info/licenses/NOTICE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/setuptools/_vendor/autocommand-2.2.2.dist-info/METADATA",
+      "name": "autocommand",
+      "version": "2.2.2",
+      "declared_license_expression": null,
+      "declared_license": "LGPLv3",
+      "license_classifiers": [
+        "License :: OSI Approved :: GNU Lesser General Public License v3 (LGPLv3)"
+      ],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/setuptools/_vendor/autocommand-2.2.2.dist-info/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/setuptools/_vendor/backports.tarfile-1.2.0.dist-info/METADATA",
+      "name": "backports.tarfile",
+      "version": "1.2.0",
+      "declared_license_expression": null,
+      "declared_license": "",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/setuptools/_vendor/backports.tarfile-1.2.0.dist-info/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/setuptools/_vendor/importlib_metadata-8.7.1.dist-info/METADATA",
+      "name": "importlib_metadata",
+      "version": "8.7.1",
+      "declared_license_expression": "Apache-2.0",
+      "declared_license": "",
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/setuptools/_vendor/importlib_metadata-8.7.1.dist-info/licenses/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/setuptools/_vendor/jaraco.text-4.0.0.dist-info/METADATA",
+      "name": "jaraco.text",
+      "version": "4.0.0",
+      "declared_license_expression": null,
+      "declared_license": "",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/setuptools/_vendor/jaraco.text-4.0.0.dist-info/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/setuptools/_vendor/jaraco_context-6.1.0.dist-info/METADATA",
+      "name": "jaraco.context",
+      "version": "6.1.0",
+      "declared_license_expression": "MIT",
+      "declared_license": "",
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/setuptools/_vendor/jaraco_context-6.1.0.dist-info/licenses/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/setuptools/_vendor/jaraco_functools-4.4.0.dist-info/METADATA",
+      "name": "jaraco.functools",
+      "version": "4.4.0",
+      "declared_license_expression": "MIT",
+      "declared_license": "",
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/setuptools/_vendor/jaraco_functools-4.4.0.dist-info/licenses/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/setuptools/_vendor/more_itertools-10.8.0.dist-info/METADATA",
+      "name": "more-itertools",
+      "version": "10.8.0",
+      "declared_license_expression": "MIT",
+      "declared_license": "",
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/setuptools/_vendor/more_itertools-10.8.0.dist-info/licenses/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/setuptools/_vendor/packaging-26.3.dist-info/METADATA",
+      "name": "packaging",
+      "version": "26.3",
+      "declared_license_expression": "Apache-2.0 OR BSD-2-Clause",
+      "declared_license": "",
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE",
+        "LICENSE.APACHE",
+        "LICENSE.BSD"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE",
+        "runtime/Lib/site-packages/setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE.APACHE",
+        "runtime/Lib/site-packages/setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE.BSD"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/setuptools/_vendor/platformdirs-4.4.0.dist-info/METADATA",
+      "name": "platformdirs",
+      "version": "4.4.0",
+      "declared_license_expression": "MIT",
+      "declared_license": "",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/setuptools/_vendor/platformdirs-4.4.0.dist-info/licenses/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/setuptools/_vendor/tomli-2.4.0.dist-info/METADATA",
+      "name": "tomli",
+      "version": "2.4.0",
+      "declared_license_expression": "MIT",
+      "declared_license": "",
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/setuptools/_vendor/tomli-2.4.0.dist-info/licenses/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/setuptools/_vendor/wheel-0.46.3.dist-info/METADATA",
+      "name": "wheel",
+      "version": "0.46.3",
+      "declared_license_expression": "MIT",
+      "declared_license": "",
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE.txt"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/setuptools/_vendor/wheel-0.46.3.dist-info/licenses/LICENSE.txt"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/setuptools/_vendor/zipp-3.23.0.dist-info/METADATA",
+      "name": "zipp",
+      "version": "3.23.0",
+      "declared_license_expression": "MIT",
+      "declared_license": "",
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/setuptools/_vendor/zipp-3.23.0.dist-info/licenses/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/setuptools-84.2.1.dist-info/METADATA",
+      "name": "setuptools",
+      "version": "84.2.1",
+      "declared_license_expression": "MIT",
+      "declared_license": "",
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/setuptools-84.2.1.dist-info/licenses/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/six-1.17.0.dist-info/METADATA",
+      "name": "six",
+      "version": "1.17.0",
+      "declared_license_expression": null,
+      "declared_license": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/six-1.17.0.dist-info/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/sounddevice-0.5.6.dist-info/METADATA",
+      "name": "sounddevice",
+      "version": "0.5.6",
+      "declared_license_expression": "MIT",
+      "declared_license": "",
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/sounddevice-0.5.6.dist-info/licenses/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/soundfile-0.14.0.dist-info/METADATA",
+      "name": "soundfile",
+      "version": "0.14.0",
+      "declared_license_expression": null,
+      "declared_license": "BSD 3-Clause License",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/soundfile-0.14.0.dist-info/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/tqdm-4.70.1.dist-info/METADATA",
+      "name": "tqdm",
+      "version": "4.70.1",
+      "declared_license_expression": null,
+      "declared_license": "MPL-2.0 AND MIT",
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENCE"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/tqdm-4.70.1.dist-info/licenses/LICENCE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/typing_extensions-4.16.0.dist-info/METADATA",
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "declared_license_expression": "PSF-2.0",
+      "declared_license": "",
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/typing_extensions-4.16.0.dist-info/licenses/LICENSE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/tzdata-2026.6.dist-info/METADATA",
+      "name": "tzdata",
+      "version": "2026.6",
+      "declared_license_expression": null,
+      "declared_license": "Apache-2.0",
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE",
+        "licenses/LICENSE_APACHE"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/tzdata-2026.6.dist-info/licenses/LICENSE",
+        "runtime/Lib/site-packages/tzdata-2026.6.dist-info/licenses/licenses/LICENSE_APACHE"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "runtime/Lib/site-packages/urllib3-2.8.0.dist-info/METADATA",
+      "name": "urllib3",
+      "version": "2.8.0",
+      "declared_license_expression": "MIT",
+      "declared_license": "",
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE.txt"
+      ],
+      "actual_dist_info_notice_files": [
+        "runtime/Lib/site-packages/urllib3-2.8.0.dist-info/licenses/LICENSE.txt"
+      ],
+      "review_status": "review_required"
+    },
+    {
+      "metadata_path": "companion-deps/cryptography-50.0.2.dist-info/METADATA",
+      "name": "cryptography",
+      "version": "50.0.2",
+      "declared_license_expression": "Apache-2.0 OR BSD-3-Clause",
+      "declared_license": "",
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE",
+        "LICENSE.APACHE",
+        "LICENSE.BSD"
+      ],
+      "actual_dist_info_notice_files": [
+        "companion-deps/cryptography-50.0.2.dist-info/licenses/LICENSE",
+        "companion-deps/cryptography-50.0.2.dist-info/licenses/LICENSE.APACHE",
+        "companion-deps/cryptography-50.0.2.dist-info/licenses/LICENSE.BSD"
+      ],
+      "review_status": "review_required"
+    }
+  ],
+  "notes": [
+    "Multiple versions in separate isolated dependency trees are retained in inventory; do not flatten.",
+    "Metadata is not equivalent to rights clearance. Inspect package root licenses and transitive native/model obligations."
+  ]
+}

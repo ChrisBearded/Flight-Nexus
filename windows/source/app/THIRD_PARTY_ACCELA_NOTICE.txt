@@ -1,0 +1,21 @@
+Flight Nexus Accela integration QA — THIRD-PARTY NOTICES
+
+Upstream project: https://github.com/opentrack/opentrack
+Source revision examined: 4e9ee77
+Relevant files:
+- filter-accela/ftnoir_filter_accela.cpp
+- filter-accela/ftnoir_filter_accela.h
+- filter-accela/accela-settings.hpp
+- spline/spline.cpp
+
+Accela filter upstream copyright (c) 2012-2016 Stanislaw Halik.
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+This isolated experiment adapts Accela's deadzone + velocity-based gain
+principles with linearly interpolated gain knots. It is NOT a bit-identical
+implementation of upstream's Catmull-Rom-sampled spline or a drop-in OpenTrack
+binary. Production distribution should include this notice and any additional
+notices for code actually incorporated. OpenTrack NeuralNet models are NOT
+included and must NOT be bundled without model-specific rights review.

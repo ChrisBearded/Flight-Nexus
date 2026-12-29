@@ -1,0 +1,15 @@
+Flight Nexus - Head Tracker privacy notice
+Notice version: 2026-11-27.1
+
+Head Tracker is optional. It uses Google's MediaPipe Face Landmarker to estimate head movement from your webcam for local game controls. Google states that MediaPipe processes input images and video on your device, without sending that input to Google.
+
+Google's MediaPipe terms also describe the collection of usage and performance metrics, which may include inference counts, session and installation activity, application identification, general media characteristics, hardware and operating system information. Google may receive these metrics and periodically contact its servers for service updates and compatibility information. Google uses the information to operate, maintain, improve and protect MediaPipe.
+
+When the model is missing, Flight Nexus will download the required model directly from Google after you agree. Google will receive the ordinary connection information associated with the request.
+
+Read Google's MediaPipe terms: https://developers.google.com/edge/mediapipe/legal/tos
+Google Privacy Policy: https://policies.google.com/privacy
+
+By choosing Agree and enable Head Tracker, you consent to Google's processing of MediaPipe metrics as described above. Choosing Not now leaves Head Tracker disabled. Epic Arrival and Voice Command remain available.
+
+Your choice and the notice version are stored locally. You may withdraw consent using Head Tracker privacy settings; withdrawal stops Head Tracker and prevents future MediaPipe use unless you agree again. Withdrawal does not erase information already received by Google.

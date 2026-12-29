@@ -1,0 +1,184 @@
+{
+  "Flight Nexus (Default)": {
+    "theme": "default",
+    "palette": {
+      "name": "Flight Nexus (Default)",
+      "background": "#06111e",
+      "panel": "#0e2335",
+      "accent": "#39e5eb",
+      "border": "#1c5267",
+      "surface": "#06111e",
+      "ink": "#e2f3fb",
+      "muted": "#97bbd0",
+      "light": false
+    }
+  },
+  "Drake Interplanetary": {
+    "theme": "drake",
+    "palette": {
+      "name": "Drake Interplanetary",
+      "background": "#17130e",
+      "panel": "#302219",
+      "accent": "#ff9b36",
+      "border": "#79502b",
+      "surface": "#17130e",
+      "ink": "#fcf2e9",
+      "muted": "#d3b89d",
+      "light": false
+    }
+  },
+  "RSI": {
+    "theme": "rsi",
+    "palette": {
+      "name": "RSI",
+      "background": "#091225",
+      "panel": "#132947",
+      "accent": "#64baff",
+      "border": "#345e96",
+      "surface": "#091225",
+      "ink": "#e9f3fc",
+      "muted": "#acc5d9",
+      "light": false
+    }
+  },
+  "Aegis Dynamics": {
+    "theme": "aegis",
+    "palette": {
+      "name": "Aegis Dynamics",
+      "background": "#0b191b",
+      "panel": "#163134",
+      "accent": "#79dcd9",
+      "border": "#35676a",
+      "surface": "#0b191b",
+      "ink": "#ebfaf9",
+      "muted": "#add2d1",
+      "light": false
+    }
+  },
+  "Anvil Aerospace": {
+    "theme": "anvil",
+    "palette": {
+      "name": "Anvil Aerospace",
+      "background": "#111910",
+      "panel": "#243320",
+      "accent": "#9bdc81",
+      "border": "#4e7141",
+      "surface": "#111910",
+      "ink": "#effaeb",
+      "muted": "#bad3b0",
+      "light": false
+    }
+  },
+  "Origin Jumpworks": {
+    "theme": "origin",
+    "palette": {
+      "name": "Origin Jumpworks",
+      "background": "#f6f8fa",
+      "panel": "#ffffff",
+      "accent": "#416f8f",
+      "border": "#c5d1d9",
+      "surface": "#edf2f5",
+      "ink": "#23394b",
+      "muted": "#556d7f",
+      "light": true
+    }
+  },
+  "Argo Astronautics": {
+    "theme": "argo",
+    "palette": {
+      "name": "Argo Astronautics",
+      "background": "#1a0d0b",
+      "panel": "#301916",
+      "accent": "#df562b",
+      "border": "#884029",
+      "surface": "#1a0d0b",
+      "ink": "#f5d9d1",
+      "muted": "#c8a093",
+      "light": false
+    }
+  },
+  "Crusader Industries": {
+    "theme": "crusader",
+    "palette": {
+      "name": "Crusader Industries",
+      "background": "#12162b",
+      "panel": "#242c4c",
+      "accent": "#99afff",
+      "border": "#4b5990",
+      "surface": "#12162b",
+      "ink": "#e9edfc",
+      "muted": "#bdc5e1",
+      "light": false
+    }
+  },
+  "Gatac Manufacture": {
+    "theme": "gatac",
+    "palette": {
+      "name": "Gatac Manufacture",
+      "background": "#1c1029",
+      "panel": "#35214c",
+      "accent": "#d493ff",
+      "border": "#69478b",
+      "surface": "#1c1029",
+      "ink": "#f4e9fc",
+      "muted": "#d2bbe0",
+      "light": false
+    }
+  },
+  "Banu": {
+    "theme": "banu",
+    "palette": {
+      "name": "Banu",
+      "background": "#180f24",
+      "panel": "#332044",
+      "accent": "#d6a1ff",
+      "border": "#72538c",
+      "surface": "#180f24",
+      "ink": "#f3e9fc",
+      "muted": "#d3c0e2",
+      "light": false
+    }
+  },
+  "MISC": {
+    "theme": "misc",
+    "palette": {
+      "name": "MISC",
+      "background": "#18201e",
+      "panel": "#293831",
+      "accent": "#b8d7ae",
+      "border": "#536d50",
+      "surface": "#18201e",
+      "ink": "#eff8ec",
+      "muted": "#c4d7be",
+      "light": false
+    }
+  },
+  "Kruger Intergalactic": {
+    "theme": "kruger",
+    "palette": {
+      "name": "Kruger Intergalactic",
+      "background": "#101418",
+      "panel": "#202830",
+      "accent": "#bbd6e8",
+      "border": "#566675",
+      "surface": "#101418",
+      "ink": "#ebf4f9",
+      "muted": "#c5d4de",
+      "light": false
+    }
+  },
+  "Grey's Market": {
+    "theme": "grey",
+    "palette": {
+      "name": "Grey's Market",
+      "background": "#141911",
+      "panel": "#252e1c",
+      "accent": "#b4c47a",
+      "border": "#56643a",
+      "surface": "#141911",
+      "ink": "#f6f9ec",
+      "muted": "#c4cba9",
+      "light": false
+    }
+  }
+}

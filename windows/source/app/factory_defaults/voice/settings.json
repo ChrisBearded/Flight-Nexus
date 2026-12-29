@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "wake_word": "alexa",
+  "wake_window_seconds": 12,
+  "wake_confidence": 65,
+  "wake_chime": false,
+  "test_mode": true,
+  "keyboard_method": "scancode",
+  "game_only": true,
+  "mic_device_name": "",
+  "model_path": "",
+  "custom_commands": [
+    {
+      "id": "custom_725a72d34a0e",
+      "name": "Scanner",
+      "requires_confirmation": false
+    },
+    {
+      "id": "custom_81bcd3d52aaf",
+      "name": "open all doors",
+      "requires_confirmation": false
+    },
+    {
+      "id": "custom_9451dbd0235a",
+      "name": "Warhorn",
+      "requires_confirmation": false
+    },
+    {
+      "id": "custom_1abdb6bf6777",
+      "name": "Call Hanger",
+      "requires_confirmation": false
+    },
+    {
+      "id": "custom_c01e61e4d55c",
+      "name": "Salvage Mode",
+      "requires_confirmation": false
+    }
+  ],
+  "press_durations": {
+    "custom_725a72d34a0e": 0.09,
+    "scm": 1.5,
+    "nav": 1.5,
+    "custom_81bcd3d52aaf": 0.09,
+    "custom_9451dbd0235a": 0.09,
+    "custom_1abdb6bf6777": 0.09,
+    "custom_c01e61e4d55c": 0.09
+  },
+  "repeat_enabled": {
+    "custom_725a72d34a0e": true
+  },
+  "repeat_intervals": {
+    "custom_725a72d34a0e": 3.0,
+    "scm": 3.0,
+    "nav": 3.0,
+    "custom_81bcd3d52aaf": 3.0,
+    "custom_9451dbd0235a": 3.0,
+    "custom_1abdb6bf6777": 3.0,
+    "custom_c01e61e4d55c": 3.0
+  },
+  "repeat_start_aliases": {
+    "custom_725a72d34a0e": "scanner on",
+    "custom_9451dbd0235a": "warhorn on",
+    "custom_1abdb6bf6777": "call hanger on",
+    "custom_c01e61e4d55c": "salvage mode on"
+  },
+  "repeat_stop_aliases": {
+    "custom_725a72d34a0e": "scanner off",
+    "custom_9451dbd0235a": "warhorn off",
+    "custom_1abdb6bf6777": "call hanger off",
+    "custom_c01e61e4d55c": "salvage mode off"
+  },
+  "keybindings": {
+    "scm": "b",
+    "nav": "b",
+    "quantum_prepare": "",
+    "quantum_engage": "",
+    "gear_down": "n",
+    "gear_up": "n",
+    "lights_on": "l",
+    "lights_off": "l",
+    "engines_on": "I",
+    "engines_off": "I",
+    "power_on": "u",
+    "power_off": "u",
+    "shields": "",
+    "custom_725a72d34a0e": "Tab",
+    "custom_81bcd3d52aaf": "-",
+    "custom_9451dbd0235a": "8",
+    "custom_1abdb6bf6777": "Alt+N",
+    "custom_c01e61e4d55c": "M"
+  },
+  "aliases": {
+    "scm": "combat mode, scm mode, switch to combat, engage combat mode",
+    "nav": "navigation mode, nav mode, switch to nav, travel mode",
+    "quantum_prepare": "prepare quantum, spool quantum, quantum drive on",
+    "quantum_engage": "engage quantum, start quantum jump, jump now",
+    "gear_down": "landing gear down, gear down, deploy landing gear",
+    "gear_up": "landing gear up, gear up, retract landing gear",
+    "lights_on": "lights on, ship lights on, turn on lights",
+    "lights_off": "lights off, ship lights off, turn off lights",
+    "engines_on": "engines on, start engines, power engines",
+    "engines_off": "engines off, shut down engines, stop engines",
+    "power_on": "power on, start ship power, ship power on",
+    "power_off": "power off, shut down power, ship power off",
+    "shields": "shields up, activate shields, shields on",
+    "custom_725a72d34a0e": "Scanner on, Scanner Off",
+    "custom_81bcd3d52aaf": "Open Doors, Close Doors",
+    "custom_9451dbd0235a": "sound horn",
+    "custom_1abdb6bf6777": "call hanger",
+    "custom_c01e61e4d55c": "Salvage Mode On, Salvage Mode Off"
+  },
+  "speech_engine": "whisper-en",
+  "speech_pause_tolerance": 0.7
+}

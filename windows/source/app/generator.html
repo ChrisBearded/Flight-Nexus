@@ -1,0 +1,53 @@
+<!doctype html><meta charset="utf-8"><span id="timing"></span><script type="module">
+let ctx=null,engine=null,cache=new Map();
+const $=id=>document.getElementById(id);
+function status(s){document.title=s}
+function log(s){}
+function updateCache(){}
+function key(text,c){return JSON.stringify([text,c.voice,c.fx,c.speed])}
+async function initAudio(){if(!ctx)ctx=new (window.AudioContext||window.webkitAudioContext)();if(ctx.state==='suspended')await ctx.resume();return ctx;}
+async function load(){if(engine)return engine;status('Downloading and initializing Kokoro neural model…');const {KokoroTTS}=await import('https://cdn.jsdelivr.net/npm/kokoro-js@1.2.1/dist/kokoro.web.js');engine=await KokoroTTS.from_pretrained('onnx-community/Kokoro-82M-v1.0-ONNX',{dtype:'q8',device:'wasm',progress_callback:p=>{if(p.status==='progress'&&Number.isFinite(p.progress))status(`Loading ${p.file||'model'}: ${Math.round(p.progress)}%`)}});status('Neural engine ready.');log('Kokoro ready — local CPU/WASM.');return engine;}
+function wav(buffer){const n=buffer.length, sr=buffer.sampleRate, data=buffer.getChannelData(0), ab=new ArrayBuffer(44+n*2), v=new DataView(ab);const str=(o,s)=>[...s].forEach((c,i)=>v.setUint8(o+i,c.charCodeAt(0)));str(0,'RIFF');v.setUint32(4,36+n*2,true);str(8,'WAVE');str(12,'fmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,sr,true);v.setUint32(28,sr*2,true);v.setUint16(32,2,true);v.setUint16(34,16,true);str(36,'data');v.setUint32(40,n*2,true);for(let i=0;i<n;i++){let x=Math.max(-1,Math.min(1,data[i]));v.setInt16(44+i*2,x<0?x*32768:x*32767,true)}return new Blob([ab],{type:'audio/wav'});}
+async function process(raw,fx){if(fx==='clean')return raw;const bytes=await raw.arrayBuffer();const ac=await initAudio(),buf=await ac.decodeAudioData(bytes);const off=new OfflineAudioContext(1,buf.length+Math.ceil(buf.sampleRate*.12),buf.sampleRate),src=off.createBufferSource();src.buffer=buf;let hp=off.createBiquadFilter(),lp=off.createBiquadFilter(),comp=off.createDynamicsCompressor(),mix=off.createGain();hp.type='highpass';hp.frequency.value=fx==='radio'?360:125;lp.type='lowpass';lp.frequency.value=fx==='radio'?3100:6500;comp.threshold.value=-20;comp.ratio.value=3;mix.gain.value=.85;src.connect(hp).connect(lp).connect(comp).connect(mix).connect(off.destination);const delay=off.createDelay(.2),wet=off.createGain();delay.delayTime.value=fx==='radio'?.025:.048;wet.gain.value=fx==='radio'?.14:.17;comp.connect(delay).connect(wet).connect(off.destination);if(fx==='jaeger'){const mod=off.createGain(),osc=off.createOscillator(),depth=off.createGain();mod.gain.value=.10;osc.frequency.value=42;depth.gain.value=.07;osc.connect(depth).connect(mod.gain);comp.connect(mod).connect(off.destination);osc.start(0);osc.stop(buf.duration)}src.start(0);return wav(await off.startRendering());}
+const robotPresets=Object.freeze({
+  robot_male:{voice:'am_onyx',carrier:76,mix:.47,low:165,high:4700,drive:1.8,delay:.019},
+  robot_female:{voice:'af_kore',carrier:128,mix:.39,low:230,high:5800,drive:1.5,delay:.012},
+  robot_af_heart:{voice:'af_heart',carrier:128,mix:.39,low:230,high:5800,drive:1.5,delay:.012},
+  robot_af_bella:{voice:'af_bella',carrier:128,mix:.39,low:230,high:5800,drive:1.5,delay:.012},
+  robot_af_kore:{voice:'af_kore',carrier:128,mix:.39,low:230,high:5800,drive:1.5,delay:.012},
+  robot_af_nicole:{voice:'af_nicole',carrier:128,mix:.39,low:230,high:5800,drive:1.5,delay:.012},
+  robot_bf_emma:{voice:'bf_emma',carrier:128,mix:.39,low:230,high:5800,drive:1.5,delay:.012},
+  robot_am_michael:{voice:'am_michael',carrier:76,mix:.47,low:165,high:4700,drive:1.8,delay:.019},
+  robot_am_onyx:{voice:'am_onyx',carrier:76,mix:.47,low:165,high:4700,drive:1.8,delay:.019},
+  robot_bm_george:{voice:'bm_george',carrier:76,mix:.47,low:165,high:4700,drive:1.8,delay:.019}
+});
+function robotProfile(voice){return Object.prototype.hasOwnProperty.call(robotPresets,voice)?robotPresets[voice]:null}
+async function robotize(raw,p){
+  const ac=await initAudio(),buf=await ac.decodeAudioData(await raw.arrayBuffer());
+  const sr=buf.sampleRate,n=buf.length,src=buf.getChannelData(0),out=new Float32Array(n+Math.ceil(sr*.045));
+  const a=1-Math.exp(-2*Math.PI*p.low/sr),b=1-Math.exp(-2*Math.PI*p.high/sr),delay=Math.max(1,Math.round(sr*p.delay));
+  let lo=0,hi=0,peak=0;
+  for(let i=0;i<out.length;i++){
+    const x=i<n?src[i]:0;lo+=a*(x-lo);hi+=b*((x-lo)-hi);
+    const t=i/sr,carrier=Math.sin(2*Math.PI*p.carrier*t)+.20*Math.sin(2*Math.PI*p.carrier*2*t);
+    const digital=Math.tanh(hi*p.drive)/Math.tanh(p.drive);
+    const signal=(1-p.mix)*digital+p.mix*digital*carrier;
+    const y=.84*signal+(i>=delay?.14*out[i-delay]:0);
+    out[i]=y;peak=Math.max(peak,Math.abs(y));
+  }
+  const scale=peak>.00001?Math.min(2.5,.89/peak):1;
+  const result=ac.createBuffer(1,out.length,sr);const channel=result.getChannelData(0);
+  for(let i=0;i<out.length;i++)channel[i]=Math.max(-1,Math.min(1,out[i]*scale));
+  return wav(result);
+}
+async function generate(text,c){text=text.trim();if(!text)throw Error('Enter a spoken response first.');let k=key(text,c);if(cache.has(k))return cache.get(k);await load();status('Generating neural speech…');let t=performance.now();const robot=robotProfile(c.voice);const output=await engine.generate(text,{voice:robot?robot.voice:c.voice,speed:c.speed});let blob=await output.toBlob();if(robot)blob=await robotize(blob,robot);blob=await process(blob,c.fx);cache.set(k,blob);updateCache();$('timing').textContent=`Generation time: ${((performance.now()-t)/1000).toFixed(2)} s`;log('Cached response: '+text);return blob;}
+
+window.generateForNexus=async (text,c)=>{
+  const blob=await generate(text,c);
+  const bytes=new Uint8Array(await blob.arrayBuffer());
+  let binary='';
+  for(let i=0;i<bytes.length;i+=16384)binary+=String.fromCharCode(...bytes.subarray(i,i+16384));
+  return btoa(binary);
+};
+document.title='Ship Voice generator ready';
+</script>

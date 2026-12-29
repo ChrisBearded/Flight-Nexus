@@ -1,0 +1,1055 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'nonce-nexus-cargo-bundled'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Try independent Starlancer MAX cargo zones with contract colors."><title>Nexus Cargo Organizer</title>
+<style>
+:root{color-scheme:dark;--bg:#0a111c;--panel:#111d2c;--edge:#2b4259;--ink:#edf6ff;--muted:#a6bcd1;--cyan:#73e7ef}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top right,#193346,transparent 60%),var(--bg);color:var(--ink);font:16px system-ui,sans-serif}main{max-width:1380px;margin:auto;padding:clamp(15px,4vw,52px)}header{display:flex;justify-content:space-between;gap:16px;align-items:start}small,.sub{color:var(--muted)}.kicker{color:var(--cyan);font:14px ui-monospace,monospace;letter-spacing:.12em}h1{font-size:clamp(32px,6vw,56px);letter-spacing:-.05em;margin:8px 0 12px;line-height:1}h2,h3,p{margin:0}p{line-height:1.5}.badge{border:1px solid var(--edge);border-radius:99px;padding:7px 12px;white-space:nowrap;color:var(--cyan);font-size:13px}.layout{display:grid;grid-template-columns:290px minmax(0,1fr);gap:16px;margin:26px 0 16px}.panel{background:var(--panel);border:1px solid var(--edge);border-radius:19px;padding:18px;min-width:0}aside .sub{margin:7px 0 16px}.contract{--tone:#73e7ef;display:grid;grid-template-columns:1fr 39px;gap:6px;margin:8px 0}.contract>button{border-left:3px solid var(--tone);text-align:left;padding:9px 12px}.contract span{display:block;color:var(--muted);font-size:14px}.contract b{color:var(--tone)}input[type=color]{width:39px;height:100%;min-height:48px;border:1px solid var(--edge);border-radius:8px;padding:4px;background:#142538;cursor:pointer}button{font:inherit;font-weight:650;border:1px solid var(--edge);border-radius:9px;color:var(--ink);background:#13263a;padding:9px 12px;cursor:pointer;min-height:42px}button:hover{border-color:var(--cyan)}button:focus-visible,input:focus-visible{outline:2px solid white;outline-offset:3px}button[aria-pressed=true]{border-color:var(--cyan);background:#1b374b;color:#ecfeff}.tools{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-top:14px}.bar{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}.bar .tools{margin:0}.map{margin:18px 0;padding:10px 13px;background:#0a1523;border:1px solid var(--edge);border-radius:12px;display:grid;grid-template-columns:auto 1fr auto;gap:10px;text-align:center;align-items:center;font-size:13px}.map>div{display:grid;grid-template-columns:1.6fr 1fr;gap:4px}.map strong{background:#203b51;padding:5px;border-radius:5px}.zones{display:grid;grid-template-columns:1.2fr 1fr;gap:12px}.zone{border:1px solid var(--edge);border-radius:14px;padding:12px;background:#0b1523;min-width:0}.zone header{align-items:baseline;flex-wrap:wrap;gap:3px}.zone p{margin:8px 0;color:var(--muted);font-size:14px}.grid{display:grid;gap:3px;max-width:245px;margin:13px auto 8px}.cell{padding:0;min-height:0;aspect-ratio:1;border-radius:5px;font-size:14px;background:#192f45;color:#061423}.cell[aria-disabled=true]{background:repeating-linear-gradient(135deg,#101b2a 0 5px,#1a2a3d 5px 6px);border-style:dashed;cursor:default}.cell.vehicle[aria-disabled=true]{background:repeating-linear-gradient(135deg,#2b241e 0 5px,#59482f 5px 6px);border-color:#6d5630}.cell:not([aria-disabled=true]):empty:hover{background:#264762}.dim{opacity:.2}.picked{outline:2px solid white;outline-offset:-3px}.iso{width:100%;height:auto;display:block}.zone .foot{font-family:ui-monospace,monospace}.status{min-height:26px;margin-top:14px;color:var(--cyan)}footer{font-size:14px;color:var(--muted)}footer a{color:var(--cyan)}.layers{margin-top:0}.layers button{font-size:14px;padding:6px 9px}@media(max-width:840px){.layout{grid-template-columns:1fr}.contract{grid-template-columns:1fr 48px}}@media(max-width:540px){.zones{grid-template-columns:1fr}.cell{font-size:16px}.badge{display:none}.panel{padding:13px}.map{gap:5px;padding:8px}}
+
+[hidden]{display:none!important} details{margin:0 0 14px;border:1px solid var(--edge);border-radius:10px;padding:10px;background:#102437}summary{cursor:pointer;font-weight:650;color:var(--cyan)}form label{display:grid;gap:4px;margin-top:10px;font-size:14px;color:var(--muted)}form input,form select{font:inherit;color:var(--ink);background:#0e1a28;border:1px solid var(--edge);border-radius:6px;padding:7px;min-width:0;width:100%}.sizes{display:grid;grid-template-columns:1fr 1fr auto;gap:6px;align-items:end}.sizes button{font-size:14px;min-height:36px;padding:5px 7px}.tray,.selection{padding:11px;border:1px solid var(--edge);border-radius:10px;background:#0e1c2c;margin-top:14px}.tray button{font-size:14px}.cell.ghost{outline:2px solid #8affaf;outline-offset:-2px}.cell.invalid{outline:2px solid #ff8b8b;outline-offset:-2px}.cell.filled{padding:0;font-size:clamp(9px,1.2vw,14px);font-weight:800}.grid{gap:2px}.selection{color:var(--muted)}.status{font-size:14px}button:disabled{opacity:.42;cursor:default}@media(max-width:540px){.cell.filled{font-size:13px}}
+.pickline{display:grid;grid-template-columns:minmax(0,1fr) 46px;gap:6px}.pickline button{font-size:22px;line-height:1;padding:0}.pickline input,#system{min-height:44px}.pickerOptions{display:grid;grid-template-columns:minmax(0,1fr);max-height:225px;overflow:auto;border:1px solid #3b5b70;border-radius:8px;padding:5px;gap:3px;margin:5px 0;background:#0b1523}.pickerOptions button{text-align:left;font-size:15px;overflow-wrap:anywhere}.pickerOptions p{padding:8px;font-size:14px;color:var(--muted)}@media(max-width:540px){.pickline input,#system{font-size:16px}.pickerOptions button{min-height:44px}}
+.phoneNav{display:none}#manifest-panel,#cargo-layout{scroll-margin-top:65px}.pickline{grid-template-columns:minmax(0,1fr) auto}.pickline button{font-size:14px;padding:0 10px;white-space:nowrap}
+@media(max-width:840px){.phoneNav{display:flex;position:sticky;top:0;z-index:5;gap:7px;background:#0a111c;border:1px solid var(--edge);border-radius:12px;padding:6px;margin:16px 0}.phoneNav button{color:var(--cyan);flex:1;text-align:center;padding:9px 5px;background:#13263a;border:1px solid var(--edge);border-radius:8px;text-decoration:none;font-weight:650}.layout{margin-top:12px}#zones{scroll-margin-top:70px}}
+.crateDock{position:fixed;z-index:12;bottom:max(8px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:min(620px,calc(100% - 18px));padding:10px 12px;border:1px solid #5899b1;border-radius:13px;background:#111f30;box-shadow:0 8px 28px #01060c;overflow-wrap:anywhere}.crateDock #selection{color:var(--cyan);font-weight:700;font-size:14px}.crateDock .tools{margin:6px 0}.crateDock .tools button{font-size:14px;padding:7px 9px;min-height:44px}.crateDock p{font-size:13px;line-height:1.25;color:var(--muted)}main{padding-bottom:clamp(136px,16vh,180px)}#cargo-layout{overflow-anchor:none}.cell.filled{touch-action:none;user-select:none;cursor:grab}.cell.filled:active{cursor:grabbing}.cell.ghost,.cell.invalid{position:relative;z-index:1}@media(min-width:841px) and (orientation:portrait){.layout{grid-template-columns:minmax(218px,27%) minmax(0,1fr)}.panel{padding:14px}.zones{gap:8px}}@media(max-width:380px){.crateDock .tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}}
+.contract{grid-template-columns:minmax(0,1fr) auto 39px}.contract .editContract{border-left:1px solid var(--edge);padding:7px 9px;text-align:center}.contract>button{overflow-wrap:anywhere}.pickerOptions button:focus-visible{outline-offset:0}
+.shipBar{display:flex;align-items:end;flex-wrap:wrap;gap:12px;margin:16px 0;background:#101f30;border:1px solid var(--edge);border-radius:12px;padding:12px}.shipBar label{display:block;color:var(--cyan);font-size:14px;margin-bottom:4px}.shipBar select{font:inherit;min-height:44px;max-width:100%;padding:6px;color:var(--ink);border:1px solid var(--edge);border-radius:6px;background:#13263a}.shipBar>div{min-width:0}.zones:has(>.zone:only-child){grid-template-columns:1fr}
+.dockSizes{display:flex;gap:6px;overflow-x:auto;margin:6px 0}.dockSizes button{white-space:nowrap;flex:0 0 auto;min-height:42px;padding:5px 9px;font-size:13px}.dockSizes button[aria-pressed=true]{box-shadow:inset 0 -3px var(--cyan)}
+.isoCrate{cursor:grab;touch-action:none;user-select:none}.isoCrate text{pointer-events:none}.dragging .isoCrate{pointer-events:none}.iso [data-cell].ghost{fill:#5cbf93;stroke:#b1ffd9;stroke-width:2}.iso [data-cell].invalid{fill:#ad474d;stroke:#ffb5b5;stroke-width:2}.iso [data-cell]{outline:none}
+.isoSurface,.isoSurface svg,.isoSurface [data-crate],.isoSurface [data-crate] polygon{touch-action:none;-webkit-touch-callout:none;user-select:none;-webkit-user-select:none}.isoSurface [data-crate] polygon{pointer-events:visiblePainted}.dragging .isoSurface [data-crate] polygon{pointer-events:none}.supplyDrag{touch-action:none;-webkit-touch-callout:none;user-select:none;-webkit-user-select:none;cursor:grab}.supplyDrag:active{cursor:grabbing}.isoCrate.pickedIso polygon,.isoCrate.touched polygon{stroke:#fff4ac;stroke-width:2.5;vector-effect:non-scaling-stroke;opacity:1}.cell.picked,.cell.touched{outline:2px solid #fff4ac;outline-offset:-2px}.dockSizes span{font-size:14px;color:var(--muted)}.isoSurface{overflow:auto;max-height:min(62vh,640px);overscroll-behavior:contain}.isoSurface .iso{width:calc(100% * var(--gridZoom,1));max-width:none}.zoomTools{gap:5px;margin:4px 0}.zoomTools button{min-height:44px;min-width:44px}.zoomTools output{padding:0 4px;color:var(--cyan);font:14px ui-monospace,monospace}.zoomHint{font-size:13px;color:var(--muted)}#dragGhost{position:fixed;z-index:20;pointer-events:none;display:grid;justify-items:center;transform:translate(-50%,-100%);filter:drop-shadow(0 3px 5px #050b14);min-width:52px}#dragGhost svg{width:72px;height:46px;overflow:visible}#dragGhost strong{font-size:12px;background:#111c2c;color:#fff;border:1px solid #71dfae;border-radius:6px;white-space:nowrap;padding:2px 6px}#dragGhost.invalid strong{border-color:#ff9292}#dragGhost i{height:9px;width:9px;border:2px solid #f6ffbf;border-radius:100%;margin:3px 0 -4px}#dragGhost.invalid i{border-color:#ff9393}
+.layerGuide{font-size:14px!important;color:#9fe7d3!important}.cell.supportCell{background:color-mix(in srgb,var(--support-color) 22%,#12263a);border:1px dashed #91d8cc;color:#cfefe2}.cell.unsupportedCell{background:#101b2a;border-color:#1e2d3d}.workPlane{pointer-events:none}.iso .planeCell{pointer-events:none;fill:transparent;stroke:transparent}.iso .planeCell.support{fill:#82f4ca;fill-opacity:.22;stroke:#a5ffdc;stroke-width:1;stroke-dasharray:2 1;vector-effect:non-scaling-stroke}.iso .planeCell.floating{stroke:#9bb1bd;stroke-opacity:.25;stroke-dasharray:2 2}.aiming .iso .planeCell,.dragging .iso .planeCell{pointer-events:all}.iso .planeCell.ghost{fill:#5cbf93;fill-opacity:.5;stroke:#b1ffd9;stroke-width:2;stroke-dasharray:none}.iso .planeCell.invalid{fill:#ad474d;fill-opacity:.5;stroke:#ffb5b5;stroke-width:2;stroke-dasharray:none}
+.orbitTools{display:grid;grid-template-columns:auto minmax(75px,1fr) 48px;align-items:center;gap:9px;margin-top:7px;color:var(--muted);font-size:14px}.orbitTools input{width:100%;height:42px;accent-color:var(--cyan)}.orbitTools output{font:14px ui-monospace,monospace;color:var(--cyan)}.shipPicker{position:relative;min-width:min(245px,75vw)}.mfdPickerButton{width:100%;text-align:left;color:var(--cyan);border-color:#41728e;background:#122c43;padding:10px 36px 10px 12px;min-height:44px;position:relative}.mfdPickerButton::after{content:"⌄";position:absolute;right:12px;top:8px;font-size:20px}.mfdPickerOptions{position:absolute;z-index:8;inset-inline:0;top:100%;background:#0d1b2a;box-shadow:0 12px 24px #030913e0}.mfdPickerOptions button[aria-pressed=true]{border-color:var(--cyan);background:#1d4260}.mfdPickerOptions button{min-height:44px}
+main{padding-top:12px}.kicker{display:none}h1{font-size:clamp(25px,4vw,38px)}@media(min-width:760px) and (orientation:landscape){.layout{grid-template-columns:260px minmax(0,1fr)}.phoneNav{display:none}.panel{padding:12px}} #deliveryEditor > .shipPicker{min-width:0;width:100%;max-width:min(100%,14rem);box-sizing:border-box}#deliveryEditor #systemOptions{position:static;min-width:0;width:100%;box-sizing:border-box;inset:auto;max-width:100%;}#manifest #systemOptions{position:static;max-height:10rem;box-shadow:none;overscroll-behavior:contain}#manifest #systemPickerBtn{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#manifest .destinationStack{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;min-width:0}#manifest .destinationStack button{min-width:0;justify-self:start;white-space:normal}#manifest .destinationStack input{min-width:0;width:100%;box-sizing:border-box}#manifest .boxSizeField{min-width:0;margin-top:10px;display:grid;align-self:start;gap:4px;font-size:14px;color:var(--muted)}#manifest .boxSizePicker{min-width:0;width:100%}#manifest .boxSizeOptions{position:static;max-height:11rem;box-shadow:none;overscroll-behavior:contain}#manifest .boxSizePicker button{min-height:44px;white-space:normal}#manifest .boxSizeTrigger{padding-inline:8px 28px}.isoSurface{--grid-fit-height:min(48dvh,520px);max-height:var(--grid-fit-height);overflow-anchor:none}.isoSurface .iso{display:block;margin-inline:auto;width:min(calc(100% * var(--gridZoom,1)),calc((var(--grid-fit-height) - 2px) * var(--gridSceneRatio,1) * var(--gridZoom,1)));height:auto}.contract.deliveryCard{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;padding:7px;border:1px solid var(--edge);border-radius:9px}.deliveryHeader{display:grid;grid-template-columns:minmax(0,1fr) max-content;gap:6px;align-items:start}.deliveryHeader .editContract,.resourceLine .editContract{min-width:44px;white-space:nowrap;word-break:normal;overflow-wrap:normal;padding-inline:6px}.deliveryHeader button:first-child{min-width:0;text-align:left}.resourceLine{display:grid;grid-template-columns:minmax(0,1fr) 34px max-content;align-items:center;gap:5px;border-left:3px solid var(--tone);padding-left:5px}.resourceLine strong,.resourceLine small{display:block;overflow-wrap:anywhere}.resourceLine small{color:var(--muted);font-size:12px}.resourceLine input[type=color]{width:34px;min-height:38px;min-width:0;padding:2px}.deliveryCard .addResource{justify-self:start}.supplyDrag{box-shadow:inset 3px 0 var(--tone,transparent)}.deliveryActions{display:flex;flex-wrap:wrap;gap:6px}.deliveryActions button{white-space:nowrap;flex:0 0 auto}.markDelivered{border-color:#4f926f;color:#a3edc3}#deliveryNotice{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;margin:0 0 8px;padding:8px;border:1px solid #498469;border-radius:8px;background:#132c29;color:#baf2d1}#draftResources{display:grid;gap:5px;margin-top:10px}.draftResource{display:grid;gap:4px;border-left:3px solid var(--tone);padding:4px 6px;background:#101f30;border-radius:5px}.draftResource small{display:block;color:var(--muted)}.draftResource input[type=color]{width:34px;min-width:34px;min-height:35px;padding:2px}.draftResource button{min-height:35px;white-space:nowrap;padding:4px 7px}#shipOptions{max-height:min(48dvh,340px);overscroll-behavior:contain}#shipSearch{position:sticky;top:0;z-index:1;min-width:0;width:100%;min-height:44px;padding:8px;border:1px solid #41728e;border-radius:6px;background:#0b1523;color:#edf6ff;font:inherit}#shipSearchNote{margin:0;padding:4px 8px}#shipOptions button{white-space:normal;overflow-wrap:anywhere}#bayPicker .shipPicker{min-width:0;width:min(100%,310px)}#bayOptions{position:static;inset:auto;max-height:min(35dvh,285px);overscroll-behavior:contain;box-shadow:none}#bayOptions button{white-space:normal;overflow-wrap:anywhere}#bayPickerBtn{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.catOverview{border:1px solid #31516b;border-radius:12px;padding:9px 10px;margin:0 0 10px;background:#122333}
+.catOverview p{margin:3px 0 7px;font-size:.78rem;color:#b5cada}
+.catAreas{display:flex;gap:5px}
+.catAreas button{flex:1 1 0;min-width:0;padding:6px 4px;font-size:.72rem;line-height:1.25}
+.catAreas .catWalkway{border-color:#a4815f}
+.catAreas button[aria-pressed="true"]{border-color:#83eafa}
+#cargoViewControls[hidden],#shipDetails[hidden],#shipMap[hidden]{display:none!important}
+.autoPack{white-space:nowrap}.deliveryActions{flex-wrap:wrap}.packPreview{border:1px solid var(--edge);padding:10px;border-radius:10px;margin-top:8px}.packPreview button{margin:4px 6px 0 0}.packTip{color:var(--muted);display:block;margin-top:6px}
+</style>
+<main><header><div><p class="kicker">FLIGHT NEXUS / CARGO MFD</p><h1>Nexus Cargo Organizer</h1><p class="sub">Pick a ship, then build its cargo manifest.</p></div><span class="badge">Interactive concept</span></header>
+<nav class="phoneNav" aria-label="Cargo organizer sections"><button type="button" data-jump="manifest-panel" aria-controls="manifest-panel">Contracts</button><button type="button" data-jump="cargo-layout" aria-controls="cargo-layout">Cargo layout</button></nav>
+<div class="shipBar"><div><label for="shipPickerBtn">Ship</label><div class="shipPicker"><input type="hidden" id="shipSelect"><button type="button" id="shipPickerBtn" class="mfdPickerButton" aria-expanded="false" aria-controls="shipOptions">Select a ship</button><div id="shipOptions" class="pickerOptions mfdPickerOptions" aria-label="Available ships" hidden></div></div></div><div id="shipDetails" hidden><strong id="shipName"></strong><p id="shipStats" class="sub"></p></div></div>
+<div class="layout"><aside class="panel" id="manifest-panel" tabindex="-1"><h2>Contracts</h2><p class="sub">Enter a contract’s crate mix once. Then select a crate to load.</p><details id="editor"><summary id="editorTitle">Add contract</summary><form id="manifest">
+<div id="resourceEditor"><label for="resource">Resource</label><div class="picker"><div class="pickline"><input id="resource" required maxlength="100" autocomplete="off" placeholder="Search or type a resource"><button type="button" id="resourceToggle" aria-controls="resourceOptions" aria-expanded="false">Browse</button></div><div id="resourceOptions" class="pickerOptions" aria-label="Resource suggestions" hidden></div></div>
+</div><div id="deliveryEditor"><label for="systemPickerBtn">System</label><div class="shipPicker"><input type="hidden" id="system" value=""><button type="button" id="systemPickerBtn" class="mfdPickerButton" aria-expanded="false" aria-controls="systemOptions">Select system</button><div id="systemOptions" class="pickerOptions mfdPickerOptions" aria-label="Available star systems" hidden></div></div>
+<label for="destination">Destination <small>(optional)</small></label><div class="picker"><div class="pickline destinationStack"><button type="button" id="destinationToggle" aria-controls="destinationOptions" aria-expanded="false">Browse cargo stops</button><input id="destination" maxlength="100" autocomplete="off" placeholder="Type or browse destinations"></div><div id="destinationOptions" class="pickerOptions" aria-label="Cargo destination suggestions" hidden></div></div>
+</div><p class="sub" id="editNote" hidden>Add only the missed boxes. Crates already on the grid stay put.</p><div id="mix"></div><div id="draftResources" aria-label="Resources in this new contract" hidden></div><div class="tools"><button type="button" id="addSize">Add size</button><button type="button" id="stageResource">Add resource</button><button type="button" id="saveContract">Create contract</button><button type="button" id="cancelEdit" hidden>Cancel edit</button></div>
+</form></details><div id="deliveryNotice" role="status" hidden></div><div id="autoPackResult" class="status" role="status" hidden></div><div id="contracts"></div><div id="tray"></div><div class="tools"><button id="focus" aria-pressed="false">Highlight selected</button><button id="reset">Clear manifest</button></div></aside>
+<section class="panel" id="cargo-layout" tabindex="-1" aria-labelledby="cargo-heading"><div class="bar"><h2 id="cargo-heading">Cargo layout</h2><div class="tools" id="cargoViewControls" hidden><button id="top" aria-pressed="true">Top view</button><button id="iso" aria-pressed="false">3D view</button></div></div>
+<div class="map" id="shipMap" hidden aria-label="Ship zones from bow to stern"><span>BOW</span><div><strong>Middle bay</strong><strong>Rear bay</strong></div><span>STERN</span></div>
+<div class="shipBar" id="bayPicker" hidden><div class="shipPicker"><label for="bayPickerBtn" id="bayPickerLabel">Cargo grid</label><select id="baySelect" hidden></select><button type="button" id="bayPickerBtn" class="mfdPickerButton" aria-expanded="false" aria-controls="bayOptions">Choose cargo grid</button><div id="bayOptions" class="pickerOptions mfdPickerOptions" aria-label="Cargo grids" hidden></div></div><p class="sub">Individual grid view. Position and orientation on the hull are not shown.</p></div>
+<aside class="crateDock" id="crateDock" aria-label="Selected crate controls" hidden><div id="selection"></div><div id="dockSizes" class="dockSizes" aria-label="Unloaded crate sizes" hidden></div><div class="tools" id="placementTools"><button id="rotate">Rotate crate</button><button id="confirmPlace" disabled>Place crate</button><button id="remove" hidden>Return to tray</button><button id="cancel">Cancel</button></div><p id="dockStatus" aria-hidden="true"></p></aside>
+<p id="status" class="status" role="status">Select a ship to see its cargo layout.</p><div class="zones" id="zones"></div></section></div>
+<footer>Grid dimensions (width × depth × height): SCUnpacked 5.0.0-LIVE.13486822 ship data (129 cargo profiles). Grids are schematic, not a flight-availability list. Suggestions: UEX LIVE commodity catalog. Browse suggestions: 5.0 LIVE freight elevators and cargo loading docks. This preview resets on refresh. Lane widths and bay spacing are schematic. Placement checks grid geometry, not physical door clearance or in-game snap behavior.</footer><div id="dragGhost" aria-hidden="true" hidden></div></main>
+<script nonce="nexus-cargo-bundled">;(()=>{
+'use strict';
+const PickerCatalog = {"resources":["AcryliPlex Composite","Agricium","Agricium (Ore)","Agricultural Supplies","Altruciatoxin","Aluminum","Aluminum (Ore)","Amioshi Plague","Ammonia","Anti-Hydrogen","Aphorite","Apoxygenite","Argon","Arsenic","Aslarite","Aslarite (Raw)","Astatine","Atacamite","Atlasium","Audio-Visual Equipment","Beradom","Beryl","Beryl (Raw)","Bexalite","Bexalite (Raw)","Bioplastic","Blue Bilva","Borase","Borase (Ore)","Cadmium Allinide","Caranite","Caranite (Raw)","Carbon","Carbon-Silk","Carinite","Carinite (Pure)","Cave Kopion Horn","Chlorine","CK13-GID Seed Blend","Coal","Cobalt","Cobalt (Raw)","Compboard","Construction Material Pebbles","Construction Material Rubble","Construction Material Salvage","Construction Materials","Copper","Copper (Ore)","Corundum","Corundum (Raw)","Crude Oil","CryoPod","DCSR2","Decari Pod","Degnous Root","Detatrine","Diamond","Diamond (Raw)","Diamond Laminate","Diluthermex","Distilled Spirits","Dolivine","Dopple","Dymantium","DynaFlex","E'tam","Elespo","Feynmaline","Fireworks","Fluorine","Freeze","Fresh Food","Funt Cryptokey (Recalled)","Gasping Weevil Eggs","Glacosite","Glow","Gold","Gold (Ore)","Golden Medmon","Hadanite","Heart of the Woods","Helium","Hephaestanite","Hephaestanite (Raw)","HexaPolyMesh Coating","Human Food Bars","Hydrogen","Hydrogen Fuel","Ice (Raw)","Icepick Cryptokey (Recalled)","Inert Materials","Iodine","Iron","Iron (Ore)","Irradiated Kopion Horn","Jaclium","Jaclium (Ore)","Jahlium","Janalite","Jumping Limes","Kopion Horn","Krypton","Laranite","Laranite (Raw)","Lastaphrene","LifeCure Medsticks","Lindinium","Lindinium (Ore)","Luminalia Gift","Lunes","Lycara","Magnesium","Mala","Marok Gem","Maze","Medical Supplies","Mercury","Methane","Molina Mold Samples","Molina Mold Treatment","Molina Ventilation Filters","Neograph","Neon","Nitrogen","Omnapoxy","Organics","Osoian Hides","Ouratite","Ouratite (Raw)","Partillium","Party Favors","Phosphorus","Pitambu","Potassium","Pressurized Ice","Processed Food","Prota","Quantainium","Quantainium (Raw)","Quantum Fuel","Quartz","Quartz (Raw)","Ranta Dung","Re-Authorizer Cryptokey (Recalled)","Recycled Material Composite","Redfin Energy Modulators","Revenant Pod","Revenant Tree Pollen","Riccite","Riccite (Ore)","Sadaryx","Sadaryx (Raw)","Saldynium (Ore)","Sarilus","Savrilium","Savrilium (Ore)","Scrap","Selenium","Ship Ammunition","Ship Ammunition - Size 1","Ship Ammunition - Size 2","Ship Ammunition - Size 3","Ship Ammunition - Size 4","Ship Ammunition - Size 5","Ship Ammunition - Size 6","Ship Ammunition - Size 7","Ship Decoy Countermeasures","Ship Noise Countermeasures","Silicon","Silicon (Raw)","Silnex","SLAM","Souvenirs","Steel","Stileron","Stileron (Raw)","Stims","Stone Bug Shell","Sunset Berries","Taranite","Taranite (Raw)","Tellurium","Thermalfoam","Thrust","Tin","Tin (Ore)","Titanium","Titanium (Ore)","Torite","Torite (Ore)","Tritium","Tundra Kopion Horn","Tungsten","Tungsten (Ore)","Walesko Cryptokey (Recalled)","Waste","WiDoW","Wuotan Seed","Xa'Pyen","Xenon","Year of the Dog Envelope","Year of the Monkey Envelope","Year of the Pig Envelope","Year of the Rat Envelope","Year of the Rooster Envelope","Zeta-Prolanide","Zip"],"locations":{"Stanton":["ARC-L1 Wide Forest Station","ARC-L2 Lively Pathway Station","ARC-L3 Modern Express Station","ARC-L4 Faint Glen Station","ARC-L5 Yellow Core Station","ArcCorp Mining Area 045","ArcCorp Mining Area 048","ArcCorp Mining Area 056","ArcCorp Mining Area 061","ArcCorp Mining Area 141","ArcCorp Mining Area 157","Area 18","Astor's Clearing","Baijini Point","Benson Mining Outpost","Bloodshot Ridge","Bountiful Harvest Hydroponics","Brio's Breaker Yard","Bud's Growery","CRU-L1 Ambitious Dream Station","CRU-L4 Shallow Fields Station","CRU-L5 Beautiful Glen Station","Cutter's Rig","Deakins Research","Devlin Scrap & Salvage","Dunboro","Everus Harbor","Finn's Folly","Frostbite","Gallete Family Farms","Ghost Hollow","Green Imperial Housing Exchange","Harper's Point","HDMS-Anderson","HDMS-Bezdek","HDMS-Edmond","HDMS-Hadley","HDMS-Hahn","HDMS-Lathan","HDMS-Norgaard","HDMS-Oparei","HDMS-Perlman","HDMS-Pinewood","HDMS-Ryder","HDMS-Stanhope","HDMS-Thedus","HDMS-Woodruff","Hickes Research","Humboldt Mines","HUR-L1 Green Glade Station","HUR-L2 Faithful Dream Station","HUR-L3 Thundering Express Station","HUR-L4 Melodic Fields Station","HUR-L5 High Course Station","INS Jericho","Jumptown","Kudre Ore","Lorville","Loveridge Mineral Reserve","Ludlow","Maker's Point","MIC-L1 Shallow Frontier Station","MIC-L2 Long Forest Station","MIC-L3 Endless Odyssey Station","MIC-L4 Red Crossroads Station","MIC-L5 Modern Icarus Station","Moreland Hills","New Babbage","NT-999-XX","NT-999-XXII","Nuen Waste Management","Nyx Gateway (Stanton)","Orison","Outpost 54","Picker's Field","Port Tressler","Private Property","Pyro Gateway (Stanton)","Rappel","Rayari Anvik Research Outpost","Rayari Cantwell Research Outpost","Rayari Deltana Research Outpost","Rayari Kaltag Research Outpost","Rayari McGrath Research Outpost","Razor's Edge","Reclamation & Disposal Orinth","Sakura Sun Goldenrod Workcenter","Sakura Sun Magnolia Workcenter","Samson & Son's Salvage Center","Seraphim Station","Shady Glen","Shubin Mining Facility SAL-2","Shubin Mining Facility SAL-5","Shubin Mining Facility SCD-1","Shubin Mining Facility SM0-10","Shubin Mining Facility SM0-13","Shubin Mining Facility SM0-18","Shubin Mining Facility SM0-22","Shubin Mining Facility SMCa-6","Shubin Mining Facility SMCa-8","Terra Gateway (Stanton)","Terra Mills HydroFarm","The Necropolis","The Orphanage","Tram & Myers Mining","Weeping Cove","Wikelo Emporium Dasi Station","Wikelo Emporium Kinga Station","Wikelo Emporium Selo Station","Zephyr"],"Pyro":["Arid Reach","Ashland","Blackrock Exchange","Bueno Ravine","Bullock's Reach","Canard View","Carver's Ridge","Chawla's Beach","Checkmate Station","Dudley & Daughters","Endgame","Fallow Field","Feo Canyon Depot","Frigid Knot","Gaslight","Goner's Deal","Gray Gardens Depot","Jackson's Swap","Kabir's Post","Kinder Plots","Last Ditch","Last Landings","Megumi Refueling","Narena's Rest","Nyx Gateway (Pyro)","Orbituary","Ostler's Claim","Patch City","Prophet's Peak","Prospect Depot","PYAM-FARSTAT-1-2","PYAM-FARSTAT-1-3","PYAM-FARSTAT-1-5","PYAM-FARSTAT-2-3","PYAM-FARSTAT-3-5","PYAM-FARSTAT-5-1","PYAM-FARSTAT-5-3","PYAM-FARSTAT-6-2","PYAM-SUPVISR-3-4","PYAM-SUPVISR-3-5","Rat's Nest","Rod's Fuel 'N Supplies","Rough Landing","Ruin Station","Rustville","Sacren's Plot","Scarper's Turn","Shadowfall","Shepherd's Rest","Slowburn Depot","Stag's Rut","Stanton Gateway (Pyro)","Starlight Service Station","Stonetree","Sunset Mesa","The Golden Riviera","The Yard","Windfall","Yang's Place"],"Nyx":["Burchard's Main Site","Covalex Complex U3QN17","Dohm's Complex","Levski","Nam's Hub","People's Service Station Alpha","People's Service Station Delta","People's Service Station Lambda","People's Service Station Theta","Pyro Gateway (Nyx)","Shubin Complex FOE-759","Stanton Gateway (Nyx)"]}};
+if(typeof module!=='undefined')module.exports=PickerCatalog;
+
+const StarmapCatalog = {"Stanton":["<= UNINITIALIZED =>","ARC-L1 Wide Forest Station","ARC-L2 Lively Pathway Station","ARC-L3 Modern Express Station","ARC-L4 Faint Glen Station","ARC-L5 Yellow Core Station","ArcCorp Mining Area 045","ArcCorp Mining Area 048","ArcCorp Mining Area 056","ArcCorp Mining Area 061","ArcCorp Mining Area 141","ArcCorp Mining Area 157","Area18","Baijini Point","Calhoun Pass Emergency Shelter","Clear View Emergency Shelter","Covalex Distribution Centre S1DC06","Covalex Distribution Centre S4DC05","CRU-L1 Ambitious Dream Station","CRU-L4 Shallow Fields Station","CRU-L5 Beautiful Glen Station","Cry-Astro Processing Plant 19-02","Cry-Astro Processing Plant 34-12","Deakins Research Outpost","Dupree Industrial Manufacturing Facility","Everus Harbor","Greycat Stanton I Production Complex-B","Greycat Stanton IV Production Complex-A","Grim HEX","HDMS-Anderson","HDMS-Bezdek","HDMS-Edmond","HDMS-Hadley","HDMS-Hahn","HDMS-Lathan","HDMS-Norgaard","HDMS-Oparei","HDMS-Perlman","HDMS-Pinewood","HDMS-Ryder","HDMS-Stanhope","HDMS-Thedus","HDMS-Woodruff","HDPC-Cassillo","HDPC-Farnesway","Hickes Research Outpost","Humboldt Mines","HUR-L1 Green Glade Station","HUR-L2 Faithful Dream Station","HUR-L3 Thundering Express Station","HUR-L4 Melodic Fields Station","HUR-L5 High Course Station","Lorville","MIC-L1 Shallow Frontier Station","MIC-L2 Long Forest Station","MIC-L3 Endless Odyssey Station","MIC-L4 Red Crossroads Station","MIC-L5 Modern Icarus Station","microTech Logistics Depot S4LD01","microTech Logistics Depot S4LD13","New Babbage","Nuiqsut Emergency Shelter","Nyx Gateway","Orison","Point Wain Emergency Shelter","Port Tressler","Pyro Gateway","Rayari Anvik Research Outpost","Rayari Cantwell Research Outpost","Rayari Deltana Research Outpost","Rayari Kaltag Research Outpost","Rayari McGrath Research Outpost","Sakura Sun Goldenrod Workcenter","Sakura Sun Magnolia Workcenter","Seraphim Station","Shubin Mining Facility SAL-2","Shubin Mining Facility SAL-5","Shubin Mining Facility SCD-1","Shubin Mining Facility SM0-10","Shubin Mining Facility SM0-13","Shubin Mining Facility SM0-18","Shubin Mining Facility SM0-22","Terra Gateway","Terra Mills HydroFarm","Tram & Myers Mining"],"Pyro":["Arid Reach","Ashland","Blackrock Exchange","Bueno Ravine","Canard View","Chawla's Beach","Checkmate","Dudley & Daughters","Endgame","Fallow Field","Frigid Knot","Gaslight","Goner's Deal","Jackson's Swap","Kabir's Post","Last Landings","Megumi Refueling","Nyx Gateway","Orbituary","Patch City","PYAM-FARSTAT-1-2","PYAM-FARSTAT-1-3","PYAM-FARSTAT-1-5","PYAM-FARSTAT-2-0","PYAM-FARSTAT-2-3","PYAM-FARSTAT-3-5","PYAM-FARSTAT-5-1","PYAM-FARSTAT-5-3","PYAM-FARSTAT-6-2","R R P1 L4","R R P3 L2","R R P6 L1","Rat's Nest","Rod's Fuel 'N Supplies","Rough Landing","Ruin Station","Rustville","Sacren's Plot","Seer's Canyon","Shepherd's Rest","Stanton Gateway","Starlight Service Station","Sunset Mesa","The Golden Riviera"],"Nyx":["Levski","People's Service Station Alpha","People's Service Station Delta","People's Service Station Lambda","People's Service Station Theta","Pyro Gateway","Stanton Gateway"]};
+if(typeof module!=='undefined')module.exports=StarmapCatalog;
+
+const ShipCatalog = {"aegs_avenger_titan":{"name":"Aegis Avenger Titan","capacity":8,"grids":[{"cols":2,"depth":4,"height":1,"capacity":8,"external":false}]},"aegs_avenger_titan_renegade":{"name":"Aegis Avenger Titan Renegade","capacity":8,"grids":[{"cols":2,"depth":4,"height":1,"capacity":8,"external":false}]},"aegs_hammerhead_gs":{"name":"Aegis Hammerhead","capacity":64,"grids":[{"cols":4,"depth":8,"height":2,"capacity":64,"external":true}]},"aegs_idris_m":{"name":"Aegis Idris-M","capacity":1326,"grids":[{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":1,"depth":5,"height":2,"capacity":10,"external":false},{"cols":1,"depth":2,"height":2,"capacity":4,"external":false},{"cols":1,"depth":2,"height":2,"capacity":4,"external":false},{"cols":14,"depth":5,"height":2,"capacity":140,"external":false},{"cols":18,"depth":4,"height":2,"capacity":144,"external":false}]},"aegs_idris_p":{"name":"Aegis Idris-P","capacity":1374,"grids":[{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":1,"depth":5,"height":2,"capacity":10,"external":false},{"cols":1,"depth":2,"height":2,"capacity":4,"external":false},{"cols":1,"depth":2,"height":2,"capacity":4,"external":false},{"cols":14,"depth":5,"height":2,"capacity":140,"external":false},{"cols":18,"depth":4,"height":2,"capacity":144,"external":false},{"cols":3,"depth":2,"height":2,"capacity":12,"external":false},{"cols":3,"depth":2,"height":2,"capacity":12,"external":false},{"cols":3,"depth":2,"height":2,"capacity":12,"external":false},{"cols":3,"depth":2,"height":2,"capacity":12,"external":false}]},"aegs_idris_p_collector_military":{"name":"Aegis Idris-P Wikelo War Special","capacity":1374,"grids":[{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":1,"depth":5,"height":2,"capacity":10,"external":false},{"cols":1,"depth":2,"height":2,"capacity":4,"external":false},{"cols":1,"depth":2,"height":2,"capacity":4,"external":false},{"cols":14,"depth":5,"height":2,"capacity":140,"external":false},{"cols":18,"depth":4,"height":2,"capacity":144,"external":false},{"cols":3,"depth":2,"height":2,"capacity":12,"external":false},{"cols":3,"depth":2,"height":2,"capacity":12,"external":false},{"cols":3,"depth":2,"height":2,"capacity":12,"external":false},{"cols":3,"depth":2,"height":2,"capacity":12,"external":false}]},"aegs_reclaimer":{"name":"Aegis Reclaimer","capacity":420,"grids":[{"cols":3,"depth":2,"height":3,"capacity":18,"external":false},{"cols":3,"depth":2,"height":3,"capacity":18,"external":false},{"cols":3,"depth":2,"height":3,"capacity":18,"external":false},{"cols":3,"depth":2,"height":3,"capacity":18,"external":false},{"cols":3,"depth":3,"height":3,"capacity":27,"external":false},{"cols":3,"depth":3,"height":3,"capacity":27,"external":false},{"cols":3,"depth":3,"height":3,"capacity":27,"external":false},{"cols":3,"depth":3,"height":3,"capacity":27,"external":false},{"cols":7,"depth":5,"height":2,"capacity":70,"external":false},{"cols":7,"depth":5,"height":2,"capacity":70,"external":false},{"cols":5,"depth":5,"height":2,"capacity":50,"external":false},{"cols":5,"depth":5,"height":2,"capacity":50,"external":false}]},"aegs_reclaimer_teach":{"name":"Aegis Reclaimer Teach's Special","capacity":420,"grids":[{"cols":3,"depth":2,"height":3,"capacity":18,"external":false},{"cols":3,"depth":2,"height":3,"capacity":18,"external":false},{"cols":3,"depth":2,"height":3,"capacity":18,"external":false},{"cols":3,"depth":2,"height":3,"capacity":18,"external":false},{"cols":3,"depth":3,"height":3,"capacity":27,"external":false},{"cols":3,"depth":3,"height":3,"capacity":27,"external":false},{"cols":3,"depth":3,"height":3,"capacity":27,"external":false},{"cols":3,"depth":3,"height":3,"capacity":27,"external":false},{"cols":7,"depth":5,"height":2,"capacity":70,"external":false},{"cols":7,"depth":5,"height":2,"capacity":70,"external":false},{"cols":5,"depth":5,"height":2,"capacity":50,"external":false},{"cols":5,"depth":5,"height":2,"capacity":50,"external":false}]},"aegs_redeemer":{"name":"Aegis Redeemer","capacity":2,"grids":[{"cols":1,"depth":1,"height":2,"capacity":2,"external":false}]},"aegs_tiburon":{"name":"Aegis Tiburon","capacity":64,"grids":[{"cols":4,"depth":8,"height":2,"capacity":64,"external":true}]},"aegs_tiburon_collector_military":{"name":"Aegis Tiburon Wikelo War Special","capacity":64,"grids":[{"cols":4,"depth":8,"height":2,"capacity":64,"external":true}]},"anvl_asgard":{"name":"Anvil Asgard","capacity":180,"grids":[{"cols":5,"depth":9,"height":4,"capacity":180,"external":true}]},"anvl_asgard_collector_military":{"name":"Anvil Asgard Wikelo War Special","capacity":180,"grids":[{"cols":5,"depth":9,"height":4,"capacity":180,"external":true}]},"anvl_c8_pisces":{"name":"Anvil C8 Pisces","capacity":4,"grids":[{"cols":1,"depth":2,"height":1,"capacity":2,"external":false},{"cols":1,"depth":2,"height":1,"capacity":2,"external":false}]},"anvl_c8x_pisces_expedition":{"name":"Anvil C8X Pisces Expedition","capacity":4,"grids":[{"cols":1,"depth":2,"height":1,"capacity":2,"external":false},{"cols":1,"depth":2,"height":1,"capacity":2,"external":false}]},"anvl_carrack":{"name":"Anvil Carrack","capacity":456,"grids":[{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":3,"height":2,"capacity":24,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":3,"height":2,"capacity":24,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":3,"height":2,"capacity":24,"external":false}]},"anvl_carrack_expedition":{"name":"Anvil Carrack Expedition","capacity":456,"grids":[{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":3,"height":2,"capacity":24,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":3,"height":2,"capacity":24,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":4,"height":4,"capacity":64,"external":false},{"cols":4,"depth":3,"height":2,"capacity":24,"external":false}]},"anvl_hornet_f7c_mk2":{"name":"Anvil F7C Hornet Mk II","capacity":2,"grids":[{"cols":2,"depth":1,"height":1,"capacity":2,"external":false}]},"anvl_liberator":{"name":"Anvil Liberator","capacity":400,"grids":[{"cols":6,"depth":8,"height":4,"capacity":192,"external":false},{"cols":4,"depth":8,"height":4,"capacity":128,"external":false},{"cols":4,"depth":5,"height":4,"capacity":80,"external":false}]},"anvl_paladin":{"name":"Anvil Paladin","capacity":4,"grids":[{"cols":1,"depth":4,"height":1,"capacity":4,"external":false}]},"anvl_valkyrie":{"name":"Anvil Valkyrie","capacity":90,"grids":[{"cols":5,"depth":6,"height":3,"capacity":90,"external":false}]},"argo_mole":{"name":"Argo MOLE","capacity":32,"grids":[{"cols":4,"depth":4,"height":2,"capacity":32,"external":true}]},"argo_mole_btala":{"name":"ARGO MOLE Alliance","capacity":32,"grids":[{"cols":4,"depth":4,"height":2,"capacity":32,"external":true}]},"argo_mole_teach":{"name":"Argo MOLE Teach's Special","capacity":32,"grids":[{"cols":4,"depth":4,"height":2,"capacity":32,"external":true}]},"argo_moth":{"name":"Argo MOTH","capacity":224,"grids":[{"cols":4,"depth":4,"height":2,"capacity":32,"external":true},{"cols":4,"depth":6,"height":4,"capacity":96,"external":true},{"cols":6,"depth":4,"height":4,"capacity":96,"external":true}]},"argo_mpuv":{"name":"Argo MPUV Cargo","capacity":4,"grids":[{"cols":2,"depth":2,"height":1,"capacity":4,"external":true}]},"argo_raft":{"name":"Argo RAFT","capacity":192,"grids":[{"cols":8,"depth":12,"height":2,"capacity":192,"external":true}]},"argo_raft_collector_indust":{"name":"Argo RAFT Wikelo Work Special","capacity":192,"grids":[{"cols":8,"depth":12,"height":2,"capacity":192,"external":true}]},"argo_srv":{"name":"Argo SRV","capacity":12,"grids":[{"cols":4,"depth":3,"height":1,"capacity":12,"external":false}]},"cnou_mustang_alpha":{"name":"C.O. Mustang Alpha","capacity":4,"grids":[{"cols":4,"depth":1,"height":1,"capacity":4,"external":false}]},"cnou_mustang_alpha_citizencon2018":{"name":"C.O. Mustang CitizenCon 2948 Edition","capacity":4,"grids":[{"cols":4,"depth":1,"height":1,"capacity":4,"external":false}]},"cnou_nomad":{"name":"C.O. Nomad","capacity":24,"grids":[{"cols":3,"depth":4,"height":2,"capacity":24,"external":false}]},"cnou_nomad_teach":{"name":"C.O. Nomad Teach's Special","capacity":24,"grids":[{"cols":3,"depth":4,"height":2,"capacity":24,"external":false}]},"drak_corsair_exec_military":{"name":"Corsair PYAM Exec","capacity":72,"grids":[{"cols":4,"depth":9,"height":2,"capacity":72,"external":false}]},"crus_starlifter_a2":{"name":"Crusader A2 Hercules Starlifter","capacity":216,"grids":[{"cols":6,"depth":18,"height":2,"capacity":216,"external":false}]},"crus_starlifter_a2_collector_military":{"name":"Crusader A2 Hercules Starlifter Wikelo War Special","capacity":216,"grids":[{"cols":6,"depth":18,"height":2,"capacity":216,"external":false}]},"crus_spirit_c1":{"name":"Crusader C1 Spirit","capacity":64,"grids":[{"cols":2,"depth":8,"height":2,"capacity":32,"external":false},{"cols":2,"depth":8,"height":2,"capacity":32,"external":false}]},"crus_spirit_c1_civilian":{"name":"Crusader C1 Spirit Wikelo Special","capacity":64,"grids":[{"cols":2,"depth":8,"height":2,"capacity":32,"external":false},{"cols":2,"depth":8,"height":2,"capacity":32,"external":false}]},"crus_starlifter_c2":{"name":"Crusader C2 Hercules Starlifter","capacity":696,"grids":[{"cols":8,"depth":15,"height":4,"capacity":480,"external":false},{"cols":6,"depth":9,"height":4,"capacity":216,"external":false}]},"crus_intrepid":{"name":"Crusader Intrepid","capacity":8,"grids":[{"cols":1,"depth":4,"height":1,"capacity":4,"external":true},{"cols":1,"depth":4,"height":1,"capacity":4,"external":true}]},"crus_intrepid_collector_indust":{"name":"Crusader Intrepid Wikelo Work Special","capacity":8,"grids":[{"cols":1,"depth":4,"height":1,"capacity":4,"external":true},{"cols":1,"depth":4,"height":1,"capacity":4,"external":true}]},"crus_starlifter_m2":{"name":"Crusader M2 Hercules Starlifter","capacity":522,"grids":[{"cols":8,"depth":15,"height":3,"capacity":360,"external":false},{"cols":6,"depth":9,"height":3,"capacity":162,"external":false}]},"crus_star_runner":{"name":"Crusader Mercury Star Runner","capacity":114,"grids":[{"cols":6,"depth":6,"height":3,"capacity":108,"external":false},{"cols":1,"depth":3,"height":2,"capacity":6,"external":false}]},"drak_cutlass_black_exec_stealth":{"name":"Cutlass Black PYAM Exec","capacity":46,"grids":[{"cols":4,"depth":5,"height":2,"capacity":40,"external":false},{"cols":1,"depth":3,"height":2,"capacity":6,"external":false}]},"drak_caterpillar":{"name":"Drake Caterpillar","capacity":576,"grids":[{"cols":5,"depth":4,"height":3,"capacity":60,"external":true},{"cols":5,"depth":2,"height":2,"capacity":20,"external":true},{"cols":4,"depth":6,"height":4,"capacity":96,"external":true},{"cols":4,"depth":1,"height":2,"capacity":8,"external":true},{"cols":1,"depth":5,"height":4,"capacity":20,"external":true},{"cols":4,"depth":6,"height":4,"capacity":96,"external":true},{"cols":4,"depth":1,"height":2,"capacity":8,"external":true},{"cols":1,"depth":5,"height":4,"capacity":20,"external":true},{"cols":4,"depth":6,"height":4,"capacity":96,"external":true},{"cols":4,"depth":1,"height":2,"capacity":8,"external":true},{"cols":1,"depth":5,"height":4,"capacity":20,"external":true},{"cols":4,"depth":6,"height":4,"capacity":96,"external":true},{"cols":4,"depth":1,"height":2,"capacity":8,"external":true},{"cols":1,"depth":5,"height":4,"capacity":20,"external":true}]},"drak_caterpillar_pirate":{"name":"Drake Caterpillar Pirate","capacity":576,"grids":[{"cols":5,"depth":4,"height":3,"capacity":60,"external":true},{"cols":5,"depth":2,"height":2,"capacity":20,"external":true},{"cols":4,"depth":6,"height":4,"capacity":96,"external":true},{"cols":4,"depth":1,"height":2,"capacity":8,"external":true},{"cols":1,"depth":5,"height":4,"capacity":20,"external":true},{"cols":4,"depth":6,"height":4,"capacity":96,"external":true},{"cols":4,"depth":1,"height":2,"capacity":8,"external":true},{"cols":1,"depth":5,"height":4,"capacity":20,"external":true},{"cols":4,"depth":6,"height":4,"capacity":96,"external":true},{"cols":4,"depth":1,"height":2,"capacity":8,"external":true},{"cols":1,"depth":5,"height":4,"capacity":20,"external":true},{"cols":4,"depth":6,"height":4,"capacity":96,"external":true},{"cols":4,"depth":1,"height":2,"capacity":8,"external":true},{"cols":1,"depth":5,"height":4,"capacity":20,"external":true}]},"drak_clipper":{"name":"Drake Clipper","capacity":12,"grids":[{"cols":2,"depth":3,"height":2,"capacity":12,"external":false}]},"drak_clipper_collector_military":{"name":"Drake Clipper Wikelo War Special","capacity":12,"grids":[{"cols":2,"depth":3,"height":2,"capacity":12,"external":false}]},"drak_corsair":{"name":"Drake Corsair","capacity":72,"grids":[{"cols":4,"depth":9,"height":2,"capacity":72,"external":false}]},"drak_cutlass_black":{"name":"Drake Cutlass Black","capacity":46,"grids":[{"cols":4,"depth":5,"height":2,"capacity":40,"external":false},{"cols":1,"depth":3,"height":2,"capacity":6,"external":false}]},"drak_cutlass_blue":{"name":"Drake Cutlass Blue","capacity":12,"grids":[{"cols":1,"depth":3,"height":2,"capacity":6,"external":false},{"cols":1,"depth":3,"height":2,"capacity":6,"external":false}]},"drak_cutlass_red":{"name":"Drake Cutlass Red","capacity":12,"grids":[{"cols":1,"depth":3,"height":2,"capacity":6,"external":false},{"cols":1,"depth":3,"height":2,"capacity":6,"external":false}]},"drak_cutter":{"name":"Drake Cutter","capacity":4,"grids":[{"cols":2,"depth":1,"height":2,"capacity":4,"external":false}]},"drak_cutter_rambler":{"name":"Drake Cutter Rambler","capacity":2,"grids":[{"cols":1,"depth":1,"height":2,"capacity":2,"external":false}]},"drak_cutter_scout":{"name":"Drake Cutter Scout","capacity":2,"grids":[{"cols":1,"depth":1,"height":2,"capacity":2,"external":false}]},"drak_golem_ox":{"name":"Drake Golem OX","capacity":64,"grids":[{"cols":4,"depth":8,"height":2,"capacity":64,"external":true}]},"drak_ironclad":{"name":"Drake Ironclad","capacity":2200,"grids":[{"cols":6,"depth":10,"height":6,"capacity":360,"external":true},{"cols":6,"depth":10,"height":6,"capacity":360,"external":true},{"cols":6,"depth":20,"height":6,"capacity":720,"external":true},{"cols":6,"depth":20,"height":6,"capacity":720,"external":true},{"cols":2,"depth":2,"height":2,"capacity":8,"external":false},{"cols":2,"depth":2,"height":2,"capacity":8,"external":false},{"cols":2,"depth":2,"height":2,"capacity":8,"external":false},{"cols":2,"depth":2,"height":2,"capacity":8,"external":false},{"cols":2,"depth":2,"height":2,"capacity":8,"external":false}]},"drak_ironclad_assault":{"name":"Drake Ironclad Assault","capacity":1440,"grids":[{"cols":6,"depth":20,"height":6,"capacity":720,"external":true},{"cols":6,"depth":20,"height":6,"capacity":720,"external":true}]},"drak_ironclad_assault_collector_military":{"name":"Drake Ironclad Assault Wikelo War Special","capacity":1440,"grids":[{"cols":6,"depth":20,"height":6,"capacity":720,"external":true},{"cols":6,"depth":20,"height":6,"capacity":720,"external":true}]},"drak_ironclad_collector_industrial":{"name":"Drake Ironclad Wikelo Work Special","capacity":2200,"grids":[{"cols":6,"depth":10,"height":6,"capacity":360,"external":true},{"cols":6,"depth":10,"height":6,"capacity":360,"external":true},{"cols":6,"depth":20,"height":6,"capacity":720,"external":true},{"cols":6,"depth":20,"height":6,"capacity":720,"external":true},{"cols":2,"depth":2,"height":2,"capacity":8,"external":false},{"cols":2,"depth":2,"height":2,"capacity":8,"external":false},{"cols":2,"depth":2,"height":2,"capacity":8,"external":false},{"cols":2,"depth":2,"height":2,"capacity":8,"external":false},{"cols":2,"depth":2,"height":2,"capacity":8,"external":false}]},"drak_vulture":{"name":"Drake Vulture","capacity":12,"grids":[{"cols":2,"depth":3,"height":2,"capacity":12,"external":false}]},"drak_vulture_teach":{"name":"Drake Vulture Teach's Special","capacity":12,"grids":[{"cols":2,"depth":3,"height":2,"capacity":12,"external":false}]},"espr_prowler_utility":{"name":"Esperia Prowler Utility","capacity":32,"grids":[{"cols":2,"depth":4,"height":2,"capacity":16,"external":true},{"cols":2,"depth":4,"height":2,"capacity":16,"external":true}]},"espr_prowler_utility_collector_indust":{"name":"Esperia Prowler Utility Wikelo Work Special","capacity":32,"grids":[{"cols":2,"depth":4,"height":2,"capacity":16,"external":true},{"cols":2,"depth":4,"height":2,"capacity":16,"external":true}]},"gama_hyun":{"name":"Gatac Hyun","capacity":32,"grids":[{"cols":4,"depth":4,"height":2,"capacity":32,"external":true}]},"gama_railen":{"name":"Gatac Railen","capacity":640,"grids":[{"cols":4,"depth":8,"height":2,"capacity":64,"external":true},{"cols":4,"depth":8,"height":2,"capacity":64,"external":true},{"cols":4,"depth":8,"height":4,"capacity":128,"external":true},{"cols":4,"depth":8,"height":4,"capacity":128,"external":true},{"cols":4,"depth":8,"height":4,"capacity":128,"external":true},{"cols":4,"depth":8,"height":4,"capacity":128,"external":true}]},"gama_syulen":{"name":"Gatac Syulen","capacity":6,"grids":[{"cols":1,"depth":1,"height":1,"capacity":1,"external":false},{"cols":1,"depth":1,"height":1,"capacity":1,"external":false},{"cols":1,"depth":1,"height":1,"capacity":1,"external":false},{"cols":1,"depth":1,"height":1,"capacity":1,"external":false},{"cols":1,"depth":1,"height":1,"capacity":1,"external":false},{"cols":1,"depth":1,"height":1,"capacity":1,"external":false}]},"gama_tyilui":{"name":"Gatac Tyilui","capacity":96,"grids":[{"cols":4,"depth":6,"height":2,"capacity":48,"external":true},{"cols":4,"depth":6,"height":2,"capacity":48,"external":true}]},"glsn_shiv":{"name":"Grey's Shiv","capacity":32,"grids":[{"cols":2,"depth":8,"height":2,"capacity":32,"external":false}]},"misc_fortune":{"name":"MISC Fortune","capacity":16,"grids":[{"cols":2,"depth":2,"height":1,"capacity":4,"external":false},{"cols":2,"depth":3,"height":1,"capacity":6,"external":true},{"cols":2,"depth":3,"height":1,"capacity":6,"external":true}]},"misc_fortune_teach":{"name":"MISC Fortune Teach's Special","capacity":16,"grids":[{"cols":2,"depth":2,"height":1,"capacity":4,"external":false},{"cols":2,"depth":3,"height":1,"capacity":6,"external":true},{"cols":2,"depth":3,"height":1,"capacity":6,"external":true}]},"misc_fortune_collector_industrial":{"name":"MISC Fortune Wikelo Special","capacity":16,"grids":[{"cols":2,"depth":2,"height":1,"capacity":4,"external":false},{"cols":2,"depth":3,"height":1,"capacity":6,"external":true},{"cols":2,"depth":3,"height":1,"capacity":6,"external":true}]},"misc_freelancer":{"name":"MISC Freelancer","capacity":66,"grids":[{"cols":2,"depth":9,"height":3,"capacity":54,"external":false},{"cols":2,"depth":1,"height":3,"capacity":6,"external":false},{"cols":2,"depth":1,"height":3,"capacity":6,"external":false}]},"misc_freelancer_dur":{"name":"MISC Freelancer DUR","capacity":36,"grids":[{"cols":2,"depth":4,"height":3,"capacity":24,"external":false},{"cols":2,"depth":1,"height":3,"capacity":6,"external":false},{"cols":2,"depth":1,"height":3,"capacity":6,"external":false}]},"misc_freelancer_max":{"name":"MISC Freelancer MAX","capacity":120,"grids":[{"cols":4,"depth":9,"height":3,"capacity":108,"external":false},{"cols":2,"depth":1,"height":3,"capacity":6,"external":false},{"cols":2,"depth":1,"height":3,"capacity":6,"external":false}]},"misc_freelancer_mis":{"name":"MISC Freelancer MIS","capacity":36,"grids":[{"cols":2,"depth":4,"height":3,"capacity":24,"external":false},{"cols":2,"depth":1,"height":3,"capacity":6,"external":false},{"cols":2,"depth":1,"height":3,"capacity":6,"external":false}]},"misc_hull_a":{"name":"MISC Hull A","capacity":64,"grids":[{"cols":2,"depth":4,"height":2,"capacity":16,"external":true},{"cols":2,"depth":4,"height":2,"capacity":16,"external":true},{"cols":2,"depth":4,"height":2,"capacity":16,"external":true},{"cols":2,"depth":4,"height":2,"capacity":16,"external":true}]},"misc_hull_b":{"name":"MISC Hull B","capacity":512,"grids":[{"cols":2,"depth":8,"height":2,"capacity":32,"external":true},{"cols":2,"depth":8,"height":2,"capacity":32,"external":true},{"cols":2,"depth":8,"height":2,"capacity":32,"external":true},{"cols":2,"depth":8,"height":2,"capacity":32,"external":true},{"cols":2,"depth":8,"height":2,"capacity":32,"external":true},{"cols":2,"depth":8,"height":2,"capacity":32,"external":true},{"cols":2,"depth":8,"height":2,"capacity":32,"external":true},{"cols":2,"depth":8,"height":2,"capacity":32,"external":true},{"cols":2,"depth":8,"height":2,"capacity":32,"external":true},{"cols":2,"depth":8,"height":2,"capacity":32,"external":true},{"cols":2,"depth":8,"height":2,"capacity":32,"external":true},{"cols":2,"depth":8,"height":2,"capacity":32,"external":true},{"cols":2,"depth":8,"height":2,"capacity":32,"external":true},{"cols":2,"depth":8,"height":2,"capacity":32,"external":true},{"cols":2,"depth":8,"height":2,"capacity":32,"external":true},{"cols":2,"depth":8,"height":2,"capacity":32,"external":true}]},"misc_hull_c":{"name":"MISC Hull C","capacity":4608,"grids":[{"cols":8,"depth":8,"height":6,"capacity":384,"external":true},{"cols":8,"depth":8,"height":6,"capacity":384,"external":true},{"cols":8,"depth":8,"height":6,"capacity":384,"external":true},{"cols":8,"depth":8,"height":6,"capacity":384,"external":true},{"cols":8,"depth":8,"height":6,"capacity":384,"external":true},{"cols":8,"depth":8,"height":6,"capacity":384,"external":true},{"cols":8,"depth":8,"height":6,"capacity":384,"external":true},{"cols":8,"depth":8,"height":6,"capacity":384,"external":true},{"cols":4,"depth":8,"height":6,"capacity":192,"external":true},{"cols":4,"depth":8,"height":6,"capacity":192,"external":true},{"cols":4,"depth":8,"height":6,"capacity":192,"external":true},{"cols":4,"depth":8,"height":6,"capacity":192,"external":true},{"cols":4,"depth":8,"height":6,"capacity":192,"external":true},{"cols":4,"depth":8,"height":6,"capacity":192,"external":true},{"cols":4,"depth":8,"height":6,"capacity":192,"external":true},{"cols":4,"depth":8,"height":6,"capacity":192,"external":true}]},"misc_reliant":{"name":"MISC Reliant Kore","capacity":6,"grids":[{"cols":3,"depth":1,"height":1,"capacity":3,"external":false},{"cols":3,"depth":1,"height":1,"capacity":3,"external":false}]},"misc_reliant_tana":{"name":"MISC Reliant Tana","capacity":1,"grids":[{"cols":1,"depth":1,"height":1,"capacity":1,"external":false}]},"misc_starfarer":{"name":"MISC Starfarer","capacity":291,"grids":[{"cols":5,"depth":7,"height":5,"capacity":175,"external":false},{"cols":5,"depth":2,"height":5,"capacity":50,"external":false},{"cols":2,"depth":2,"height":2,"capacity":8,"external":false},{"cols":5,"depth":2,"height":5,"capacity":50,"external":false},{"cols":2,"depth":2,"height":2,"capacity":8,"external":false}]},"misc_starfarer_gemini":{"name":"MISC Starfarer Gemini","capacity":291,"grids":[{"cols":5,"depth":7,"height":5,"capacity":175,"external":false},{"cols":5,"depth":2,"height":5,"capacity":50,"external":false},{"cols":2,"depth":2,"height":2,"capacity":8,"external":false},{"cols":5,"depth":2,"height":5,"capacity":50,"external":false},{"cols":2,"depth":2,"height":2,"capacity":8,"external":false}]},"misc_starfarer_teach":{"name":"MISC Starfarer Teach's Special","capacity":291,"grids":[{"cols":5,"depth":7,"height":5,"capacity":175,"external":false},{"cols":5,"depth":2,"height":5,"capacity":50,"external":false},{"cols":2,"depth":2,"height":2,"capacity":8,"external":false},{"cols":5,"depth":2,"height":5,"capacity":50,"external":false},{"cols":2,"depth":2,"height":2,"capacity":8,"external":false}]},"misc_starlancer_max":{"name":"MISC Starlancer MAX","capacity":224,"grids":[{"cols":2,"depth":8,"height":3,"capacity":48,"external":false},{"cols":2,"depth":8,"height":3,"capacity":48,"external":false},{"cols":2,"depth":16,"height":2,"capacity":64,"external":false},{"cols":2,"depth":16,"height":2,"capacity":64,"external":false}]},"misc_starlancer_max_collector_indust":{"name":"MISC Starlancer MAX Wikelo Work Special","capacity":224,"grids":[{"cols":2,"depth":8,"height":3,"capacity":48,"external":false},{"cols":2,"depth":8,"height":3,"capacity":48,"external":false},{"cols":2,"depth":16,"height":2,"capacity":64,"external":false},{"cols":2,"depth":16,"height":2,"capacity":64,"external":false}]},"misc_starlancer_tac":{"name":"MISC Starlancer TAC","capacity":96,"grids":[{"cols":2,"depth":8,"height":3,"capacity":48,"external":false},{"cols":2,"depth":8,"height":3,"capacity":48,"external":false}]},"misc_starlancer_tac_collector_military":{"name":"MISC Starlancer TAC Wikelo War Special","capacity":96,"grids":[{"cols":2,"depth":8,"height":3,"capacity":48,"external":false},{"cols":2,"depth":8,"height":3,"capacity":48,"external":false}]},"orig_100i":{"name":"Origin 100i","capacity":2,"grids":[{"cols":1,"depth":2,"height":1,"capacity":2,"external":false}]},"orig_125a":{"name":"Origin 125a","capacity":2,"grids":[{"cols":1,"depth":2,"height":1,"capacity":2,"external":false}]},"orig_135c":{"name":"Origin 135c","capacity":6,"grids":[{"cols":1,"depth":4,"height":1,"capacity":4,"external":false},{"cols":1,"depth":2,"height":1,"capacity":2,"external":false}]},"orig_300i":{"name":"Origin 300i","capacity":8,"grids":[{"cols":2,"depth":4,"height":1,"capacity":8,"external":false}]},"orig_315p":{"name":"Origin 315p","capacity":12,"grids":[{"cols":2,"depth":4,"height":1,"capacity":8,"external":false},{"cols":2,"depth":2,"height":1,"capacity":4,"external":false}]},"orig_325a":{"name":"Origin 325a","capacity":4,"grids":[{"cols":2,"depth":2,"height":1,"capacity":4,"external":false}]},"orig_350r":{"name":"Origin 350r","capacity":4,"grids":[{"cols":2,"depth":2,"height":1,"capacity":4,"external":false}]},"orig_400i":{"name":"Origin 400i","capacity":42,"grids":[{"cols":3,"depth":7,"height":2,"capacity":42,"external":false}]},"orig_600i":{"name":"Origin 600i","capacity":44,"grids":[{"cols":4,"depth":1,"height":2,"capacity":8,"external":false},{"cols":4,"depth":1,"height":2,"capacity":8,"external":false},{"cols":4,"depth":1,"height":3,"capacity":12,"external":false},{"cols":2,"depth":1,"height":3,"capacity":6,"external":false},{"cols":2,"depth":1,"height":3,"capacity":6,"external":false},{"cols":1,"depth":1,"height":2,"capacity":2,"external":false},{"cols":1,"depth":1,"height":2,"capacity":2,"external":false}]},"orig_600i_executive_edition":{"name":"Origin 600i Executive Edition","capacity":44,"grids":[{"cols":4,"depth":1,"height":2,"capacity":8,"external":false},{"cols":4,"depth":1,"height":2,"capacity":8,"external":false},{"cols":4,"depth":1,"height":3,"capacity":12,"external":false},{"cols":2,"depth":1,"height":3,"capacity":6,"external":false},{"cols":2,"depth":1,"height":3,"capacity":6,"external":false},{"cols":1,"depth":1,"height":2,"capacity":2,"external":false},{"cols":1,"depth":1,"height":2,"capacity":2,"external":false}]},"orig_600i_touring":{"name":"Origin 600i Touring","capacity":20,"grids":[{"cols":4,"depth":1,"height":2,"capacity":8,"external":false},{"cols":4,"depth":1,"height":2,"capacity":8,"external":false},{"cols":1,"depth":1,"height":2,"capacity":2,"external":false},{"cols":1,"depth":1,"height":2,"capacity":2,"external":false}]},"orig_890jump":{"name":"Origin 890 Jump","capacity":388,"grids":[{"cols":3,"depth":5,"height":2,"capacity":30,"external":false},{"cols":1,"depth":5,"height":2,"capacity":10,"external":false},{"cols":1,"depth":5,"height":2,"capacity":10,"external":false},{"cols":3,"depth":5,"height":2,"capacity":30,"external":false},{"cols":1,"depth":5,"height":2,"capacity":10,"external":false},{"cols":1,"depth":5,"height":2,"capacity":10,"external":false},{"cols":6,"depth":12,"height":4,"capacity":288,"external":false}]},"orig_m80":{"name":"Origin M80","capacity":2,"grids":[{"cols":1,"depth":2,"height":1,"capacity":2,"external":true}]},"orig_m80_collector_stealth":{"name":"Origin M80 Wikelo Sneak Special","capacity":2,"grids":[{"cols":1,"depth":2,"height":1,"capacity":2,"external":true}]},"rsi_apollo_medivac":{"name":"RSI Apollo Medivac","capacity":32,"grids":[{"cols":2,"depth":4,"height":2,"capacity":16,"external":false},{"cols":2,"depth":4,"height":2,"capacity":16,"external":false}]},"rsi_apollo_triage":{"name":"RSI Apollo Triage","capacity":32,"grids":[{"cols":2,"depth":4,"height":2,"capacity":16,"external":false},{"cols":2,"depth":4,"height":2,"capacity":16,"external":false}]},"rsi_apollo_triage_collector_stealth":{"name":"RSI Apollo Triage Wikelo Sneak Special","capacity":32,"grids":[{"cols":2,"depth":4,"height":2,"capacity":16,"external":false},{"cols":2,"depth":4,"height":2,"capacity":16,"external":false}]},"rsi_aurora_gs_lx":{"name":"RSI Aurora Mk I  LX","capacity":3,"grids":[{"cols":1,"depth":3,"height":1,"capacity":3,"external":true}]},"rsi_aurora_gs_cl":{"name":"RSI Aurora Mk I CL","capacity":6,"grids":[{"cols":1,"depth":6,"height":1,"capacity":6,"external":true}]},"rsi_aurora_gs_es":{"name":"RSI Aurora Mk I ES","capacity":3,"grids":[{"cols":1,"depth":3,"height":1,"capacity":3,"external":true}]},"rsi_aurora_gs_ln":{"name":"RSI Aurora Mk I LN","capacity":3,"grids":[{"cols":1,"depth":3,"height":1,"capacity":3,"external":true}]},"rsi_aurora_gs_mr":{"name":"RSI Aurora Mk I MR","capacity":3,"grids":[{"cols":1,"depth":3,"height":1,"capacity":3,"external":true}]},"rsi_aurora_gs_se":{"name":"RSI Aurora Mk I SE","capacity":6,"grids":[{"cols":1,"depth":6,"height":1,"capacity":6,"external":true}]},"rsi_aurora_mk2":{"name":"RSI Aurora Mk II","capacity":2,"grids":[{"cols":1,"depth":1,"height":1,"capacity":1,"external":true},{"cols":1,"depth":1,"height":1,"capacity":1,"external":true}]},"rsi_constellation_andromeda_gs":{"name":"RSI Constellation Mk IV Andromeda","capacity":96,"grids":[{"cols":4,"depth":8,"height":3,"capacity":96,"external":false}]},"rsi_constellation_aquila_gs":{"name":"RSI Constellation Mk IV Aquila","capacity":96,"grids":[{"cols":4,"depth":8,"height":3,"capacity":96,"external":false}]},"rsi_constellation_phoenix":{"name":"RSI Constellation Mk IV Phoenix","capacity":80,"grids":[{"cols":5,"depth":8,"height":2,"capacity":80,"external":false}]},"rsi_constellation_taurus":{"name":"RSI Constellation Mk IV Taurus","capacity":174,"grids":[{"cols":2,"depth":3,"height":1,"capacity":6,"external":false},{"cols":4,"depth":14,"height":3,"capacity":168,"external":false}]},"rsi_constellation_taurus_gs_military":{"name":"RSI Constellation Mk IV Taurus Wikelo War Special","capacity":174,"grids":[{"cols":2,"depth":3,"height":1,"capacity":6,"external":false},{"cols":4,"depth":14,"height":3,"capacity":168,"external":false}]},"rsi_constellation_mk5_centaurus":{"name":"RSI Constellation Mk V Centaurus","capacity":240,"grids":[{"cols":6,"depth":10,"height":4,"capacity":240,"external":true}]},"rsi_galaxy":{"name":"RSI Galaxy","capacity":64,"grids":[{"cols":2,"depth":4,"height":4,"capacity":32,"external":false},{"cols":2,"depth":4,"height":4,"capacity":32,"external":false}]},"rsi_hermes":{"name":"RSI Hermes","capacity":288,"grids":[{"cols":4,"depth":18,"height":2,"capacity":144,"external":false},{"cols":4,"depth":18,"height":2,"capacity":144,"external":false}]},"rsi_perseus":{"name":"RSI Perseus","capacity":96,"grids":[{"cols":8,"depth":6,"height":2,"capacity":96,"external":false}]},"rsi_polaris":{"name":"RSI Polaris","capacity":576,"grids":[{"cols":6,"depth":12,"height":4,"capacity":288,"external":false},{"cols":6,"depth":12,"height":4,"capacity":288,"external":false}]},"rsi_polaris_collector_military":{"name":"RSI Polaris Wikelo Special","capacity":576,"grids":[{"cols":6,"depth":12,"height":4,"capacity":288,"external":false},{"cols":6,"depth":12,"height":4,"capacity":288,"external":false}]},"rsi_salvation":{"name":"RSI Salvation","capacity":6,"grids":[{"cols":2,"depth":3,"height":1,"capacity":6,"external":true}]},"rsi_zeus_cl":{"name":"RSI Zeus Mk II CL","capacity":128,"grids":[{"cols":5,"depth":8,"height":3,"capacity":120,"external":false},{"cols":2,"depth":1,"height":2,"capacity":4,"external":false},{"cols":2,"depth":1,"height":2,"capacity":4,"external":false}]},"rsi_zeus_cl_collector_indust":{"name":"RSI Zeus Mk II CL Wikelo Work Special","capacity":128,"grids":[{"cols":5,"depth":8,"height":3,"capacity":120,"external":false},{"cols":2,"depth":1,"height":2,"capacity":4,"external":false},{"cols":2,"depth":1,"height":2,"capacity":4,"external":false}]},"rsi_zeus_es":{"name":"RSI Zeus Mk II ES","capacity":32,"grids":[{"cols":4,"depth":4,"height":2,"capacity":32,"external":false}]},"rsi_zeus_es_collector_indust":{"name":"RSI Zeus Mk II ES Wikelo Work Special","capacity":32,"grids":[{"cols":4,"depth":4,"height":2,"capacity":32,"external":false}]},"gama_syulen_exec_stealth":{"name":"Syulen PYAM Exec","capacity":6,"grids":[{"cols":1,"depth":1,"height":1,"capacity":1,"external":false},{"cols":1,"depth":1,"height":1,"capacity":1,"external":false},{"cols":1,"depth":1,"height":1,"capacity":1,"external":false},{"cols":1,"depth":1,"height":1,"capacity":1,"external":false},{"cols":1,"depth":1,"height":1,"capacity":1,"external":false},{"cols":1,"depth":1,"height":1,"capacity":1,"external":false}]}};
+if(typeof module!=='undefined')module.exports=ShipCatalog;
+
+'use strict';
+const Cargo=(()=>{
+ const sizes={1:[1,1,1],2:[1,2,1],4:[2,2,1],8:[2,2,2],16:[2,4,2],24:[2,6,2],32:[2,8,2]};
+ const bays=[{name:'Middle bay',cols:6,banks:true,depth:16,height:2,capacity:128,caption:'64 SCU per side · 2.5 × 20 × 2.5 m',lane:'center gap'},
+ {name:'Rear bay',cols:6,banks:true,depth:8,height:3,capacity:96,caption:'48 SCU per side · 2.5 × 10 × 3.75 m',lane:'vehicle lane'}];
+ const piece=(id,scu)=>({id,scu,spot:null});
+ const escId=(key,i)=>key+':'+i;
+ function addCrates(c,mix){
+  const crates=[];
+  for(const [scu,n] of mix){
+   if(!Object.hasOwn(sizes,scu)||!Number.isInteger(n)||n<1||n>224||c.crates.length+crates.length+n>224)throw Error('Use a listed size and a valid quantity (up to 224 crates per contract).');
+   for(let i=0;i<n;i++)crates.push(piece(escId(c.id,c.crates.length+crates.length+1),scu));
+  }
+  c.crates.push(...crates);
+  return crates.length;
+ }
+ function contract(serial,resource,destination,color,mix,system){
+  if(!/^#[0-9a-f]{6}$/i.test(color)||!resource.trim())throw Error('Enter a resource.');
+  const c={id:serial,name:resource.trim(),system,destination:destination.trim(),color,crates:[]};
+  if(!addCrates(c,mix))throw Error('Add at least one crate size.');
+  return c;
+ }
+ function seed(){
+  const a=contract('A','Titanium','Levski','#72e5ec',[[32,1],[8,1],[4,2]],'Nyx'),b=contract('B','Titanium','Levski','#ffbc6e',[[16,1],[2,2]],'Nyx'),c=contract('C','Medical Supplies','Area 18','#c9a9fc',[[8,1],[1,2]],'Stanton');
+  a.crates[0].spot={b:0,x:0,y:1,z:0,r:false};
+  a.crates[1].spot={b:1,x:0,y:5,z:0,r:false};
+  b.crates[0].spot={b:1,x:4,y:3,z:0,r:false};
+  return [a,b,c];
+ }
+ const width=(x,bay=bays[0])=>x>=0&&x<bay.cols&&(!bay.banks||x<2||x>=4)&&(!bay.walkway||x<bay.walkway.from||x>=bay.walkway.to);
+ const dims=(scu,r)=>{const [w,d,h]=sizes[scu];return r?[d,w,h]:[w,d,h]};
+ const key=(b,x,y,z)=>[b,x,y,z].join(':');
+ function voxels(p,scu){
+  const [w,d,h]=dims(scu,p.r), res=[];
+  for(let x=p.x;x<p.x+w;x++)for(let y=p.y;y<p.y+d;y++)for(let z=p.z;z<p.z+h;z++)res.push({x,y,z,k:key(p.b,x,y,z)});
+  return res;
+ }
+ function occupied(contracts,except=''){
+  const map=new Map();
+  for(const c of contracts)for(const p of c.crates)if(p.spot&&p.id!==except)for(const cell of voxels(p.spot,p.scu))map.set(cell.k,{c,p});
+  return map;
+ }
+ function canRemove(p,occ){
+  if(!p.spot)return true;
+  const {b,x,y,z,r}=p.spot,[w,d,h]=dims(p.scu,r);
+  for(let i=x;i<x+w;i++)for(let j=y;j<y+d;j++){
+   const above=occ.get(key(b,i,j,z+h));
+   if(above&&above.p.id!==p.id)return false;
+  }
+  return true;
+ }
+ function check(p,spot,occ,layout=bays){
+  const b=layout[spot.b];
+  if(!b||![spot.x,spot.y,spot.z].every(Number.isInteger))return 'Select a cargo slot.';
+  if(!canRemove(p,occ))return 'Move the crate above this one first.';
+  const [w,d,h]=dims(p.scu,spot.r);
+  if(spot.z<0||spot.z+h>b.height)return 'Not enough height on this layer.';
+  if(spot.y<0||spot.y+d>b.depth||!width(spot.x,b)||!width(spot.x+w-1,b)||(b.banks&&Math.floor(spot.x/2)!==Math.floor((spot.x+w-1)/2))||(b.walkway&&spot.x<b.walkway.from&&spot.x+w>b.walkway.from))return 'Keep the entire crate on one cargo grid.';
+  if(voxels(spot,p.scu).some(v=>{const hit=occ.get(v.k);return hit&&hit.p.id!==p.id;}))return 'Another crate is in the way.';
+  for(let x=spot.x;x<spot.x+w;x++)for(let y=spot.y;y<spot.y+d;y++)if(spot.z>0){
+   const base=occ.get(key(spot.b,x,y,spot.z-1));
+   if(!base||base.p.id===p.id)return 'The whole crate needs support underneath.';
+  }
+  return '';
+ }
+ function autoPack(c,manifest,layout){
+  const occ=occupied(manifest), placed=[], pending=c.crates.filter(p=>!p.spot).sort((a,b)=>b.scu-a.scu);
+  // First-fit, largest first, with two horizontal orientations and floor-first stacking.
+  // A failed attempt for an identical size cannot improve until some cargo is added.
+  let tried=new Set();
+  function find(p){
+   const rotations=dims(p.scu,false)[0]===dims(p.scu,false)[1]?[false]:[false,true];
+   const shapes=rotations.map(r=>({r,d:dims(p.scu,r)}));
+   for(let z=0;z<layout.reduce((n,g)=>Math.max(n,g.height),0);z++)for(const [b,g] of layout.entries()){
+    if(z>=g.height)continue;
+    for(let y=0;y<g.depth;y++)for(let x=0;x<g.cols;x++){
+     if(!width(x,g)||occ.has(key(b,x,y,z))||(z&& !occ.has(key(b,x,y,z-1))))continue;
+     for(const {r,d:[a,l,h]} of shapes){
+      if(x+a>g.cols||y+l>g.depth||z+h>g.height)continue;
+      const spot={b,x,y,z,r};if(!check(p,spot,occ,layout))return spot;
+     }
+    }
+   }
+   return null;
+  }
+  let remaining=[];
+  for(let pass=0;pass<3&&pending.length;pass++){
+   const prior=placed.length;remaining=[];tried=new Set();
+   for(const p of pending){
+    const spot=tried.has(p.scu)?null:find(p);
+    if(!spot){tried.add(p.scu);remaining.push(p);continue;}
+    placed.push({p,spot});for(const v of voxels(spot,p.scu))occ.set(v.k,{c,p});
+    tried.clear();
+   }
+   pending.splice(0,pending.length,...remaining);
+   if(placed.length===prior)break;
+  }
+  return {placed,left:pending.length};
+ }
+ return {sizes,bays,contract,addCrates,seed,width,dims,key,voxels,occupied,canRemove,check,autoPack};
+})();
+if(typeof module!=='undefined')module.exports=Cargo;
+
+'use strict';
+const {sizes,bays:starlancerBays,contract,addCrates,width,dims,key,voxels,occupied,canRemove,check,autoPack}=Cargo;
+const $=id=>document.getElementById(id), make=(tag,text='')=>{const e=document.createElement(tag);e.textContent=text;return e;};
+const button=(text,fn,pressed)=>{const e=make('button',text);e.type='button';e.onclick=fn;if(pressed!==undefined)e.setAttribute('aria-pressed',pressed);return e;};
+let plan=[],active=null,picked=null,rotation=false,target=null,view='top',layers=[0,0],highlight=false,map,editing=null,editMode='new',editResource=null,batch=null,batchResource=null,dockOpen=false,deliveryUndo=null,deliverySequence=0;
+const MAX='misc_starlancer_max';
+const isCarrack=id=>id==='anvl_carrack'||id==='anvl_carrack_expedition';
+const isCaterpillar=id=>/^drak_caterpillar(?:_pirate)?$/.test(id);
+const catStart=i=>i<2?0:2+3*Math.floor((i-2)/3);
+const catName=i=>i===0?'Forward bay':'Module '+(1+(i-2)/3);
+function shipLayout(id){
+ if(id===MAX)return starlancerBays;
+ const source=ShipCatalog[id].grids;
+ if(isCaterpillar(id))return source.map((g,i)=>({
+  ...g,name:i<2?['Nose grid','Nose access grid'][i]:['Main grid','Walkway grid','Ladder-side grid'][(i-2)%3],
+  caption:g.capacity+' SCU · '+[g.cols,g.depth,g.height].map(d=>d*1.25).join(' × ')+' m'
+ }));
+ if(isCarrack(id))return [0,1,2].flatMap(p=>{
+  const [a,b,c]=source.slice(3*p,3*p+3),name='Pod '+(p+1);
+  return [
+   {name:name+' · side grids',cols:a.cols+b.cols+1,depth:a.depth,height:a.height,capacity:a.capacity+b.capacity,
+    walkway:{from:a.cols,to:a.cols+1},lane:'center walkway',caption:'Two 64 SCU side grids · walkway shown schematically'},
+   {...c,name:name+' · additional grid',caption:'24 SCU · shown separately; position inside the pod is schematic'}
+  ];
+ });
+ return source.map((g,i)=>({...g,name:((/^misc_hull_[abc]$/.test(id)&&g.external)?'External rack ':'Cargo grid ')+(i+1),
+  caption:g.capacity+' SCU · '+[g.cols,g.depth,g.height].map(d=>d*1.25).join(' × ')+' m'}));
+}
+
+let ship="",bays=[],shipPositions=new Map(),shownBay=0,catGrid=0;
+const camera=new Map();
+function bayCamera(b){const k=ship+':'+b;if(!camera.has(k))camera.set(k,{zoom:1,left:0,top:0,angle:0,panMode:false});return camera.get(k);}
+const fits=(p,q,occ)=>check(p,q,occ,bays);
+function changeShip(next){
+ if(!Object.hasOwn(ShipCatalog,next)||next===ship)return;
+ if(ship)shipPositions.set(ship,new Map(plan.flatMap(c=>c.crates).filter(p=>p.spot).map(p=>[p.id,{...p.spot}])));
+ const prev=shipPositions.get(next);
+ for(const p of plan.flatMap(c=>c.crates))p.spot=prev?.get(p.id)??null;
+ ship=next;shownBay=0;catGrid=0;picked=null;target=null;batch=null;
+ bays=shipLayout(ship);
+ layers=bays.map(()=>0);view='top';
+ render();say(ShipCatalog[ship].name+' selected. Manifest kept; placements are separate for each ship.');
+}
+const colors=['#72e5ec','#ffbc6e','#c9a9fc','#9ceca9','#ff99c7','#afc7ff'];
+const say=s=>{$('status').textContent=s;$('dockStatus').textContent=s;};
+function resources(c){
+ if(!c.resources)c.resources=[{id:'1',name:c.name,color:c.color}];
+ return c.resources;
+}
+const resourceKey=p=>p?.resourceId??'1';
+const resourceOf=(c,p)=>resources(c).find(r=>r.id===resourceKey(p))??resources(c)[0];
+const resourceLabel=(c,p)=>c.id+resourceOf(c,p).id;
+const sameLoad=(p,scu,r)=>!p.spot&&p.scu===scu&&resourceKey(p)===r;
+function appendResourceCrates(c,r,mix){
+ const before=c.crates.length,n=addCrates(c,mix);
+ for(const p of c.crates.slice(before))p.resourceId=r.id;
+ return n;
+}
+function addResource(c,name,mix){
+ if(!mix.length)throw Error('Add at least one box size.');
+ const items=resources(c),r=items.find(x=>x.name.toLowerCase()===name.toLowerCase());
+ if(r)return appendResourceCrates(c,r,mix);
+ if(items.length>=24)throw Error('Use up to 24 resources per delivery.');
+ const next={id:String(items.length+1),name,color:colors[(plan.indexOf(c)+items.length+colors.length)%colors.length]};
+ const n=appendResourceCrates(c,next,mix);
+ items.push(next);
+ return n;
+}
+function supplyGroups(c){
+ const groups=[];
+ for(const r of resources(c))for(const scu of Object.keys(sizes).map(Number).reverse()){
+  const open=c.crates.filter(p=>sameLoad(p,scu,r.id));
+  if(open.length)groups.push({open,scu});
+ }
+ return groups;
+}
+function current(){const c=plan.find(c=>c.id===active);return {c,p:c?.crates.find(p=>p.id===picked)};}
+function select(c,p=null,fromTray=false,isBatch=false){
+ batch=isBatch?p.scu:null;batchResource=isBatch?resourceKey(p):null;active=c.id;if(p)dockOpen=true;picked=p?.id??null;rotation=!!p?.spot?.r;target=null;
+ render();say(batch?'Tap valid slots to load this size.':p?'Tap a bay slot to preview this crate.':'Selected contract '+c.id+'.');
+ if(fromTray&&p&&typeof matchMedia==='function'&&matchMedia('(max-width:840px)').matches) $('cargo-layout').scrollIntoView({block:'start'});
+}
+function currentPositions(){
+ return new Map(plan.flatMap(c=>c.crates).filter(p=>p.spot).map(p=>[p.id,p.spot]));
+}
+function placedOnShip(positions){
+ return plan.map(c=>({...c,crates:c.crates.map(p=>({...p,spot:positions.get(p.id)??null}))}));
+}
+function obstructedDelivery(c,positions){
+ const occ=occupied(placedOnShip(positions));
+ const own=new Set(c.crates.map(p=>p.id));
+ for(const p of c.crates){
+  const a=positions.get(p.id);if(!a)continue;
+  const [w,d,h]=dims(p.scu,a.r);
+  for(let x=a.x;x<a.x+w;x++)for(let y=a.y;y<a.y+d;y++){
+   const above=occ.get(key(a.b,x,y,a.z+h));
+   if(above&&!own.has(above.p.id))return above.c.id;
+  }
+ }
+ return '';
+}
+function markDelivered(c){
+ const index=plan.indexOf(c);if(index<0)return;
+ const live=currentPositions();
+ for(const [shipId,positions] of [...shipPositions.entries()].filter(([shipId])=>shipId!==ship).concat([[ship,live]])){
+  const blocker=obstructedDelivery(c,positions);
+  if(blocker){say('Move Contract '+blocker+' crates off Contract '+c.id+' first'+(shipId!==ship?' in the '+ShipCatalog[shipId].name+' plan.':'.'));return;}
+ }
+ const parked=new Map();
+ for(const [shipId,positions] of [...shipPositions.entries()].filter(([shipId])=>shipId!==ship).concat([[ship,live]])){
+  const saved=new Map();
+  for(const p of c.crates)if(positions.has(p.id)){saved.set(p.id,positions.get(p.id));positions.delete(p.id);}
+  parked.set(shipId,saved);
+ }
+ if(shipPositions.has(ship))shipPositions.set(ship,live);
+ deliveryUndo={c,index,parked};plan.splice(index,1);
+ if(editing===c.id)resetEditor();
+ if(active===c.id){
+  active=plan[Math.min(index,plan.length-1)]?.id??null;picked=null;target=null;batch=null;batchResource=null;dockOpen=false;
+ }
+ render();say('Contract '+c.id+' marked delivered.');
+}
+function undoDelivered(){
+ if(!deliveryUndo)return;
+ if(plan.length>=26){say('There are 26 active contracts. Finish one before restoring another.');return;}
+ const {c,index,parked}=deliveryUndo;
+ const live=currentPositions();let returned=false;
+ for(const p of c.crates)p.spot=null;
+ for(const [shipId,saved] of parked){
+  const now=shipId===ship?live:(shipPositions.get(shipId)??new Map());
+  const occ=occupied(placedOnShip(now)), layout=shipLayout(shipId);
+  const queue=c.crates.filter(p=>saved.has(p.id)).sort((a,b)=>saved.get(a.id).z-saved.get(b.id).z);
+  for(const p of queue){
+   const at=saved.get(p.id);
+   if(check({...p,spot:null},at,occ,layout)){returned=true;continue;}
+   now.set(p.id,at);
+   for(const v of voxels(at,p.scu))occ.set(v.k,{c,p:{...p,spot:at}});
+  }
+  if(shipId!==ship)shipPositions.set(shipId,now);
+ }
+ for(const p of c.crates)p.spot=live.get(p.id)??null;
+ plan.splice(Math.min(index,plan.length),0,c);
+ if(!active)active=c.id;
+ deliveryUndo=null;render();
+ say('Restored Contract '+c.id+(returned?'. Crates that no longer fit went back to its tray.':'.'));
+}
+function nextDeliveryId(){
+ let id='',n=++deliverySequence;
+ while(n>0){n--;id=String.fromCharCode(65+n%26)+id;n=Math.floor(n/26);}
+ return id;
+}
+let packing=null;
+function packingState(c){
+ return JSON.stringify([ship,c.id,plan.map(d=>[d.id,d.crates.map(p=>[p.id,p.scu,p.spot])])]);
+}
+function previewPacking(c){
+ if(!ship||!plan.includes(c))return;
+ const proposed=autoPack(c,plan,bays);
+ packing={c,stamp:packingState(c),...proposed};
+ renderContracts();$('packMessage')?.focus({preventScroll:true});
+}
+function applyPacking(c){
+ if(!packing||packing.c!==c||!ship)return;
+ if(packing.stamp!==packingState(c)){previewPacking(c);return;}
+ for(const {p,spot} of packing.placed)p.spot=spot;
+ const summary=packing.placed.length+' placed · '+packing.left+' still in tray.';
+ packing=null;active=c.id;picked=null;target=null;batch=null;batchResource=null;dockOpen=false;
+ render();say(summary);$('autoPackResult').hidden=false;$('autoPackResult').textContent='Contract '+c.id+': '+summary;
+ $('contracts').querySelector('[data-auto-pack="'+c.id+'"]')?.focus({preventScroll:true});
+}
+function renderContracts(){
+ const notice=$('deliveryNotice');notice.replaceChildren();notice.hidden=!deliveryUndo;
+ if(deliveryUndo)notice.append(make('span','Contract '+deliveryUndo.c.id+' delivered'),button('Undo',undoDelivered));
+ $('contracts').replaceChildren();
+ $('autoPackResult').hidden=true;
+ if(packing&&(!plan.includes(packing.c)||packing.stamp!==packingState(packing.c)))packing=null;
+ for(const c of plan){
+  const row=make('article');row.className='contract deliveryCard';row.style.setProperty('--tone',resources(c)[0].color);
+  const loaded=c.crates.filter(p=>p.spot).length;
+  const pick=button('Contract '+c.id,()=>select(c),c.id===active);
+  pick.append(make('span',[c.system,c.destination||'No destination'].filter(Boolean).join(' · ')+' · '+loaded+' of '+c.crates.length+' loaded'));
+  const edit=button('Edit',()=>openEdit(c,'delivery'));edit.className='editContract';edit.setAttribute('aria-label','Edit delivery '+c.id);
+  const header=make('div');header.className='deliveryHeader';header.append(pick,edit);row.append(header);
+  for(const r of resources(c)){
+   const line=make('div');line.className='resourceLine';line.style.setProperty('--tone',r.color);
+   const items=c.crates.filter(p=>resourceKey(p)===r.id), counts=new Map();
+   for(const p of items)counts.set(p.scu,(counts.get(p.scu)||0)+1);
+   const label=make('div');label.append(make('strong',c.id+r.id+' · '+r.name));
+   label.append(make('small',[...counts].map(([s,n])=>n+' × '+s+' SCU').join(' · ')));
+   const color=make('input');color.type='color';color.value=r.color;color.setAttribute('aria-label','Color for '+r.name);
+   color.oninput=()=>{r.color=color.value;line.style.setProperty('--tone',r.color);renderZones();};
+   color.onchange=()=>render();
+   const editResourceButton=button('Edit',()=>openEdit(c,'resource',r));editResourceButton.setAttribute('aria-label','Edit resource '+r.name);
+   editResourceButton.className='editContract';line.append(label,color,editResourceButton);row.append(line);
+  }
+  const add=button('Add resource',()=>openEdit(c,'add'));
+  add.className='addResource';
+  const delivered=button('Mark delivered',()=>markDelivered(c));delivered.className='markDelivered';delivered.setAttribute('aria-label','Mark contract '+c.id+' delivered');
+  const footer=make('div');footer.className='deliveryActions';footer.append(add,delivered);row.append(footer);
+  const pack=button('Auto-organize',()=>previewPacking(c));
+  pack.disabled=!ship||loaded===c.crates.length;pack.dataset.autoPack=c.id;pack.className='autoPack';
+  pack.setAttribute('aria-expanded',String(packing?.c===c));footer.append(pack);
+  if(!ship){const tip=make('small','Select a ship to auto-organize.');tip.className='packTip';row.append(tip);}
+  if(packing?.c===c){
+   const panel=make('div');panel.className='packPreview';
+   const summary=make('p',packing.placed.length?packing.placed.length+' can be placed · '+packing.left+' will stay in the tray. Existing placements stay put.':'No remaining crates fit in the current layout. Nothing moved.');
+   summary.id='packMessage';summary.tabIndex=-1;summary.setAttribute('role','status');panel.append(summary);
+   if(packing.placed.length)panel.append(button('Apply layout',()=>applyPacking(c)));
+   panel.append(button('Cancel',()=>{packing=null;renderContracts();$('contracts').querySelector('[data-auto-pack="'+c.id+'"]')?.focus({preventScroll:true});}));
+   row.append(panel);
+  }
+  $('contracts').append(row);
+ }
+ const {c}=current(),tray=$('tray');tray.replaceChildren();tray.className='tray';
+ $('focus').disabled=!c;$('reset').disabled=!plan.length;tray.hidden=!c;
+ if(!c){$('contracts').append(make('p','No contracts yet.'));return;}
+ tray.append(make('strong',c.id+' · Unloaded crates'));
+ const row=make('div');row.className='tools';
+ for(const {open,scu} of supplyGroups(c))row.append(supplyButton(c,open,scu,true));
+ if(!row.children.length)row.append(make('span','All crates loaded.'));
+ tray.append(row);
+}
+function updateTarget(){
+ const {p}=current();
+ const spot=target&&p?{...target,r:rotation}:null;
+ const issue=spot?fits(p,spot,map):'';
+ const ghost=new Set(spot?voxels(spot,p.scu).map(v=>v.k):[]);
+ for(const e of $('zones').querySelectorAll('[data-cell]')){
+  e.classList.toggle('ghost',ghost.has(e.dataset.cell)&&!issue);
+  e.classList.toggle('invalid',ghost.has(e.dataset.cell)&&!!issue);
+ }
+ $('confirmPlace').disabled=!spot||!!issue;
+ if(spot)say(issue||('Fits in '+bays[spot.b].name.toLowerCase()+', layer '+(spot.z+1)+(batch?'. Tap to load.':'. Tap Place crate or tap the slot again.')));
+}
+function clickCell(b,x,y,z){
+ const loc={b,x,y,z},hit=map.get(key(b,x,y,z)),{p}=current();
+ if(batch&&p){target=loc;const issue=fits(p,{...loc,r:rotation},map);if(issue){updateTarget();return;}commit();return;}
+ if(p&&target&&Object.keys(loc).every(k=>target[k]===loc[k])&&!fits(p,{...loc,r:rotation},map)){commit();return;}
+ if(hit&&(!p||hit.p.id===p.id)){
+  select(hit.c,hit.p);say(canRemove(hit.p,map)?'Crate selected. Preview a new slot or return it to the tray.':'Move the crate above this one before moving this crate.');return;
+ }
+ if(!p){say(plan.length?'Choose a size from a contract’s unloaded crates first.':'Add a contract before loading crates.');return;}
+ target=loc;updateTarget();
+}
+function top(b,bay){
+ const box=make('div');box.className='grid';box.style.gridTemplateColumns='repeat('+bay.cols+',1fr)';
+ const z=layers[b];
+ for(let y=0;y<bay.depth;y++)for(let x=0;x<bay.cols;x++){
+  const k=key(b,x,y,z),hit=map.get(k),below=z>0?map.get(key(b,x,y,z-1)):null,open=width(x,bay);
+  const first=hit&&hit.p.spot.x===x&&hit.p.spot.y===y;
+  const e=button(first?resourceLabel(hit.c,hit.p)+'·'+hit.p.scu:'',()=>clickCell(b,x,y,z));e.className='cell';
+  e.dataset.cell=k;
+  e.onpointerenter=event=>{
+   if(event.pointerType!=='mouse'||event.buttons||drag||!batch||!current().p||!open)return;
+   target={b,x,y,z};updateTarget();
+  };
+  e.setAttribute('aria-label',bay.name+', layer '+(z+1)+', row '+(y+1)+', column '+(x+1)+': '+(!open?bay.lane:hit?resourceOf(hit.c,hit.p).name+', '+hit.p.scu+' SCU':below?'empty, supported by '+resourceOf(below.c,below.p).name+' below':z>0?'empty, unsupported':'empty floor'));
+  if(!open){e.disabled=true;e.setAttribute('aria-disabled','true');if(b)e.classList.add('vehicle');}
+  if(open&&z>0&&!hit){
+   if(below){e.classList.add('supportCell');e.style.setProperty('--support-color',resourceOf(below.c,below.p).color);e.textContent='▱';}
+   else e.classList.add('unsupportedCell');
+  }
+  if(hit){
+   e.onpointerdown=event=>beginDrag(event,hit,b,x,y,z);
+   e.style.background=resourceOf(hit.c,hit.p).color;e.classList.add('filled');
+   if(highlight&&active!==hit.c.id)e.classList.add('dim');
+   if(picked===hit.p.id)e.classList.add('picked');
+   const q=hit.p.spot,[w,d]=dims(hit.p.scu,q.r);
+   e.style.borderRadius=0;
+   e.style.borderStyle='solid';
+   e.style.borderWidth=[y===q.y?2:0,x===q.x+w-1?2:0,y===q.y+d-1?2:0,x===q.x?2:0].map(n=>n+'px').join(' ');
+   e.style.borderColor='#24384e';
+  }
+  box.append(e);
+ }
+ return box;
+}
+function iso(b,bay){
+ const cam=bayCamera(b),angle=cam.angle??0,t=angle*Math.PI/180;
+ const cs=Math.abs(Math.cos(t))<1e-9?0:Math.cos(t),sn=Math.abs(Math.sin(t))<1e-9?0:Math.sin(t);
+ const rotate=(x,y)=>[x*cs+y*sn,y*cs-x*sn];
+ const corners=[[0,0],[bay.cols,0],[bay.cols,bay.depth],[0,bay.depth]].map(([x,y])=>rotate(x,y));
+ const left=Math.min(...corners.map(p=>p[0])),back=Math.min(...corners.map(p=>p[1]));
+ const cols=Math.max(...corners.map(p=>p[0]))-left,depth=Math.max(...corners.map(p=>p[1]))-back;
+ const xy=(x,y)=>{const [rx,ry]=rotate(x,y);return [rx-left,ry-back];};
+ const cameraPoint=(x,y,z=0)=>[24+depth*14+28*x-14*y,24+bay.height*18+10*x+11*y-18*z];
+ const q=(x,y,z=0)=>cameraPoint(...xy(x,y),z);
+ const polygon=(pts,color,a,attrs,project)=>'<polygon points="'+pts.map(p=>project(...p).join(',')).join(' ')+'" fill="'+color+'" stroke="#53718c" opacity="'+a+'" '+attrs+'/>';
+ const poly=(pts,c,a=1,attrs='')=>polygon(pts,c,a,attrs,q);
+
+ const top=(x,y,w,d,h=0)=>[[x,y,h],[x+w,y,h],[x+w,y+d,h],[x,y+d,h]];
+ const sceneRatio=(50+depth*14+cols*28)/(45+bay.height*18+cols*10+depth*11);
+ let html='<svg class="iso" role="img" aria-label="'+bay.name+' stacked crates, viewpoint '+angle+' degrees" viewBox="0 0 '+(50+depth*14+cols*28)+' '+(45+bay.height*18+cols*10+depth*11)+'">';
+ const layer=layers[b];
+ for(let x=0;x<bay.cols;x++)for(let y=0;y<bay.depth;y++){
+  html+=poly(top(x,y,1,1,0),width(x,bay)?'#213c53':bay.walkway?'#65452c':b?'#51412a':'#0e1c2a');
+ }
+ if(bay.walkway){
+  const [wx,wy]=q(bay.walkway.from+.5,bay.depth/2,0.05);
+  html+='<text x="'+wx+'" y="'+wy+'" font-size="7" fill="#ffe1a8" text-anchor="middle" pointer-events="none">WALKWAY</text>';
+ }
+ const cargo=plan.flatMap(c=>c.crates.filter(p=>p.spot?.b===b).map(p=>({p,c})));
+ const cameraDepth=(x,y)=>{const [rx,ry]=xy(x,y);return rx*10+ry*11;};
+ const nearX=10*cs-11*sn>=0,nearY=10*sn+11*cs>=0;
+ const depthOf=i=>{const p=i.p,[w,d]=dims(p.scu,p.spot.r);return cameraDepth(p.spot.x+w/2,p.spot.y+d/2);};
+ cargo.sort((a,b)=>depthOf(a)-depthOf(b)||a.p.spot.z-b.p.spot.z);
+ for(const {p,c} of cargo){
+  let {x,y,z,r}=p.spot;const [w,d,h]=dims(p.scu,r),a=x+w-.05,f=y+d-.05,l=z+h,opacity=highlight&&active!==c.id?.22:1;x+=.05;y+=.05;
+  const sx=nearX?a:x,sy=nearY?f:y;
+  html+='<g class="isoCrate'+(p.id===picked?' pickedIso':'')+'" data-crate="'+p.id+'">';
+  html+=poly([[x,sy,z],[a,sy,z],[a,sy,l],[x,sy,l]],resourceOf(c,p).color,opacity*.64);
+  html+=poly([[sx,y,z],[sx,f,z],[sx,f,l],[sx,y,l]],resourceOf(c,p).color,opacity*.48);
+  html+=poly(top(x,y,a-x,f-y,l),resourceOf(c,p).color,opacity);
+  const [tx,ty]=q((x+a)/2,(y+f)/2,l);
+  html+='<text x="'+tx+'" y="'+(ty+4)+'" fill="#061320" text-anchor="middle" font-size="12" font-weight="bold" opacity="'+opacity+'">'+resourceLabel(c,p)+'·'+p.scu+'</text></g>';
+ }
+ // Draw the working plane last: the selected landing cells must remain visible
+ // and hittable even if crate faces cover the same projected screen area.
+ html+='<g class="workPlane">';
+ for(let x=0;x<bay.cols;x++)for(let y=0;y<bay.depth;y++){
+  if(!width(x,bay))continue;
+  const present=map.has(key(b,x,y,layer)),supported=layer===0||map.has(key(b,x,y,layer-1));
+  const kind=present?'occupied':supported?(layer===0?'floor':'support'):'floating';
+  html+=poly(top(x,y,1,1,layer),'#1f876f',1,'class="planeCell '+kind+'" data-cell="'+key(b,x,y,layer)+'"');
+ }
+ html+='</g>';
+ const e=make('div');e.className='isoSurface';e.innerHTML=html+'</svg>';
+ e.style.setProperty('--gridZoom',cam.zoom);e.style.setProperty('--gridSceneRatio',sceneRatio);
+ e.onscroll=()=>{cam.left=e.scrollLeft;cam.top=e.scrollTop;};
+ e.restoreCargoCamera=()=>{const {left,top}=cam;e.scrollLeft=left;e.scrollTop=top;};
+ function crateHit(event,x=event.clientX,y=event.clientY){
+  const direct=event.target?.closest?.('[data-crate]');
+  if(direct?.dataset.crate)return cargo.find(i=>i.p.id===direct.dataset.crate);
+  for(const part of document.elementsFromPoint?.(x,y)??[]){
+   if(e.contains&&!e.contains(part))continue;
+   const crate=part.closest?.('[data-crate]');
+   if(crate){const hit=cargo.find(i=>i.p.id===crate.dataset.crate);if(hit)return hit;}
+  }
+  return null;
+ }
+ for(const node of e.querySelectorAll('[data-cell]')){
+  const [nb,x,y,z]=node.dataset.cell.split(':').map(Number);
+  node.onclick=event=>{
+   if(cam.panMode)return;
+   const hit=!current().p&&crateHit(event??{});
+   if(hit){select(hit.c,hit.p);return;}
+   clickCell(nb,x,y,z);
+  };
+  node.onpointerdown=event=>{
+   if(cam.panMode||event.pointerType==='touch')return;
+   const hit=crateHit(event);if(hit){const {x,y,z}=hit.p.spot;beginDrag(event,hit,b,x,y,z,e);}
+  };
+ }
+ for(const node of e.querySelectorAll('[data-crate]')){
+  const hit=cargo.find(i=>i.p.id===node.dataset.crate);if(!hit)continue;
+  const {x,y,z}=hit.p.spot;
+  node.setAttribute('aria-label',resourceLabel(hit.c,hit.p)+' '+resourceOf(hit.c,hit.p).name+', '+hit.p.scu+' SCU');
+  node.onpointerdown=event=>{if(!cam.panMode&&event.pointerType!=='touch')beginDrag(event,hit,b,x,y,z,e);};
+  node.onclick=()=>{if(!cam.panMode)select(hit.c,hit.p);};
+ }
+ // Handle touchscreen contacts directly on the containing element. SVG groups
+ // alone do not reliably prevent the browser from taking over a pan gesture.
+ let touchId=null,pan=null;
+ const touchEvent=t=>({pointerId:'touch:'+t.identifier,pointerType:'touch',clientX:t.clientX,clientY:t.clientY,isPrimary:true,button:0});
+ const getTouch=(list,id)=>Array.from(list??[]).find(t=>t.identifier===id);
+ e.addEventListener('touchstart',event=>{
+  if(touchId!==null||event.touches.length!==1)return;
+  const t=event.changedTouches[0];if(!t)return;
+  if(cam.panMode){pan={id:t.identifier,x:t.clientX,y:t.clientY,left:e.scrollLeft,top:e.scrollTop};return;}
+  const hit=crateHit(event,t.clientX,t.clientY);if(!hit)return;
+  const {x,y,z}=hit.p.spot;
+  touchId=t.identifier;beginDrag(touchEvent(t),hit,b,x,y,z);
+ },{passive:true});
+ e.addEventListener('touchmove',event=>{
+  if(pan){
+   const t=getTouch(event.changedTouches,pan.id);if(!t)return;
+   if(event.cancelable)event.preventDefault();
+   e.scrollLeft=pan.left+pan.x-t.clientX;e.scrollTop=pan.top+pan.y-t.clientY;return;
+  }
+  if(touchId===null)return;
+  const t=getTouch(event.changedTouches,touchId);if(!t)return;
+  if(event.cancelable)event.preventDefault();
+  moveDrag(touchEvent(t));
+ },{passive:false});
+ const finishTouch=(event,cancel)=>{
+  if(pan&&getTouch(event.changedTouches,pan.id))pan=null;
+  if(touchId===null)return;
+  const t=getTouch(event.changedTouches,touchId);if(!t)return;
+  if(drag?.moved&&event.cancelable)event.preventDefault();
+  touchId=null;endDrag(touchEvent(t),cancel);
+ };
+ e.addEventListener('touchend',event=>finishTouch(event,false),{passive:false});
+ e.addEventListener('touchcancel',event=>finishTouch(event,true),{passive:true});
+ let mousePan=null;
+ e.addEventListener('pointerdown',event=>{
+  if(!cam.panMode||event.pointerType==='touch'||event.button!==0)return;
+  mousePan={id:event.pointerId,x:event.clientX,y:event.clientY,left:e.scrollLeft,top:e.scrollTop};
+  try{e.setPointerCapture?.(event.pointerId);}catch{}
+ });
+ e.addEventListener('pointermove',event=>{
+  if(mousePan?.id!==event.pointerId)return;
+  e.scrollLeft=mousePan.left+mousePan.x-event.clientX;e.scrollTop=mousePan.top+mousePan.y-event.clientY;
+ });
+ e.addEventListener('pointerup',()=>{mousePan=null;});
+ e.addEventListener('pointercancel',()=>{mousePan=null;});
+ return e;
+}
+function renderZones(){
+ $('zones').classList.toggle('aiming',!!ship&&!!current().p);$('zones').replaceChildren();
+ if(isCaterpillar(ship)){
+  const nav=make('section');nav.className='catOverview';
+  nav.append(make('strong',catName(shownBay)),make('p',shownBay===0?'Two nose grids.':'Schematic section view. The narrow walkway has its own cargo grid.'));
+  const tabs=make('div');tabs.className='catAreas';
+  for(let i=shownBay;i<shownBay+(shownBay===0?2:3);i++){
+   const n=plan.flatMap(c=>c.crates).filter(p=>p.spot?.b===i).reduce((v,p)=>v+p.scu,0);
+   const tab=button(bays[i].name+' · '+n+' / '+bays[i].capacity+' SCU',()=>{
+    catGrid=i;target=null;renderZones();$('zones').querySelector('[data-cat-area="'+i+'"]')?.focus({preventScroll:true});
+   },catGrid===i);
+   tab.dataset.catArea=i;if(shownBay!==0&&i===shownBay+1)tab.classList.add('catWalkway');
+   tabs.append(tab);
+  }
+  nav.append(tabs);$('zones').append(nav);
+ }
+ bays.forEach((bay,b)=>{
+  if(ship!==MAX&&b!==(isCaterpillar(ship)?catGrid:shownBay)&&!(isCarrack(ship)&&b===shownBay+1))return;
+  const box=make('section');box.className='zone';
+  const h=make('header'),n=plan.flatMap(c=>c.crates).filter(p=>p.spot?.b===b).reduce((n,p)=>n+p.scu,0);
+  h.append(make('h3',bay.name),make('small',n+' / '+bay.capacity+' SCU'));box.append(h,make('p',bay.caption));
+  {
+   const controls=make('div');controls.className='tools layers';
+   for(let z=0;z<bay.height;z++)controls.append(button(z===0?'Layer 1 · Floor':'Layer '+(z+1),()=>{layers[b]=z;target=null;renderZones();say(bay.name+', layer '+(z+1)+'.');},layers[b]===z));
+   const z=layers[b],legend=make('p',z===0?'Layer 1: ship floor.':'Layer '+(z+1)+': outlined cells have cargo underneath. The whole box must be supported.');
+   legend.className='layerGuide';box.append(controls);
+   if(view==='top')box.append(top(b,bay));
+   else{
+    let surface=iso(b,bay);box.append(surface);box.restoreCargoCamera=()=>surface.restoreCargoCamera();
+    const cam=bayCamera(b),zoom=make('div'),label=make('output');zoom.className='tools zoomTools';
+    function resize(next){
+     cam.zoom=Math.max(1,Math.min(2.5,next));
+     if(cam.zoom===1){cam.left=cam.top=0;surface.scrollLeft=surface.scrollTop=0;}
+     surface.style.setProperty('--gridZoom',cam.zoom);label.textContent=Math.round(cam.zoom*100)+'%';
+     less.disabled=cam.zoom===1;more.disabled=cam.zoom===2.5;
+    }
+    const less=button('−',()=>resize(cam.zoom-.25)),more=button('+',()=>resize(cam.zoom+.25));
+    less.setAttribute('aria-label','Zoom out '+bay.name);more.setAttribute('aria-label','Zoom in '+bay.name);
+    const orbit=make('div'),angle=make('input'),degree=make('output');orbit.className='orbitTools';
+    angle.type='range';angle.min='0';angle.max='360';angle.step='1';angle.value=String(cam.angle);angle.setAttribute('aria-label','Rotate view around '+bay.name);
+    degree.textContent=cam.angle+'°';
+    function rotateView(value,narrate=false){
+     cam.angle=Math.max(0,Math.min(360,Number(value)));angle.value=String(cam.angle);degree.textContent=cam.angle+'°';
+     cam.left=cam.top=0;target=null;
+     const next=iso(b,bay);surface.replaceWith(next);surface=next;surface.restoreCargoCamera();updateTarget();
+     if(narrate)say('Turned the view. Cargo placement is unchanged.');
+    }
+    angle.oninput=()=>rotateView(angle.value);
+    orbit.append(make('span','View angle'),angle,degree);
+    zoom.append(less,label,more,button('Reset view',()=>{resize(1);rotateView(0);say('Reset the grid view. Cargo placement is unchanged.');}),button('Turn view 90°',()=>rotateView((cam.angle+90)%360,true)));
+    resize(cam.zoom);
+    const modes=make('div');modes.className='tools';
+    const setPanMode=value=>{
+     cam.panMode=value;target=null;
+     move.setAttribute('aria-pressed',String(!value));pan.setAttribute('aria-pressed',String(value));
+     updateTarget();say(value?'Pan view: zoom in to move around the grid.':'Move crates: press a box and drag.');
+    };
+    const move=button('Move crates',()=>setPanMode(false),!cam.panMode),
+     pan=button('Pan view',()=>setPanMode(true),cam.panMode);
+    modes.append(move,pan);
+    box.append(zoom,orbit,modes);
+   }
+   box.append(legend);
+  }
+  if(bay.lane==='vehicle lane') box.append(make('p','Center lane reserved for vehicles.'));
+  if(bay.walkway)box.append(make('p','Left grid · center walkway (no cargo) · right grid'));
+  $('zones').append(box);box.restoreCargoCamera?.();
+ });
+ updateTarget();
+}
+function setBayOptionsOpen(open){
+ $('bayOptions').hidden=!open;$('bayPickerBtn').setAttribute('aria-expanded',String(open));
+}
+function paintBaySelection(){
+ const trigger=$('bayPickerBtn');
+ trigger.textContent=$('baySelect').selectedOptions[0]?.textContent??'Choose cargo grid';
+ for(const b of $('bayOptions').querySelectorAll('button'))b.setAttribute('aria-pressed',String(Number(b.dataset.bay)===shownBay));
+}
+function renderShip(){
+ $('shipSelect').value=ship;
+ shipMenu.update(ship);
+ const selected=ShipCatalog[ship];
+ $('shipDetails').hidden=!selected;$('cargoViewControls').hidden=!selected;
+ $('shipMap').hidden=ship!==MAX;$('bayPicker').hidden=!selected||ship===MAX;
+ if(!selected)return;
+ $('shipName').textContent=selected.name;
+ $('shipStats').textContent=ShipCatalog[ship].capacity+' SCU · '+(isCarrack(ship)?'3 cargo pods':isCaterpillar(ship)?'4 modules + forward bay':ShipCatalog[ship].grids.length+' cargo grids');
+ $('bayPickerLabel').textContent=isCarrack(ship)?'Cargo pod':isCaterpillar(ship)?'Cargo section':'Cargo grid';
+ $('baySelect').replaceChildren();$('bayOptions').replaceChildren();setBayOptionsOpen(false);
+ if(ship!==MAX) bays.forEach((b,i)=>{
+  if((isCarrack(ship)&&i%2!==0)||(isCaterpillar(ship)&&catStart(i)!==i))return;
+  const n=plan.flatMap(c=>c.crates).filter(p=>p.spot?.b===i||(isCarrack(ship)&&p.spot?.b===i+1)||(isCaterpillar(ship)&&p.spot&&catStart(p.spot.b)===i)).reduce((sum,p)=>sum+p.scu,0);
+  const text=(isCarrack(ship)?'Pod '+(i/2+1)+' · '+n+' / '+(b.capacity+bays[i+1].capacity):isCaterpillar(ship)?catName(i)+' · '+n+' / '+bays.slice(i,i+(i===0?2:3)).reduce((sum,g)=>sum+g.capacity,0):b.name+' · '+n+' / '+b.capacity)+' SCU';const item=make('option',text);item.value=String(i);$('baySelect').append(item);
+  const option=button(text,()=>{
+   $('baySelect').value=String(i);$('baySelect').onchange();setBayOptionsOpen(false);$('bayPickerBtn').focus({preventScroll:true});
+  },i===shownBay);
+  option.dataset.bay=String(i);$('bayOptions').append(option);
+ });
+ $('baySelect').value=String(shownBay);paintBaySelection();
+}
+function render(){
+ const scroll=typeof window!=='undefined'&&Number.isFinite(window.scrollY)?window.scrollY:null;
+ map=occupied(plan);const {c,p}=current();
+ $('focus').setAttribute('aria-pressed',highlight);$('top').setAttribute('aria-pressed',view==='top');$('iso').setAttribute('aria-pressed',view==='iso');
+ $('crateDock').hidden=!dockOpen;$('remove').hidden=!p?.spot;
+ $('rotate').disabled=!p;
+ $('confirmPlace').hidden=!p||!!batch;
+ $('cancel').textContent='Done';
+ const dock=$('dockSizes');dock.hidden=!dockOpen;dock.replaceChildren();
+ if(dockOpen&&c)for(const {open,scu} of supplyGroups(c))dock.append(supplyButton(c,open,scu,false));
+ if(dockOpen&&c&&!dock.children.length)dock.append(make('span','No unloaded crates for contract '+c.id+'.'));
+ const footprint=p?dims(p.scu,rotation).map(n=>n*1.25).join(' × ')+' m':'';
+ $('selection').textContent=batch?c.id+' · '+(resources(c).find(x=>x.id===batchResource)?.name??'Resource')+' · '+batch+' SCU · '+c.crates.filter(x=>sameLoad(x,batch,batchResource)).length+' left'+(footprint?' · '+footprint:''):
+ p?resourceLabel(c,p)+' · '+resourceOf(c,p).name+' · Selected '+p.scu+' SCU · '+footprint:c?c.id+' · Choose an unloaded size or tap a crate':'Add a contract to start loading.';
+ renderShip();renderContracts();renderZones();
+ if(scroll!==null&&window.scrollY!==scroll)window.scrollTo(0,scroll);
+}
+function flightDeckCargoTap(){
+ if(window.parent!==window)window.parent.postMessage('nexus-cargo-feedback-click-v1','*');
+}
+const flightDeckFormButtons=[
+ '#editorTitle','#addSize','#saveContract','#stageResource','#draftResources button',
+ '#shipPickerBtn','#systemPickerBtn','#resourceToggle','#destinationToggle','#bayPickerBtn','#bayOptions button',
+ '#shipOptions button','#systemOptions button','#resourceOptions button','#destinationOptions button','.boxSizeTrigger','.boxSizeOptions button','.editContract','.addResource','.markDelivered','#deliveryNotice button'
+].join(', ');
+document.addEventListener('click',event=>{
+ const b=event.target.closest?.(flightDeckFormButtons);
+ if(b&&!b.disabled&&b.getAttribute('aria-disabled')!=='true')flightDeckCargoTap();
+},true);
+document.addEventListener('change',event=>{
+ if(event.target.matches?.('#baySelect, #mix select')&&!event.target.disabled)flightDeckCargoTap();
+});
+function commit(){
+ const {c,p}=current();if(!p||!target)return;
+ const spot={...target,r:rotation},issue=fits(p,spot,map);
+ if(issue){say(issue);return;}
+ const text=(p.spot?'Moved ':'Loaded ')+p.scu+' SCU in the '+bays[spot.b].name.toLowerCase()+'.';
+ p.spot=spot;target=null;picked=p.id;dockOpen=true;flightDeckCargoTap();
+ if(batch){
+  const remaining=c.crates.filter(x=>sameLoad(x,batch,batchResource));
+  picked=remaining[0]?.id??null;render();
+  say(remaining.length?remaining.length+' × '+batch+' SCU left. Keep tapping to load.':'No '+batch+' SCU crates left. Choose another size or tap Done.');
+ }else{render();say(text);}
+}
+let drag=null, muteClickUntil=0;
+function paintTouched(id){
+ const root=$('zones');
+ for(const node of root.querySelectorAll('[data-cell]'))node.classList.toggle('touched',!!id&&map.get(node.dataset.cell)?.p.id===id);
+ for(const node of root.querySelectorAll('[data-crate]'))node.classList.toggle('touched',!!id&&node.dataset.crate===id);
+}
+function supplyButton(c,available,scu,fromTray){
+ const p=available.find(x=>x.id===picked)||available[0];
+ const r=resourceOf(c,p);
+ const chip=button(r.name+' · '+available.length+' × '+scu+' SCU',()=>select(c,p,fromTray,true),batch===scu&&batchResource===r.id);
+ chip.style.setProperty('--tone',r.color);
+ chip.className='supplyDrag';
+ chip.onpointerdown=e=>{
+  if(e.button!==0||e.isPrimary===false)return;
+  muteClickUntil=0;
+  drag={id:e.pointerId,touch:e.pointerType==='touch',x:e.clientX,y:e.clientY,dx:0,dy:0,dz:0,hit:{c,p},capture:chip,moved:false,supply:true,
+   nextRotation:active===c.id&&batch===scu&&batchResource===r.id?rotation:false,previous:{active,picked,rotation,target,batch,batchResource}};
+ };
+ return chip;
+}
+function beginDrag(e,hit,b,x,y,z,capture=null){
+ if(e.button!==0||e.isPrimary===false)return;
+ muteClickUntil=0;
+ const o=hit.p.spot;paintTouched(hit.p.id);
+ drag={id:e.pointerId,touch:e.pointerType==='touch',x:e.clientX,y:e.clientY,start:{b,x,y,z},dx:x-o.x,dy:y-o.y,dz:z-o.z,hit,capture,moved:false,previous:{active,picked,rotation,target,batch,batchResource}};
+}
+function aim(e){return {x:e.clientX,y:e.clientY-(drag?.touch&&view==='iso'?30:0)};}
+function showGhost(e,valid){
+ const ghost=$('dragGhost'),point=aim(e),{p,c}=drag.hit;
+ if(ghost.hidden){
+  const [w,d,h]=dims(p.scu,rotation),scale=52/(w+d),a=10+w*scale,b=10+d*scale/2,y=8+h*7;
+  ghost.innerHTML='<svg viewBox="0 0 76 50"><path fill="'+resourceOf(c,p).color+'" stroke="#f3f9ff" stroke-width="1.2" d="M 7 '+y+' L '+b+' 5 L 69 '+(y-7)+' L '+a+' '+(y+12)+' Z M 7 '+y+' V '+(y+12)+' L '+a+' '+(y+24)+' L 69 '+(y+5)+' V '+(y-7)+' M '+a+' '+(y+12)+' V '+(y+24)+'" /></svg><strong>'+resourceLabel(c,p)+' · '+p.scu+' SCU</strong><i></i>';
+ }
+ ghost.hidden=false;ghost.classList.toggle('invalid',!valid);
+ ghost.style.left=point.x+'px';ghost.style.top=Math.max(14,point.y)+'px';
+}
+function hideGhost(){$('dragGhost').hidden=true;}
+function hitDrop(e){
+ const point=aim(e);
+ const cell=document.elementFromPoint(point.x,point.y)?.closest('[data-cell]');
+ if(!cell)return null;
+ const [b,x,y,z]=cell.dataset.cell.split(':').map(Number);
+ return {b,x:x-drag.dx,y:y-drag.dy,z:z-drag.dz};
+}
+function moveDrag(e){
+ if(!drag||e.pointerId!==drag.id)return;
+ if(!drag.moved){
+  if(Math.hypot(e.clientX-drag.x,e.clientY-drag.y)<8)return;
+  if(!canRemove(drag.hit.p,map)){muteClickUntil=Date.now()+350;drag=null;paintTouched(null);say('Move the crate above this one first.');return;}
+  drag.moved=true;
+  try{drag.capture?.setPointerCapture?.(e.pointerId);}catch{}
+  $('zones').classList.add('dragging');batch=drag.supply?drag.hit.p.scu:null;batchResource=drag.supply?resourceKey(drag.hit.p):null;
+  active=drag.hit.c.id;picked=drag.hit.p.id;rotation=drag.supply?drag.nextRotation:!!drag.hit.p.spot.r;
+ }
+ target=hitDrop(e);updateTarget();showGhost(e,!!target&&!fits(drag.hit.p,{...target,r:rotation},map));
+}
+function endDrag(e,cancel=false){
+ if(!drag||e.pointerId!==drag.id)return;
+ let d=drag;
+ if(!d.moved){drag=null;paintTouched(null);hideGhost();return;}
+ const spot=cancel?null:hitDrop(e);
+ const issue=spot?fits(d.hit.p,{...spot,r:rotation},map):'';
+ drag=null;hideGhost();$('zones').classList.remove('dragging');muteClickUntil=Date.now()+350;
+ if(spot&&!issue){target=spot;commit();return;}
+ ({active,picked,rotation,target,batch,batchResource}=d.previous);render();
+ say(issue||'Crate stayed in its original spot.');
+}
+if(typeof document.addEventListener==='function'){
+ document.addEventListener('pointermove',moveDrag);
+ document.addEventListener('pointerup',e=>endDrag(e));
+ document.addEventListener('pointercancel',e=>endDrag(e,true));
+ document.addEventListener('pointerdown',()=>{muteClickUntil=0;},true);
+ document.addEventListener('click',e=>{
+  if(e.detail&&Date.now()<muteClickUntil&&e.target.closest('[data-cell], [data-crate], .isoSurface, .supplyDrag')){e.preventDefault();e.stopImmediatePropagation();}
+ },true);
+}
+$('rotate').onclick=()=>{
+ const {p}=current();if(!p)return;
+ const [w,d]=dims(p.scu,false);
+ if(w===d){say('This crate has a square footprint, so a quarter turn does not change its fit.');return;}
+ rotation=!rotation;
+ if(p.spot&&!target){
+  const turned={...p.spot,r:rotation},reason=fits(p,turned,map);
+  if(!reason){p.spot=turned;render();say('Rotated the selected crate in place.');return;}
+  render();say('Can’t rotate in this spot. '+reason+' Choose a new landing spot for the turned crate.');return;
+ }
+ render();if(!target)say('Placement turned 90 degrees.');
+};
+$('confirmPlace').onclick=commit;
+$('cancel').onclick=()=>{const wasBatch=!!batch;dockOpen=false;batch=null;picked=null;target=null;render();say(wasBatch?'Loading selection cleared.':'Placement canceled.');};
+$('remove').onclick=()=>{const {p}=current();if(!p)return;if(!canRemove(p,map)){say('Move the crate above this one first.');return;}p.spot=null;batch=null;picked=null;target=null;render();say('Crate returned to the tray.');};
+$('focus').onclick=()=>{highlight=!highlight;render();say(highlight?'Highlighting contract '+active+' in both bays.':'Showing all contracts.');};
+for(const control of document.querySelectorAll('.phoneNav button[data-jump]'))control.onclick=()=>{
+ const section=$(control.dataset.jump);
+ section.focus({preventScroll:true});
+ section.scrollIntoView({block:'start',behavior:'instant'});
+};
+$('top').onclick=()=>{if(view!=='top')flightDeckCargoTap();view='top';target=null;render();say('Tap a slot to preview placement.');};
+$('iso').onclick=()=>{if(view!=='iso')flightDeckCargoTap();view='iso';target=null;render();say('Press and drag a loaded crate onto the selected layer. Tap for Rotate or Return.');};
+$('reset').onclick=()=>{
+ if(!plan.length||!confirm('Clear all contracts and crate placements in this tab?'))return;
+ resetEditor();plan=[];deliveryUndo=null;deliverySequence=0;shipPositions.clear();camera.clear();dockOpen=false;active=null;picked=null;target=null;batch=null;highlight=false;render();say('Manifest cleared.');
+};
+let boxSizePickerSerial=0;
+function addSize(qty='1',scu='8'){
+ const row=make('div');row.className='sizes';
+ const a=make('div');a.className='boxSizeField';
+ const size=make('input');size.type='hidden';size.value=scu;
+ const label=make('span','Box size'),host=make('div');host.className='shipPicker boxSizePicker';
+ const trigger=make('button',scu+' SCU'),list=make('div');
+ trigger.type='button';trigger.className='mfdPickerButton boxSizeTrigger';trigger.setAttribute('aria-label','Box size, '+scu+' SCU');
+ list.className='pickerOptions mfdPickerOptions boxSizeOptions';list.id='boxSizeOptions'+(++boxSizePickerSerial);list.setAttribute('aria-label','Available box sizes');
+ trigger.setAttribute('aria-controls',list.id);host.append(trigger,list);a.append(size,label,host);
+ const picker=nexusPicker(trigger,list,'Select size',Object.keys(sizes).map(n=>[n,n+' SCU']),n=>{
+  size.value=n;picker.update(n);trigger.setAttribute('aria-label','Box size, '+n+' SCU');
+ });
+ picker.update(size.value);
+ const b=make('label','Quantity'),q=make('input');q.type='number';q.min='1';q.max='224';q.value=qty;q.required=true;b.append(q);
+ row.append(a,b,button('Remove',()=>{if(editing||$('mix').children.length>1)row.remove();}));$('mix').append(row);
+}
+$('addSize').onclick=()=>addSize();addSize();
+function connectPicker(field,options){
+ const input=$(field),toggle=$(field+'Toggle'),panel=$(field+'Options');
+ function close(){panel.hidden=true;toggle.setAttribute('aria-expanded','false');}
+ function show(all=false){
+  const normalize=s=>s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu,'');
+  const query=all?'':normalize(input.value);
+  panel.replaceChildren();panel.hidden=false;toggle.setAttribute('aria-expanded','true');
+  const names=options().filter(n=>normalize(n).includes(query));
+  for(const n of names)panel.append(button(n,()=>{input.value=n;toggle.focus({preventScroll:true});close();}));
+  if(!names.length)panel.append(make('p',(field==='destination'&&!$('system').value?'Choose a system to see map destinations.':'No matches. You can use what you typed.')));
+ }
+ toggle.onclick=()=>{toggle.focus({preventScroll:true});if(panel.hidden)show(true);else close();};
+ input.oninput=()=>show();
+ input.onkeydown=e=>{
+  if(e.key==='Escape'){close();return;}
+  if(e.key==='ArrowDown'){e.preventDefault();if(panel.hidden)show();panel.querySelector('button')?.focus();}
+ };
+ const group=input.closest('.picker');
+ group.addEventListener('focusout',e=>{if(e.relatedTarget&&!group.contains(e.relatedTarget))close();});
+ group.addEventListener('keydown',e=>{if(e.key==='Escape'&&e.target!==input){toggle.focus({preventScroll:true});close();}});
+ close();return {close,show};
+}
+const resourcePicker=connectPicker('resource',()=>PickerCatalog.resources);
+const destinationPicker=connectPicker('destination',()=>StarmapCatalog[$('system').value]??[]);
+$('system').onchange=()=>{
+ const open=!$('destinationOptions').hidden;
+ systemMenu.update($('system').value);$('destination').value='';destinationPicker.close();if(open)destinationPicker.show(true);
+};
+let draftLines=[],editingDraft=null;
+const mixInEditor=()=>[...$('mix').children].map(row=>[Number(row.children[0].children[0].value),Number(row.children[1].children[0].value)]);
+function validateDraftMix(mix){
+ if(!mix.length||mix.some(([s,n])=>!Object.hasOwn(sizes,s)||!Number.isInteger(n)||n<1||n>224))throw Error('Add a listed box size and a valid quantity.');
+}
+function renderDraftResources(){
+ const list=$('draftResources'),isNew=editMode==='new';
+ list.replaceChildren();list.hidden=!isNew||draftLines.length===0;
+ $('stageResource').hidden=!isNew;
+ $('stageResource').textContent=editingDraft?'Save resource changes':'Add resource';
+ $('resource').required=isNew?draftLines.length===0:false;
+ if(!isNew||!draftLines.length)return;
+ list.append(make('strong','Resources in this contract'));
+ for(const r of draftLines){
+  const line=make('div');line.className='draftResource';line.style.setProperty('--tone',r.color);
+  const info=make('div');info.append(make('strong',r.name),make('small',r.mix.map(([s,n])=>n+' × '+s+' SCU').join(' · ')));
+  const controls=make('div');controls.className='tools';
+  const shade=make('input');shade.type='color';shade.value=r.color;shade.setAttribute('aria-label','Color for '+r.name);
+  shade.oninput=()=>{r.color=shade.value;line.style.setProperty('--tone',r.color);};
+  const edit=button('Edit',()=>{
+   if(editingDraft===r)return;
+   const pending=$('resource').value.trim();
+   if(pending){
+    try{saveDraftLine();}catch(error){say(error.message);return;}
+   }
+   editingDraft=r;$('resource').value=r.name;resourcePicker.close();
+   $('mix').replaceChildren();for(const [size,qty] of r.mix)addSize(String(qty),String(size));
+   renderDraftResources();
+  });
+  edit.setAttribute('aria-label','Edit draft resource '+r.name);
+  const drop=button('Remove',()=>{
+   draftLines=draftLines.filter(x=>x!==r);
+   if(editingDraft===r){editingDraft=null;clearResourceEntry();}
+   renderDraftResources();say('Removed '+r.name+' from the new contract.');
+  });
+  drop.setAttribute('aria-label','Remove draft resource '+r.name);
+  controls.append(shade,edit,drop);line.append(info,controls);list.append(line);
+ }
+}
+function clearResourceEntry(){
+ $('resource').value='';resourcePicker.close();$('mix').replaceChildren();addSize();
+}
+function saveDraftLine(){
+ const name=$('resource').value.trim(),mix=mixInEditor();
+ if(!name)throw Error('Choose or type a resource first.');
+ validateDraftMix(mix);
+ const collision=draftLines.find(r=>r!==editingDraft&&r.name.toLowerCase()===name.toLowerCase());
+ if(draftLines.length>=24&&!collision&&!editingDraft)throw Error('Use up to 24 resources per delivery.');
+ if(collision&&editingDraft)throw Error('Edit the resource by that name instead.');
+ const count=lines=>lines.flatMap(r=>r.mix).reduce((n,[,qty])=>n+qty,0);
+ if(count(draftLines.filter(r=>r!==editingDraft))+count([{mix}])>224)throw Error('Use up to 224 crates per contract.');
+ if(editingDraft){editingDraft.name=name;editingDraft.mix=mix;}
+ else if(collision)collision.mix.push(...mix);
+ else draftLines.push({name,mix,color:colors[(deliverySequence+draftLines.length)%colors.length]});
+ editingDraft=null;clearResourceEntry();renderDraftResources();
+ return name;
+}
+$('stageResource').onclick=()=>{
+ try{const name=saveDraftLine();say(name+' added. Choose another resource or create the contract.');}catch(error){say(error.message);}
+};
+function editorMode(mode){
+ editMode=mode;
+ const delivery=mode==='new'||mode==='delivery', resourcesVisible=mode!=='delivery';
+ $('deliveryEditor').hidden=!delivery;$('resourceEditor').hidden=!resourcesVisible;
+ $('resource').disabled=!resourcesVisible;$('mix').hidden=!resourcesVisible;$('addSize').hidden=!resourcesVisible;renderDraftResources();
+}
+function resetEditor(){
+ editing=null;editResource=null;draftLines=[];editingDraft=null;editorMode('new');
+ resourcePicker.close();destinationPicker.close();$('manifest').reset();$('system').value='';systemMenu.update('');
+ $('editorTitle').textContent='Add contract';$('editNote').hidden=true;
+ $('saveContract').textContent='Create contract';$('cancelEdit').hidden=true;
+ $('mix').replaceChildren();addSize();$('editor').open=false;
+}
+function openEdit(c,mode,r=null){
+ editing=c.id;editResource=r?.id??null;editorMode(mode);
+ $('editor').open=true;
+ $('editorTitle').textContent=(mode==='delivery'?'Edit delivery ':mode==='add'?'Add resource to ':'Edit resource in ')+c.id;
+ $('resource').value=r?.name??'';$('system').value=c.system??'';systemMenu.update($('system').value);$('destination').value=c.destination;
+ resourcePicker.close();destinationPicker.close();
+ $('editNote').hidden=false;$('cancelEdit').hidden=false;
+ $('editNote').textContent=mode==='delivery'?'Change where this contract goes. Cargo stays put.':mode==='add'?'Add box sizes and quantities for this resource.':'Rename this resource or add missed boxes. Loaded crates stay put.';
+ $('saveContract').textContent=mode==='add'?'Save resource':'Save changes';$('mix').replaceChildren();
+ if(mode==='add')addSize();
+ $('editor').scrollIntoView?.({block:'start'});
+}
+$('cancelEdit').onclick=resetEditor;
+$('manifest').onsubmit=e=>{
+ e.preventDefault();
+ if(!editing&&plan.length>=26){say('This demo supports up to 26 contracts.');return;}
+ const mix=mixInEditor();
+ try{
+  const system=$('system').value,resource=$('resource').value.trim(),dest=$('destination').value.trim();
+  const old=plan.find(x=>x.id===editing);
+  if(old&&editMode==='delivery'){
+   if(!Object.hasOwn(StarmapCatalog,system))throw Error('Choose a system first.');
+   old.system=system;old.destination=dest;resetEditor();render();say('Saved delivery '+old.id+'.');return;
+  }
+  if(old){
+   if(!resource)throw Error('Enter a resource.');
+   let n=0;
+   if(editMode==='add')n=addResource(old,resource,mix);
+   else{
+    const items=resources(old),r=items.find(x=>x.id===editResource);
+    if(!r)throw Error('Select a resource to edit.');
+    if(items.some(x=>x!==r&&x.name.toLowerCase()===resource.toLowerCase()))throw Error('This delivery already has that resource.');
+    n=appendResourceCrates(old,r,mix);r.name=resource;
+   }
+   resetEditor();select(old);say(n?'Added '+n+' '+resource+' crates to contract '+old.id+'.':'Saved '+resource+' in contract '+old.id+'.');return;
+  }
+  if(!Object.hasOwn(StarmapCatalog,system))throw Error('Choose a system first.');
+  if(resource)saveDraftLine();
+  else if(editingDraft)throw Error('Enter a name for the resource you are editing.');
+  if(!draftLines.length)throw Error('Enter a resource.');
+  const first=draftLines[0],previousSequence=deliverySequence,serial=nextDeliveryId();
+  let c;
+  try{
+   c=contract(serial,first.name,dest,first.color,first.mix,system);
+   resources(c);
+   for(const r of draftLines.slice(1)){
+    addResource(c,r.name,r.mix);
+    resources(c).find(x=>x.name===r.name).color=r.color;
+   }
+  }catch(error){deliverySequence=previousSequence;throw error;}
+  plan.push(c);resetEditor();select(c);say('Added '+c.crates.length+' crates to contract '+serial+'.');
+ }catch(e){say(e.message);}
+};
+function saveFlightDeckManifest(){
+ const form=$('manifest');
+ if(form.reportValidity())form.dispatchEvent(new Event('submit',{bubbles:true,cancelable:true}));
+}
+$('saveContract').onclick=saveFlightDeckManifest;
+$('manifest').addEventListener('keydown',event=>{
+ if(event.key!=='Enter'||event.isComposing||!event.target.matches?.('input:not([type=hidden])'))return;
+ event.preventDefault();$('saveContract').click();
+});
+function nexusPicker(btnId,listId,placeholder,values,onPick){
+ const trigger=typeof btnId==='string'?$(btnId):btnId,panel=typeof listId==='string'?$(listId):listId,host=trigger.closest('.shipPicker');
+ const toggle=open=>{panel.hidden=!open;trigger.setAttribute('aria-expanded',open);};
+ function update(value){
+  trigger.textContent=values.find(x=>x[0]===value)?.[1]||placeholder;
+  for(const item of panel.querySelectorAll('button[data-option]'))item.setAttribute('aria-pressed',item.dataset.option===value);
+ }
+ for(const [id,label,detail] of values){
+  const item=button(detail||label,()=>{toggle(false);onPick(id);trigger.focus();},false);
+  item.dataset.option=id;panel.append(item);
+ }
+ toggle(false);
+ trigger.onclick=()=>toggle(panel.hidden);
+ trigger.onkeydown=e=>{if(e.key==='ArrowDown'){e.preventDefault();toggle(true);panel.children[0]?.focus();}};
+ host.addEventListener('keydown',e=>{if(e.key==='Escape'){toggle(false);trigger.focus();}});
+ host.addEventListener('focusout',e=>{if(e.relatedTarget&&!host.contains(e.relatedTarget))toggle(false);});
+ return {update};
+}
+const shipMenu=nexusPicker('shipPickerBtn','shipOptions','Select a ship',Object.entries(ShipCatalog).map(([id,v])=>[id,v.name,v.name+' · '+v.capacity+' SCU']),changeShip);
+{
+ const panel=$('shipOptions'),trigger=$('shipPickerBtn');
+ const search=make('input');search.id='shipSearch';search.type='search';search.placeholder='Search ships';
+ search.setAttribute('aria-label','Search ships by name');search.autocomplete='off';search.spellcheck=false;
+ const note=make('p');note.id='shipSearchNote';note.setAttribute('aria-live','polite');
+ panel.prepend(search,note);
+ const tokens=s=>s.normalize('NFKD').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+ const options=()=>Array.from(panel.querySelectorAll('button[data-option]'));
+ const filter=()=>{
+  const q=tokens(search.value),terms=q.split(' ').filter(Boolean),compact=q.replace(/ /g,'');
+  let count=0;
+  for(const b of options()){
+   const key=tokens(ShipCatalog[b.dataset.option].name);
+   const matched=!q||terms.every(x=>key.includes(x))||key.replace(/ /g,'').includes(compact);
+   b.hidden=!matched;if(matched)count++;
+  }
+  note.textContent=count?count+' cargo '+(count===1?'ship':'ships'):'No matching cargo ships';
+  panel.scrollTop=0;
+ };
+ search.addEventListener('input',filter);
+ trigger.addEventListener('click',()=>{if(!panel.hidden){search.value='';filter();}});
+ trigger.addEventListener('keydown',event=>{if(event.key==='ArrowDown'){search.value='';filter();search.focus({preventScroll:true});}});
+ search.addEventListener('keydown',event=>{
+  if(event.key==='Enter'||event.key==='ArrowDown'){
+   event.preventDefault();const matches=options().filter(b=>!b.hidden);
+   if(event.key==='Enter'&&matches.length===1)matches[0].click();
+   else matches[0]?.focus();
+  }
+ });
+ filter();
+}
+const systemMenu=nexusPicker('systemPickerBtn','systemOptions','Select system',Object.keys(StarmapCatalog).map(x=>[x,x]),s=>{$('system').value=s;$('system').onchange();});
+systemMenu.update('');
+$('shipSelect').onchange=()=>changeShip($('shipSelect').value);
+$('bayPickerBtn').onclick=()=>setBayOptionsOpen($('bayOptions').hidden);
+$('bayPickerBtn').onkeydown=e=>{if(e.key==='ArrowDown'){e.preventDefault();setBayOptionsOpen(true);($('bayOptions').querySelector('[aria-pressed=true]')??$('bayOptions').querySelector('button'))?.focus();}};
+$('bayPicker').addEventListener('keydown',e=>{if(e.key==='Escape'){setBayOptionsOpen(false);$('bayPickerBtn').focus({preventScroll:true});}});
+$('bayPicker').addEventListener('focusout',e=>{if(e.relatedTarget&&!$('bayPicker').contains(e.relatedTarget))setBayOptionsOpen(false);});
+$('baySelect').onchange=()=>{
+ const next=Number($('baySelect').value);
+ if(ship===MAX||!bays[next]||(isCarrack(ship)&&next%2!==0)||(isCaterpillar(ship)&&catStart(next)!==next))return;
+ shownBay=next;catGrid=next;target=null;paintBaySelection();renderZones();say((isCarrack(ship)?'Pod '+(next/2+1):isCaterpillar(ship)?catName(next):bays[shownBay].name)+' selected.');
+};
+render();
+
+})();
+</script></html>

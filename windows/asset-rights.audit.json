@@ -1,0 +1,455 @@
+{
+  "audit_only": true,
+  "windows": [
+    {
+      "entry": "app/assets/click.wav",
+      "bytes": 8422,
+      "sha256": "5fa1e75f770349784670facfe3eb72c34d20b86711560920446c8e4066f6a665",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/flight_nexus_logo.ico",
+      "bytes": 42240,
+      "sha256": "9706c5f21290c9400717437931721ca218764ba9ad5e424582d4d28b978c5b71",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/flight_nexus_logo.jpg",
+      "bytes": 2501,
+      "sha256": "30240796bb1360f8d9bde9398296f392ef8fe3f1ec5bd98201b30ce26c24d44d",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/start.wav",
+      "bytes": 14156,
+      "sha256": "9186d0809c15ca9e500deb7777332161f1ae5b738759d3420c5575174db77743",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/stop.wav",
+      "bytes": 16802,
+      "sha256": "d1b4188ab70a8de805a2d8a8d69d29a2d2c5741bcb43ce4133f34bdc5ad29274",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/voice_module/assets/interface_sfx/click.wav",
+      "bytes": 7542,
+      "sha256": "7466afd616fd8bd6eef4013135fafb8b121aeca241a64a0a9f039e44cb979eb0",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/voice_module/assets/interface_sfx/confirmation.wav",
+      "bytes": 45908,
+      "sha256": "03459d0e8a815f5cb011333dda2043e6e1821bbcecbdd1a3b7174965def6c726",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/voice_module/assets/interface_sfx/start.wav",
+      "bytes": 14156,
+      "sha256": "9186d0809c15ca9e500deb7777332161f1ae5b738759d3420c5575174db77743",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/voice_module/assets/interface_sfx/stop.wav",
+      "bytes": 16802,
+      "sha256": "d1b4188ab70a8de805a2d8a8d69d29a2d2c5741bcb43ce4133f34bdc5ad29274",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "runtime/Lib/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx",
+      "bytes": 585532,
+      "sha256": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "runtime/Lib/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx",
+      "bytes": 9929594,
+      "sha256": "090f04abcd9d9a7498bc4ebf677e4cb9bdce1fe4197ddb7e529f1ef44e1ff94f",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "runtime/Lib/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx",
+      "bytes": 21234383,
+      "sha256": "6f327246b50388f3c176ae304bd95767ea6dc0c9ae92153ef8cbe210b3c14884",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "runtime/Lib/test/audiodata/pluck-pcm16.wav",
+      "bytes": 13370,
+      "sha256": "0c7b9ee51db4a46087da7530ade979f38e5de7a2e068b5a58cc9cc543aa8e394",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "runtime/Lib/test/audiodata/pluck-pcm24-ext.wav",
+      "bytes": 19922,
+      "sha256": "0c7a222a2d24b2ecc8523b399aeaa3dd52b113f0ef7ffe0720f669ca21e133b9",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "runtime/Lib/test/audiodata/pluck-pcm24.wav",
+      "bytes": 19984,
+      "sha256": "802304af89c305a0d5feb8bf6ba9c7b3abfb6d5e620ba6d4f4d69277ef315e22",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "runtime/Lib/test/audiodata/pluck-pcm32.wav",
+      "bytes": 26598,
+      "sha256": "ac87068283e5d1d92cfe4dfb2cc50d5ea5341d5ac0efadfa47db48595daafcfc",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "runtime/Lib/test/audiodata/pluck-pcm8.wav",
+      "bytes": 6756,
+      "sha256": "5b7af05fa928568dc9dbf39845da83a48720e019214a0f250aa5e8de0ebec4bb",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "runtime/Lib/test/test_email/data/sndhdr.wav",
+      "bytes": 64,
+      "sha256": "54e018785efc750bbbafe910f4b4e4240995b5a2143a4341dc5c1bb73151c1d8",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/CUSTOM_CLICK_LICENSE.txt",
+      "bytes": 511,
+      "sha256": "b8b4902024e114b2db777c531b4aaf6f0c2a64736bd2c2dc465b8a6f000c2d37",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/voice_module/assets/interface_sfx/activation.wav",
+      "bytes": 17684,
+      "sha256": "54e88eed1e258a8292eb7749e09f70fc6db3513b0de4abe4dee9804d981d31ed",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/voice_module/assets/interface_sfx/confirmation_accepted.wav",
+      "bytes": 23416,
+      "sha256": "3257511a7f4a5ec186cdf248e73bc0294c201466cee6596b787796731cfaa804",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "sherpa-onnx-kws-zipformer-gigaspeech-3.3M-2024-01-01/decoder-epoch-12-avg-2-chunk-16-left-64.int8.onnx",
+      "bytes": 277985,
+      "sha256": "e40ff43297abe815e8898494c17e71bba2152d9d40fa3eb803f75d0f7533329a",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "sherpa-onnx-kws-zipformer-gigaspeech-3.3M-2024-01-01/encoder-epoch-12-avg-2-chunk-16-left-64.int8.onnx",
+      "bytes": 4807159,
+      "sha256": "1e721676515bcd42a186979733981213c66c80db680e1cc582dfedf3be76e678",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "sherpa-onnx-kws-zipformer-gigaspeech-3.3M-2024-01-01/joiner-epoch-12-avg-2-chunk-16-left-64.int8.onnx",
+      "bytes": 163380,
+      "sha256": "eae9da0c7e1e6c6a3f4cc42d167899c388f6c6701b94cb96320e4f55df79624c",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "sherpa_model/decoder-epoch-99-avg-1-chunk-16-left-128.onnx",
+      "bytes": 2092621,
+      "sha256": "7bf787f90b194b307e5a4ad6a34fadb4e748304c35f78a8d66358a05b13ee6ef",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "sherpa_model/encoder-epoch-99-avg-1-chunk-16-left-128.int8.onnx",
+      "bytes": 71083163,
+      "sha256": "563fde436d16cf7607cf408cd6b30909819d03162652ef389c2450ced3f45ac1",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "sherpa_model/joiner-epoch-99-avg-1-chunk-16-left-128.int8.onnx",
+      "bytes": 259335,
+      "sha256": "d944208d660d67c8d72cd2acaeac971fa5ceb8c80e76c1968148846fedd6e297",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "whisper/ggml-small-q5_1.bin",
+      "bytes": 190085487,
+      "sha256": "ae85e4a935d7a567bd102fe55afc16bb595bdb618e11b2fc7591bc08120411bb",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "whisper/silero_vad.onnx",
+      "bytes": 2327524,
+      "sha256": "2623a2953f6ff3d2c1e61740c6cdb7168133479b267dfef114a4a3cc5bdd788f",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/aegis_epic_arrival.webp",
+      "bytes": 32828,
+      "sha256": "f81265138669a7471ea078915b20b16161d6a539155f5aa3bd2ea503bb939a10",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/aegis_head_tracker.webp",
+      "bytes": 31290,
+      "sha256": "5a4cfc6b2c478d068d63a7282f596d0b8889d040f21a8bc1d4bfe73347b82e62",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/aegis_voice_commands.webp",
+      "bytes": 32676,
+      "sha256": "a426aa0023edc35cb0778efa5947f2d386d7c49580e04e31825f52545b5c7dd8",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/anvil_epic_arrival.webp",
+      "bytes": 26844,
+      "sha256": "b1d7079bf76f8495d0baa71590c6f75974855751195abf3ff0ea8db597e0b478",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/anvil_head_tracker.webp",
+      "bytes": 26800,
+      "sha256": "b102523efeaf6b4bbca6bfd1d9ac7e27586b34405d1f5de966a2d2a85f3b7b66",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/anvil_voice_commands.webp",
+      "bytes": 28336,
+      "sha256": "3e41b29c731220a1d865d85d046ce80df2ba1c7b7331bf7502da4e796b7a10f9",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/argo_epic_arrival.webp",
+      "bytes": 61608,
+      "sha256": "e10982a79a51960adbe8995702d7922e1c4f58ba2f7b8bdefe504c14efb94780",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/argo_head_tracker.webp",
+      "bytes": 61608,
+      "sha256": "e10982a79a51960adbe8995702d7922e1c4f58ba2f7b8bdefe504c14efb94780",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/argo_voice_commands.webp",
+      "bytes": 61608,
+      "sha256": "e10982a79a51960adbe8995702d7922e1c4f58ba2f7b8bdefe504c14efb94780",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/asset_manifest.json",
+      "bytes": 4616,
+      "sha256": "cfe20e6909d914f46403c1debbe13bc97fbf6aa242f308be305f9ef69c4ae0dc",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/banu_epic_arrival.webp",
+      "bytes": 29302,
+      "sha256": "cbc541dd4e2c1328daa7f1ef96dabd0079296d533925900c96005be455358b0f",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/banu_head_tracker.webp",
+      "bytes": 29302,
+      "sha256": "cbc541dd4e2c1328daa7f1ef96dabd0079296d533925900c96005be455358b0f",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/banu_voice_commands.webp",
+      "bytes": 29302,
+      "sha256": "cbc541dd4e2c1328daa7f1ef96dabd0079296d533925900c96005be455358b0f",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/crusader_epic_arrival.webp",
+      "bytes": 58048,
+      "sha256": "144333c4983e492cd840b201faa00acabb453dba575496cbe33c9657f49ced8b",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/crusader_head_tracker.webp",
+      "bytes": 58048,
+      "sha256": "144333c4983e492cd840b201faa00acabb453dba575496cbe33c9657f49ced8b",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/crusader_voice_commands.webp",
+      "bytes": 58048,
+      "sha256": "144333c4983e492cd840b201faa00acabb453dba575496cbe33c9657f49ced8b",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/drake_epic_arrival.webp",
+      "bytes": 54684,
+      "sha256": "e568c84f7a273a5e26c034c6e391a1e6fa8b38421f8facbb0a57553f4a24e998",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/drake_head_tracker.webp",
+      "bytes": 54674,
+      "sha256": "b0e3d5b3d064a9c0d02a8daae408107abd30cedc7740138b72da4d26a4b2bdaa",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/drake_voice_commands.webp",
+      "bytes": 54056,
+      "sha256": "704c6aa4f6161f88d3ebc2d9cbc484d76508e2e3184e6c4d8b82f461933aa777",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/gatac_epic_arrival.webp",
+      "bytes": 38238,
+      "sha256": "688dcc0b3bfce981dcef7723f732abe5fdee2ced5202507ccc5662ebeb00409c",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/gatac_head_tracker.webp",
+      "bytes": 38238,
+      "sha256": "688dcc0b3bfce981dcef7723f732abe5fdee2ced5202507ccc5662ebeb00409c",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/gatac_voice_commands.webp",
+      "bytes": 38238,
+      "sha256": "688dcc0b3bfce981dcef7723f732abe5fdee2ced5202507ccc5662ebeb00409c",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/misc_epic_arrival.webp",
+      "bytes": 46744,
+      "sha256": "f0c96559d74aa45283c0e834872e4a05d72a2b46ee3bf69261a402d2c66323d5",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/misc_head_tracker.webp",
+      "bytes": 46744,
+      "sha256": "f0c96559d74aa45283c0e834872e4a05d72a2b46ee3bf69261a402d2c66323d5",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/misc_voice_commands.webp",
+      "bytes": 46744,
+      "sha256": "f0c96559d74aa45283c0e834872e4a05d72a2b46ee3bf69261a402d2c66323d5",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/nexus_epic_arrival.webp",
+      "bytes": 31250,
+      "sha256": "561b9c310fda652e66383bfa9daf9f7fd1341eda12a5917f85116d9cf82dff07",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/nexus_head_tracker.webp",
+      "bytes": 31072,
+      "sha256": "b04a2afe959060a09740edf520988391ab07ea4a0b29f10d52205c7b2e3a6130",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/nexus_voice_commands.webp",
+      "bytes": 31120,
+      "sha256": "fb0b258869e28961f45e4d81ab24c14a7e5ecb035d4759f3700b6e8e12015762",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/origin_epic_arrival.webp",
+      "bytes": 32966,
+      "sha256": "29da55df6a32bbe2d970ce129ef07a3d1159584409a34baa2d958c55537e5d40",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/origin_head_tracker.webp",
+      "bytes": 31474,
+      "sha256": "2a73efd48a6c5d5a8310c36630d769e2c818390e9641e26ade2f20e21fa6ca09",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/origin_voice_commands.webp",
+      "bytes": 32496,
+      "sha256": "bdee99e33c32ee8db97588533250d02e1beec42b8c46a09d01e5371b810f4e72",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/rsi_epic_arrival.webp",
+      "bytes": 31300,
+      "sha256": "76954bdb8029bb21845a8779306c85022aae825f004537587cf461460245051e",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/rsi_head_tracker.webp",
+      "bytes": 33182,
+      "sha256": "0e0f0a582d51a7d32b05241ba8fdd26028b5a4c8aef567658729d7b765e94bb1",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/rsi_voice_commands.webp",
+      "bytes": 32728,
+      "sha256": "44f748f63be6b78311d6e4aac9e4ca54a37a55cdfb2c905a59e156d44f539256",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/greys_market_epic_arrival.webp",
+      "bytes": 143882,
+      "sha256": "757ff1b23d0d5a2729298dcf34fb1c50030b4eedcae7c461025644c20067728b",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/greys_market_head_tracker.webp",
+      "bytes": 122204,
+      "sha256": "4c08267d6cf5c8b598727f7cc89833b481270d8325420fc513a3cb4ef2d80e86",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/greys_market_voice_commands.webp",
+      "bytes": 131664,
+      "sha256": "b3d9ef977d9daedddf4e6407023fb2b5a9a0a95865be1a05c211357c26942ec9",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/kruger_epic_arrival.webp",
+      "bytes": 138146,
+      "sha256": "6515aafb9bcb3cc7e4b7b6d68ad826f34e983fee298f94a7d5ac54f030bcee43",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/kruger_head_tracker.webp",
+      "bytes": 123338,
+      "sha256": "48662768ed82be8cf8d4f665b2fb14871c3cf73bde00a9f19f935820f5443aef",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/original_abstract_banners/kruger_voice_commands.webp",
+      "bytes": 119170,
+      "sha256": "65bcbafeadc84d35dd6a7e4a4a034b30e45676c16025600dcc8938bc8bbc0acd",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/voice_module/hybrid-ggml-base.en-q5_1.bin",
+      "bytes": 59721011,
+      "sha256": "4baf70dd0d7c4247ba2b81fafd9c01005ac77c2f9ef064e00dcf195d0e2fdd2f",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/nexus_interface_sfx/click.mp3",
+      "bytes": 11520,
+      "sha256": "60e089eeac138ce5301fb59dc9d649c0404a556499c8f78c15c81a7cdfde1969",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/nexus_interface_sfx/slider.mp3",
+      "bytes": 11520,
+      "sha256": "60e089eeac138ce5301fb59dc9d649c0404a556499c8f78c15c81a7cdfde1969",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/nexus_interface_sfx/start.wav",
+      "bytes": 243770,
+      "sha256": "b3149a9467be81b57993dac659abe03f5828187c56ddcf4d6805d9e3d3f528f6",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/nexus_interface_sfx/stop.wav",
+      "bytes": 358874,
+      "sha256": "e19390f1716cf4fafa37583bf1740ffe69b8e4b4deb6e00952eebb0a333390e8",
+      "rights_status": "review_required"
+    },
+    {
+      "entry": "app/assets/nexus-cargo-organizer.html",
+      "bytes": 127380,
+      "sha256": "963cd94274047ca9299f7f0aceedac3449b2685c668c313c46d093a511e1c8cc",
+      "rights_status": "review_required"
+    }
+  ]
+}

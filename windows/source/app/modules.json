@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Epic Arrival",
+    "path": "epic_module/src/serenity_desktop.py",
+    "description": "Quantum music cues, ship profiles, OCR and Warhorn broadcast"
+  },
+  {
+    "name": "Head Tracker",
+    "path": "head_custom_v26/tracking_core_v26.py",
+    "description": "Markerless webcam head tracking with on-screen face lock"
+  },
+  {
+    "name": "Voice Command",
+    "path": "voice_module/serenity_companion.py",
+    "description": "Offline spoken commands and optional confirmation prompts"
+  }
+]

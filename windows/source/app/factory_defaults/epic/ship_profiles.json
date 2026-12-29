@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "selected_profile": "polaris",
+  "custom": [
+    {
+      "id": "ship_77dc1f661cbc",
+      "name": "Shiv",
+      "engine": "auto"
+    },
+    {
+      "id": "ship_7b73bf0669df",
+      "name": "Drake Vulture",
+      "engine": "auto"
+    }
+  ]
+}

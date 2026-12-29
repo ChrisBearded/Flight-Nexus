@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "label": "Flight Nexus v20 user-approved working baseline",
+  "captured": "2026-11-26",
+  "source": "Visible sliders on running local experimental v20 preview; not default assumptions",
+  "settings": {
+    "yaw_gain": 1,
+    "pitch_gain": 2,
+    "smoothness": 7,
+    "center_deadzone": 2,
+    "head_sensitivity": 1,
+    "yaw_curve_strength": 0.4,
+    "pitch_curve_strength": 0.35
+  },
+  "roll_enabled": false,
+  "release_status": "LOCAL_DEV_ONLY - OpenTrack ONNX weights not cleared for redistribution"
+}

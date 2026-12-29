@@ -1,0 +1,67 @@
+{
+  "schema": 2,
+  "artwork_type": "AI-created original abstract cinematic UI",
+  "user_visual_approval": "2026-12-01",
+  "modules": [
+    "EPIC ARRIVAL",
+    "HEAD TRACKER",
+    "VOICE COMMANDS"
+  ],
+  "contains_manufacturer_logos": false,
+  "contains_recognizable_game_ships": false,
+  "contains_banner_text": false,
+  "image_size": [
+    1600,
+    270
+  ],
+  "files": {
+    "aegis_epic_arrival.webp": "f81265138669a7471ea078915b20b16161d6a539155f5aa3bd2ea503bb939a10",
+    "aegis_head_tracker.webp": "5a4cfc6b2c478d068d63a7282f596d0b8889d040f21a8bc1d4bfe73347b82e62",
+    "aegis_voice_commands.webp": "a426aa0023edc35cb0778efa5947f2d386d7c49580e04e31825f52545b5c7dd8",
+    "anvil_epic_arrival.webp": "b1d7079bf76f8495d0baa71590c6f75974855751195abf3ff0ea8db597e0b478",
+    "anvil_head_tracker.webp": "b102523efeaf6b4bbca6bfd1d9ac7e27586b34405d1f5de966a2d2a85f3b7b66",
+    "anvil_voice_commands.webp": "3e41b29c731220a1d865d85d046ce80df2ba1c7b7331bf7502da4e796b7a10f9",
+    "argo_epic_arrival.webp": "e10982a79a51960adbe8995702d7922e1c4f58ba2f7b8bdefe504c14efb94780",
+    "argo_head_tracker.webp": "e10982a79a51960adbe8995702d7922e1c4f58ba2f7b8bdefe504c14efb94780",
+    "argo_voice_commands.webp": "e10982a79a51960adbe8995702d7922e1c4f58ba2f7b8bdefe504c14efb94780",
+    "banu_epic_arrival.webp": "cbc541dd4e2c1328daa7f1ef96dabd0079296d533925900c96005be455358b0f",
+    "banu_head_tracker.webp": "cbc541dd4e2c1328daa7f1ef96dabd0079296d533925900c96005be455358b0f",
+    "banu_voice_commands.webp": "cbc541dd4e2c1328daa7f1ef96dabd0079296d533925900c96005be455358b0f",
+    "crusader_epic_arrival.webp": "144333c4983e492cd840b201faa00acabb453dba575496cbe33c9657f49ced8b",
+    "crusader_head_tracker.webp": "144333c4983e492cd840b201faa00acabb453dba575496cbe33c9657f49ced8b",
+    "crusader_voice_commands.webp": "144333c4983e492cd840b201faa00acabb453dba575496cbe33c9657f49ced8b",
+    "drake_epic_arrival.webp": "e568c84f7a273a5e26c034c6e391a1e6fa8b38421f8facbb0a57553f4a24e998",
+    "drake_head_tracker.webp": "b0e3d5b3d064a9c0d02a8daae408107abd30cedc7740138b72da4d26a4b2bdaa",
+    "drake_voice_commands.webp": "704c6aa4f6161f88d3ebc2d9cbc484d76508e2e3184e6c4d8b82f461933aa777",
+    "gatac_epic_arrival.webp": "688dcc0b3bfce981dcef7723f732abe5fdee2ced5202507ccc5662ebeb00409c",
+    "gatac_head_tracker.webp": "688dcc0b3bfce981dcef7723f732abe5fdee2ced5202507ccc5662ebeb00409c",
+    "gatac_voice_commands.webp": "688dcc0b3bfce981dcef7723f732abe5fdee2ced5202507ccc5662ebeb00409c",
+    "misc_epic_arrival.webp": "f0c96559d74aa45283c0e834872e4a05d72a2b46ee3bf69261a402d2c66323d5",
+    "misc_head_tracker.webp": "f0c96559d74aa45283c0e834872e4a05d72a2b46ee3bf69261a402d2c66323d5",
+    "misc_voice_commands.webp": "f0c96559d74aa45283c0e834872e4a05d72a2b46ee3bf69261a402d2c66323d5",
+    "nexus_epic_arrival.webp": "561b9c310fda652e66383bfa9daf9f7fd1341eda12a5917f85116d9cf82dff07",
+    "nexus_head_tracker.webp": "b04a2afe959060a09740edf520988391ab07ea4a0b29f10d52205c7b2e3a6130",
+    "nexus_voice_commands.webp": "fb0b258869e28961f45e4d81ab24c14a7e5ecb035d4759f3700b6e8e12015762",
+    "origin_epic_arrival.webp": "29da55df6a32bbe2d970ce129ef07a3d1159584409a34baa2d958c55537e5d40",
+    "origin_head_tracker.webp": "2a73efd48a6c5d5a8310c36630d769e2c818390e9641e26ade2f20e21fa6ca09",
+    "origin_voice_commands.webp": "bdee99e33c32ee8db97588533250d02e1beec42b8c46a09d01e5371b810f4e72",
+    "rsi_epic_arrival.webp": "76954bdb8029bb21845a8779306c85022aae825f004537587cf461460245051e",
+    "rsi_head_tracker.webp": "0e0f0a582d51a7d32b05241ba8fdd26028b5a4c8aef567658729d7b765e94bb1",
+    "rsi_voice_commands.webp": "44f748f63be6b78311d6e4aac9e4ca54a37a55cdfb2c905a59e156d44f539256",
+    "kruger_epic_arrival.webp": "6515aafb9bcb3cc7e4b7b6d68ad826f34e983fee298f94a7d5ac54f030bcee43",
+    "kruger_head_tracker.webp": "48662768ed82be8cf8d4f665b2fb14871c3cf73bde00a9f19f935820f5443aef",
+    "kruger_voice_commands.webp": "65bcbafeadc84d35dd6a7e4a4a034b30e45676c16025600dcc8938bc8bbc0acd",
+    "greys_market_epic_arrival.webp": "757ff1b23d0d5a2729298dcf34fb1c50030b4eedcae7c461025644c20067728b",
+    "greys_market_head_tracker.webp": "4c08267d6cf5c8b598727f7cc89833b481270d8325420fc513a3cb4ef2d80e86",
+    "greys_market_voice_commands.webp": "b3d9ef977d9daedddf4e6407023fb2b5a9a0a95865be1a05c211357c26942ec9"
+  },
+  "additional_artwork": {
+    "type": "original AI-generated cinematic abstract textures",
+    "approval": "owner visually approved 2026-12-02 for local official build",
+    "themes": [
+      "kruger",
+      "greys_market"
+    ],
+    "source_archive_sha256": "e647451a4a8e05b8c3097cb1309309bbbdd48e63115d614e4f7a4058d439993b"
+  }
+}

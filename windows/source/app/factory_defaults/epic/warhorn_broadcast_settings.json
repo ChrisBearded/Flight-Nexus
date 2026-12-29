@@ -1,0 +1,9 @@
+{
+  "enabled": false,
+  "output_device": "",
+  "microphone_device": "",
+  "microphone_passthrough": false,
+  "horn_volume": 1.0,
+  "microphone_volume": 0.85,
+  "auto_ptt": false
+}

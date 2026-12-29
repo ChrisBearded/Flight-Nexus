@@ -1,0 +1,607 @@
+{
+  "purpose": "local review only, not a license grant",
+  "release_authorized": false,
+  "packages": [
+    {
+      "name": "absl-py",
+      "version": "2.5.1",
+      "license_expression": "Apache-2.0",
+      "license_declared": "",
+      "notice_files": [
+        "runtime/Lib/site-packages/absl_py-2.5.1.dist-info/licenses/LICENSE"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "altgraph",
+      "version": "0.17.5",
+      "license_expression": "",
+      "license_declared": "MIT",
+      "notice_files": [
+        "runtime/Lib/site-packages/altgraph-0.17.5.dist-info/LICENSE"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "certifi",
+      "version": "2026.10.23",
+      "license_expression": "",
+      "license_declared": "MPL-2.0",
+      "notice_files": [
+        "runtime/Lib/site-packages/certifi-2026.10.23.dist-info/licenses/LICENSE"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "cffi",
+      "version": "2.1.1",
+      "license_expression": "MIT-0",
+      "license_declared": "",
+      "notice_files": [
+        "runtime/Lib/site-packages/cffi-2.1.1.dist-info/licenses/LICENSE"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "charset-normalizer",
+      "version": "3.5.2",
+      "license_expression": "",
+      "license_declared": "MIT",
+      "notice_files": [
+        "runtime/Lib/site-packages/charset_normalizer-3.5.2.dist-info/licenses/LICENSE"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "colorama",
+      "version": "0.4.6",
+      "license_expression": "",
+      "license_declared": "",
+      "notice_files": [
+        "runtime/Lib/site-packages/colorama-0.4.6.dist-info/licenses/LICENSE.txt"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "colorlog",
+      "version": "6.12.0",
+      "license_expression": "",
+      "license_declared": "MIT License",
+      "notice_files": [
+        "runtime/Lib/site-packages/colorlog-6.12.0.dist-info/licenses/LICENSE"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "contourpy",
+      "version": "1.4.0",
+      "license_expression": "BSD-3-Clause",
+      "license_declared": "",
+      "notice_files": [
+        "runtime/Lib/site-packages/contourpy-1.4.0.dist-info/licenses/LICENSE"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "cycler",
+      "version": "0.12.1",
+      "license_expression": "",
+      "license_declared": "Copyright (c) 2015, matplotlib project\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification",
+      "notice_files": [
+        "runtime/Lib/site-packages/cycler-0.12.1.dist-info/LICENSE"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "flatbuffers",
+      "version": "25.12.19",
+      "license_expression": "",
+      "license_declared": "Apache 2.0",
+      "notice_files": [],
+      "review_required": true
+    },
+    {
+      "name": "fonttools",
+      "version": "4.69.1",
+      "license_expression": "",
+      "license_declared": "MIT",
+      "notice_files": [
+        "runtime/Lib/site-packages/fonttools-4.69.1.dist-info/licenses/LICENSE",
+        "runtime/Lib/site-packages/fonttools-4.69.1.dist-info/licenses/LICENSE.external"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "idna",
+      "version": "3.20",
+      "license_expression": "BSD-3-Clause",
+      "license_declared": "",
+      "notice_files": [
+        "runtime/Lib/site-packages/idna-3.20.dist-info/licenses/LICENSE.md"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "kiwisolver",
+      "version": "1.5.1",
+      "license_expression": "",
+      "license_declared": "=========================\n The Kiwi licensing terms\n=========================\nKiwi is licensed under the terms of the Modified BSD License (",
+      "notice_files": [
+        "runtime/Lib/site-packages/kiwisolver-1.5.1.dist-info/licenses/LICENSE"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "matplotlib",
+      "version": "3.11.2",
+      "license_expression": "",
+      "license_declared": "License agreement for matplotlib versions 1.3.0 and later\n =========================================================\n\n 1. This LICENSE AGREE",
+      "notice_files": [
+        "runtime/Lib/site-packages/matplotlib-3.11.2.dist-info/LICENSE",
+        "runtime/Lib/site-packages/matplotlib/mpl-data/fonts/ttf/LICENSE_DEJAVU",
+        "runtime/Lib/site-packages/matplotlib/mpl-data/fonts/ttf/LICENSE_STIX"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "mediapipe",
+      "version": "1.2.3",
+      "license_expression": "",
+      "license_declared": "Apache 2.0",
+      "notice_files": [
+        "runtime/Lib/site-packages/mediapipe-1.2.3.dist-info/licenses/LICENSE"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "mss",
+      "version": "10.2.0",
+      "license_expression": "",
+      "license_declared": "MIT License\nCopyright (c) 2013-2026, Micka\u00ebl 'Tiger-222' Schoentgen\n\nPermission is hereby granted, free of charge, to any person obtaining a",
+      "notice_files": [
+        "runtime/Lib/site-packages/mss-10.2.0.dist-info/licenses/LICENSE.txt"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "numpy",
+      "version": "2.5.4",
+      "license_expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "license_declared": "",
+      "notice_files": [
+        "runtime/Lib/site-packages/numpy-2.5.4.dist-info/licenses/LICENSE.txt",
+        "runtime/Lib/site-packages/numpy-2.5.4.dist-info/licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt",
+        "runtime/Lib/site-packages/numpy-2.5.4.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING",
+        "runtime/Lib/site-packages/numpy-2.5.4.dist-info/licenses/numpy/_core/src/highway/LICENSE",
+        "runtime/Lib/site-packages/numpy-2.5.4.dist-info/licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+        "runtime/Lib/site-packages/numpy-2.5.4.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+        "runtime/Lib/site-packages/numpy-2.5.4.dist-info/licenses/numpy/_core/src/umath/svml/LICENSE",
+        "runtime/Lib/site-packages/numpy-2.5.4.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md",
+        "runtime/Lib/site-packages/numpy-2.5.4.dist-info/licenses/numpy/linalg/lapack_lite/LICENSE.txt",
+        "runtime/Lib/site-packages/numpy-2.5.4.dist-info/licenses/numpy/ma/LICENSE",
+        "runtime/Lib/site-packages/numpy-2.5.4.dist-info/licenses/numpy/random/LICENSE.md",
+        "runtime/Lib/site-packages/numpy-2.5.4.dist-info/licenses/numpy/random/src/distributions/LICENSE.md",
+        "runtime/Lib/site-packages/numpy-2.5.4.dist-info/licenses/numpy/random/src/mt19937/LICENSE.md",
+        "runtime/Lib/site-packages/numpy-2.5.4.dist-info/licenses/numpy/random/src/pcg64/LICENSE.md",
+        "runtime/Lib/site-packages/numpy-2.5.4.dist-info/licenses/numpy/random/src/philox/LICENSE.md",
+        "runtime/Lib/site-packages/numpy-2.5.4.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md",
+        "runtime/Lib/site-packages/numpy-2.5.4.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md",
+        "runtime/Lib/site-packages/numpy/_core/include/numpy/random/LICENSE.txt",
+        "runtime/Lib/site-packages/numpy/ma/LICENSE",
+        "runtime/Lib/site-packages/numpy/random/LICENSE.md"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "omegaconf",
+      "version": "2.4.0",
+      "license_expression": "",
+      "license_declared": "",
+      "notice_files": [
+        "runtime/Lib/site-packages/omegaconf-2.4.0.dist-info/licenses/ATTRIBUTION/LICENSE-antlr4",
+        "runtime/Lib/site-packages/omegaconf-2.4.0.dist-info/licenses/LICENSE"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "onnxruntime",
+      "version": "1.32.0",
+      "license_expression": "",
+      "license_declared": "MIT License",
+      "notice_files": [
+        "runtime/Lib/site-packages/onnxruntime/LICENSE",
+        "runtime/Lib/site-packages/onnxruntime/ThirdPartyNotices.txt"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "opencv-contrib-python",
+      "version": "5.1.0.95",
+      "license_expression": "",
+      "license_declared": "Apache 2.0",
+      "notice_files": [
+        "runtime/Lib/site-packages/cv2/LICENSE-3RD-PARTY.txt",
+        "runtime/Lib/site-packages/cv2/LICENSE.txt",
+        "runtime/Lib/site-packages/cv2/data/haarcascade_license_plate_rus_16stages.xml",
+        "runtime/Lib/site-packages/opencv_contrib_python-5.1.0.95.dist-info/LICENSE-3RD-PARTY.txt",
+        "runtime/Lib/site-packages/opencv_contrib_python-5.1.0.95.dist-info/LICENSE.txt"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "opencv-python-headless",
+      "version": "5.0.0.93",
+      "license_expression": "",
+      "license_declared": "Apache 2.0",
+      "notice_files": [
+        "runtime/Lib/site-packages/cv2/LICENSE-3RD-PARTY.txt",
+        "runtime/Lib/site-packages/cv2/LICENSE.txt",
+        "runtime/Lib/site-packages/opencv_python_headless-5.0.0.93.dist-info/LICENSE-3RD-PARTY.txt",
+        "runtime/Lib/site-packages/opencv_python_headless-5.0.0.93.dist-info/LICENSE.txt"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "packaging",
+      "version": "26.3",
+      "license_expression": "Apache-2.0 OR BSD-2-Clause",
+      "license_declared": "",
+      "notice_files": [
+        "runtime/Lib/site-packages/packaging-26.3.dist-info/licenses/LICENSE",
+        "runtime/Lib/site-packages/packaging-26.3.dist-info/licenses/LICENSE.APACHE",
+        "runtime/Lib/site-packages/packaging-26.3.dist-info/licenses/LICENSE.BSD"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "pefile",
+      "version": "2024.8.26",
+      "license_expression": "",
+      "license_declared": "MIT",
+      "notice_files": [
+        "runtime/Lib/site-packages/pefile-2024.8.26.dist-info/LICENSE"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "pillow",
+      "version": "12.3.0",
+      "license_expression": "MIT-CMU",
+      "license_declared": "",
+      "notice_files": [
+        "runtime/Lib/site-packages/pillow-12.3.0.dist-info/licenses/LICENSE"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "pip",
+      "version": "26.2.2",
+      "license_expression": "MIT",
+      "license_declared": "",
+      "notice_files": [
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/LICENSE.txt",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/cachecontrol/LICENSE.txt",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/certifi/LICENSE",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/distlib/LICENSE.txt",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/distro/LICENSE",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/idna/LICENSE.md",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/msgpack/COPYING",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/packaging/LICENSE",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/packaging/LICENSE.APACHE",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/packaging/LICENSE.BSD",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/pkg_resources/LICENSE",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/platformdirs/LICENSE",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/pygments/LICENSE",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/pyproject_hooks/LICENSE",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/requests/LICENSE",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/resolvelib/LICENSE",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/rich/LICENSE",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/tomli/LICENSE",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/tomli_w/LICENSE",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/truststore/LICENSE",
+        "runtime/Lib/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/urllib3/LICENSE.txt",
+        "runtime/Lib/site-packages/pip/_vendor/cachecontrol/LICENSE.txt",
+        "runtime/Lib/site-packages/pip/_vendor/certifi/LICENSE",
+        "runtime/Lib/site-packages/pip/_vendor/distlib/LICENSE.txt",
+        "runtime/Lib/site-packages/pip/_vendor/distro/LICENSE",
+        "runtime/Lib/site-packages/pip/_vendor/idna/LICENSE.md",
+        "runtime/Lib/site-packages/pip/_vendor/msgpack/COPYING",
+        "runtime/Lib/site-packages/pip/_vendor/packaging/LICENSE",
+        "runtime/Lib/site-packages/pip/_vendor/packaging/LICENSE.APACHE",
+        "runtime/Lib/site-packages/pip/_vendor/packaging/LICENSE.BSD",
+        "runtime/Lib/site-packages/pip/_vendor/pkg_resources/LICENSE",
+        "runtime/Lib/site-packages/pip/_vendor/platformdirs/LICENSE",
+        "runtime/Lib/site-packages/pip/_vendor/pygments/LICENSE",
+        "runtime/Lib/site-packages/pip/_vendor/pyproject_hooks/LICENSE",
+        "runtime/Lib/site-packages/pip/_vendor/requests/LICENSE",
+        "runtime/Lib/site-packages/pip/_vendor/resolvelib/LICENSE",
+        "runtime/Lib/site-packages/pip/_vendor/rich/LICENSE",
+        "runtime/Lib/site-packages/pip/_vendor/tomli/LICENSE",
+        "runtime/Lib/site-packages/pip/_vendor/tomli_w/LICENSE",
+        "runtime/Lib/site-packages/pip/_vendor/truststore/LICENSE",
+        "runtime/Lib/site-packages/pip/_vendor/urllib3/LICENSE.txt"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "protobuf",
+      "version": "7.36.2",
+      "license_expression": "",
+      "license_declared": "3-Clause BSD License",
+      "notice_files": [
+        "runtime/Lib/site-packages/protobuf-7.36.2.dist-info/LICENSE"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "pyclipper",
+      "version": "1.4.0",
+      "license_expression": "",
+      "license_declared": "MIT",
+      "notice_files": [
+        "runtime/Lib/site-packages/pyclipper-1.4.0.dist-info/licenses/LICENSE"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "pycparser",
+      "version": "3.12",
+      "license_expression": "BSD-3-Clause",
+      "license_declared": "",
+      "notice_files": [
+        "runtime/Lib/site-packages/pycparser-3.12.dist-info/licenses/LICENSE"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "pygame-ce",
+      "version": "2.5.8",
+      "license_expression": "",
+      "license_declared": "LGPL v2.1",
+      "notice_files": [],
+      "review_required": true
+    },
+    {
+      "name": "pyinstaller",
+      "version": "6.22.3",
+      "license_expression": "",
+      "license_declared": "GPLv2-or-later with a special exception which allows to use PyInstaller to build and distribute non-free programs (including commercial ones",
+      "notice_files": [
+        "runtime/Lib/site-packages/pyinstaller-6.22.3.dist-info/licenses/COPYING.txt"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "pyinstaller-hooks-contrib",
+      "version": "2026.9",
+      "license_expression": "",
+      "license_declared": "",
+      "notice_files": [
+        "runtime/Lib/site-packages/pyinstaller_hooks_contrib-2026.9.dist-info/licenses/LICENSE"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "pyparsing",
+      "version": "3.3.3",
+      "license_expression": "MIT",
+      "license_declared": "",
+      "notice_files": [
+        "runtime/Lib/site-packages/pyparsing-3.3.3.dist-info/licenses/LICENSE"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "pytesseract",
+      "version": "0.3.13",
+      "license_expression": "",
+      "license_declared": "Apache License 2.0",
+      "notice_files": [
+        "runtime/Lib/site-packages/pytesseract-0.3.13.dist-info/LICENSE"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "python-dateutil",
+      "version": "4.0.0",
+      "license_expression": "BSD-3-Clause",
+      "license_declared": "",
+      "notice_files": [
+        "runtime/Lib/site-packages/python_dateutil-4.0.0.dist-info/licenses/LICENSE"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "pywin32-ctypes",
+      "version": "0.2.3",
+      "license_expression": "",
+      "license_declared": "BSD-3-Clause",
+      "notice_files": [
+        "runtime/Lib/site-packages/pywin32_ctypes-0.2.3.dist-info/LICENSE.txt"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "PyYAML",
+      "version": "6.0.3",
+      "license_expression": "",
+      "license_declared": "MIT",
+      "notice_files": [
+        "runtime/Lib/site-packages/pyyaml-6.0.3.dist-info/licenses/LICENSE"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "rapidocr",
+      "version": "3.10.0",
+      "license_expression": "Apache-2.0",
+      "license_declared": "",
+      "notice_files": [
+        "runtime/Lib/site-packages/rapidocr-3.10.0.dist-info/licenses/LICENSE",
+        "runtime/Lib/site-packages/rapidocr-3.10.0.dist-info/licenses/MODEL_LICENSES.md"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "requests",
+      "version": "2.34.2",
+      "license_expression": "",
+      "license_declared": "Apache-2.0",
+      "notice_files": [
+        "runtime/Lib/site-packages/requests-2.34.2.dist-info/licenses/LICENSE",
+        "runtime/Lib/site-packages/requests-2.34.2.dist-info/licenses/NOTICE"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "setuptools",
+      "version": "84.2.1",
+      "license_expression": "MIT",
+      "license_declared": "",
+      "notice_files": [
+        "runtime/Lib/site-packages/setuptools-84.2.1.dist-info/licenses/LICENSE",
+        "runtime/Lib/site-packages/setuptools/_vendor/autocommand-2.2.2.dist-info/LICENSE",
+        "runtime/Lib/site-packages/setuptools/_vendor/backports.tarfile-1.2.0.dist-info/LICENSE",
+        "runtime/Lib/site-packages/setuptools/_vendor/importlib_metadata-8.7.1.dist-info/licenses/LICENSE",
+        "runtime/Lib/site-packages/setuptools/_vendor/jaraco.text-4.0.0.dist-info/LICENSE",
+        "runtime/Lib/site-packages/setuptools/_vendor/jaraco_context-6.1.0.dist-info/licenses/LICENSE",
+        "runtime/Lib/site-packages/setuptools/_vendor/jaraco_functools-4.4.0.dist-info/licenses/LICENSE",
+        "runtime/Lib/site-packages/setuptools/_vendor/more_itertools-10.8.0.dist-info/licenses/LICENSE",
+        "runtime/Lib/site-packages/setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE",
+        "runtime/Lib/site-packages/setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE.APACHE",
+        "runtime/Lib/site-packages/setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE.BSD",
+        "runtime/Lib/site-packages/setuptools/_vendor/platformdirs-4.4.0.dist-info/licenses/LICENSE",
+        "runtime/Lib/site-packages/setuptools/_vendor/tomli-2.4.0.dist-info/licenses/LICENSE",
+        "runtime/Lib/site-packages/setuptools/_vendor/wheel-0.46.3.dist-info/licenses/LICENSE.txt",
+        "runtime/Lib/site-packages/setuptools/_vendor/zipp-3.23.0.dist-info/licenses/LICENSE",
+        "runtime/Lib/site-packages/setuptools/config/NOTICE",
+        "runtime/Lib/site-packages/setuptools/config/_validate_pyproject/NOTICE"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "shapely",
+      "version": "2.2.0",
+      "license_expression": "BSD-3-Clause",
+      "license_declared": "",
+      "notice_files": [
+        "runtime/Lib/site-packages/shapely-2.2.0.dist-info/licenses/LICENSE.txt",
+        "runtime/Lib/site-packages/shapely-2.2.0.dist-info/licenses/LICENSE_GEOS",
+        "runtime/Lib/site-packages/shapely-2.2.0.dist-info/licenses/LICENSE_win32"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "six",
+      "version": "1.17.0",
+      "license_expression": "",
+      "license_declared": "MIT",
+      "notice_files": [
+        "runtime/Lib/site-packages/six-1.17.0.dist-info/LICENSE"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "sounddevice",
+      "version": "0.5.6",
+      "license_expression": "MIT",
+      "license_declared": "",
+      "notice_files": [
+        "runtime/Lib/site-packages/sounddevice-0.5.6.dist-info/licenses/LICENSE"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "soundfile",
+      "version": "0.14.0",
+      "license_expression": "",
+      "license_declared": "BSD 3-Clause License",
+      "notice_files": [
+        "runtime/Lib/site-packages/_soundfile_data/COPYING",
+        "runtime/Lib/site-packages/licensing/license_notes.md",
+        "runtime/Lib/site-packages/soundfile-0.14.0.dist-info/LICENSE"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "srt",
+      "version": "3.5.3",
+      "license_expression": "",
+      "license_declared": "MIT",
+      "notice_files": [
+        "app/voice_deps/srt-3.5.3.dist-info/licenses/LICENSE"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "tqdm",
+      "version": "4.70.1",
+      "license_expression": "",
+      "license_declared": "MPL-2.0 AND MIT",
+      "notice_files": [],
+      "review_required": true
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "license_expression": "PSF-2.0",
+      "license_declared": "",
+      "notice_files": [
+        "runtime/Lib/site-packages/typing_extensions-4.16.0.dist-info/licenses/LICENSE"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "tzdata",
+      "version": "2026.6",
+      "license_expression": "",
+      "license_declared": "Apache-2.0",
+      "notice_files": [
+        "runtime/Lib/site-packages/tzdata-2026.6.dist-info/licenses/LICENSE",
+        "runtime/Lib/site-packages/tzdata-2026.6.dist-info/licenses/licenses/LICENSE_APACHE"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "urllib3",
+      "version": "2.8.0",
+      "license_expression": "MIT",
+      "license_declared": "",
+      "notice_files": [
+        "runtime/Lib/site-packages/urllib3-2.8.0.dist-info/licenses/LICENSE.txt"
+      ],
+      "review_required": false
+    },
+    {
+      "name": "vosk",
+      "version": "0.3.45",
+      "license_expression": "",
+      "license_declared": "UNKNOWN",
+      "notice_files": [],
+      "review_required": true
+    },
+    {
+      "name": "websockets",
+      "version": "17.4",
+      "license_expression": "BSD-3-Clause",
+      "license_declared": "",
+      "notice_files": [
+        "app/voice_deps/websockets-17.4.dist-info/licenses/LICENSE"
+      ],
+      "review_required": false
+    }
+  ],
+  "review_missing_evidence": [
+    "flatbuffers",
+    "pygame-ce",
+    "tqdm",
+    "vosk"
+  ],
+  "separate_binary_model_assets_needing_review": [
+    "MediaPipe face_landmarker.task, full bundle (Google-hosted)",
+    "Vosk small English model and model publisher license",
+    "RapidOCR models PP-OCRv6 and ch_ppocr_mobile_v2.0_cls",
+    "Tesseract-OCR binaries, traineddata and bundled native libraries",
+    "Custom Flight Nexus images and third-party binary dependencies"
+  ]
+}

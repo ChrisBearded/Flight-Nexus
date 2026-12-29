@@ -1,0 +1,32 @@
+{
+  "title": "Flight Nexus original procedurally generated interface effects",
+  "source": "generate_beta28_original_ui_sfx.py in local installer build tools",
+  "method": "Numerical PCM synthesis from elementary sine-wave formulas; no sampled sound or third-party content",
+  "artist": "Original programming and audio synthesis for Flight Nexus",
+  "rights_note": "Created specifically as a self-contained original default sound; technical provenance record, not a legal opinion",
+  "effects": [
+    {
+      "filename": "click.wav",
+      "sample_rate_hz": 44100,
+      "duration_seconds": 0.095,
+      "encoding": "mono PCM signed 16-bit WAV",
+      "sha256": "5fa1e75f770349784670facfe3eb72c34d20b86711560920446c8e4066f6a665"
+    },
+    {
+      "filename": "activation.wav",
+      "sample_rate_hz": 44100,
+      "duration_seconds": 0.2,
+      "encoding": "mono PCM signed 16-bit WAV",
+      "sha256": "54e88eed1e258a8292eb7749e09f70fc6db3513b0de4abe4dee9804d981d31ed"
+    },
+    {
+      "filename": "confirmation_accepted.wav",
+      "sample_rate_hz": 44100,
+      "duration_seconds": 0.265,
+      "encoding": "mono PCM signed 16-bit WAV",
+      "sha256": "3257511a7f4a5ec186cdf248e73bc0294c201466cee6596b787796731cfaa804"
+    }
+  ],
+  "asset": "app/voice_module/assets/interface_sfx/confirmation_accepted.wav",
+  "notice": "Original procedural default UI sound for Flight Nexus beta 28; no third-party source sound used."
+}
