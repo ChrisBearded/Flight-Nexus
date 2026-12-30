@@ -16,7 +16,8 @@ def valid(name):
 def info(name):
  x=zipfile.ZipInfo(valid(name),DATE);x.create_system=3;x.external_attr=0o100644<<16;x.compress_type=zipfile.ZIP_DEFLATED
  return x
-def build(runtime,runtime_sha,source,manifest,wrapper,csc,out):
+def build(runtime,runtime_sha,source,manifest,wrapper,csc,out,tag):
+ if not re.fullmatch(r"v(?:0|[1-9][0-9]*)\.(?:0|[1-9][0-9]*)\.(?:0|[1-9][0-9]*)",tag):raise ValueError("Stable tag required")
  if not re.fullmatch("[0-9a-f]{64}",runtime_sha) or sha(runtime)!=runtime_sha:
   raise ValueError("Approved runtime archive checksum mismatch")
  out.mkdir(exist_ok=False,parents=True)
@@ -42,6 +43,7 @@ def build(runtime,runtime_sha,source,manifest,wrapper,csc,out):
    records[name]={"bytes":size,"sha256":h.hexdigest()}
  payload_hash=sha(payload)
  text=wrapper.read_text(encoding="utf-8-sig")
+ if f'const string Tag="{tag}";' not in text:raise ValueError("Wrapper compiled tag mismatch")
  if text.count("@PAYLOAD_SHA256@")!=1:raise ValueError("Unexpected wrapper template")
  source_out=out/"FlightNexus.PublicStable.Frozen.cs"
  source_out.write_text(text.replace("@PAYLOAD_SHA256@",payload_hash),encoding="utf-8",newline="\n")
@@ -56,7 +58,7 @@ def build(runtime,runtime_sha,source,manifest,wrapper,csc,out):
   target.write(struct.pack("<q",payload.stat().st_size))
  config=out/"Flight Nexus.exe.config"
  config.write_text('<?xml version="1.0" encoding="utf-8"?><configuration><startup><supportedRuntime version="v4.0" sku=".NETFramework,Version=v4.8"/></startup><runtime><AppContextSwitchOverrides value="Switch.System.IO.UseLegacyPathHandling=false;Switch.System.IO.BlockLongPaths=false"/></runtime></configuration>',encoding="utf-8")
- archive=out/"Flight-Nexus-v0.28.0-win64.zip"
+ archive=out/f"Flight-Nexus-{tag}-win64.zip"
  with zipfile.ZipFile(archive,"x",compression=zipfile.ZIP_DEFLATED,compresslevel=1,allowZip64=True) as z:
   for p in (exe,config):
    with p.open("rb") as inp,z.open(info(p.name),"w",force_zip64=True) as dst:shutil.copyfileobj(inp,dst,1024*1024)
@@ -74,5 +76,6 @@ if __name__=="__main__":
  p.add_argument("--wrapper",type=pathlib.Path,required=True)
  p.add_argument("--csc",type=pathlib.Path,required=True)
  p.add_argument("--out",type=pathlib.Path,required=True)
+ p.add_argument("--tag",default="v0.28.1")
  a=p.parse_args()
- build(a.runtime,a.runtime_sha256,a.source,a.source_manifest,a.wrapper,a.csc,a.out)
+ build(a.runtime,a.runtime_sha256,a.source,a.source_manifest,a.wrapper,a.csc,a.out,a.tag)

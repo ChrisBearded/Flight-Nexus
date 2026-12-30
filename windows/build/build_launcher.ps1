@@ -12,9 +12,10 @@ $mode=if($CompileFixture){'compile-fixture'}else{'build-local'}
 $out=Join-Path $here $mode
 New-Item -Type Directory -Force -Path $out|Out-Null
 $src=(Get-Content -Raw -LiteralPath (Join-Path $here 'PublicLauncher.cs')).Replace('@WRAPPER_SHA@',$ExpectedSha).Replace('@CONFIG_SHA@',$ConfigSha).Replace('@ADAPTER_SHA@',$adapterSha)
+if($src -notmatch 'const string Tag="v0\.28\.1";'){throw 'Public launcher tag mismatch'}
 $cs=Join-Path $out 'PublicLauncher.Frozen.cs'
 [System.IO.File]::WriteAllText($cs,$src,(New-Object System.Text.UTF8Encoding($false)))
-$exe=Join-Path $out 'Flight-Nexus-Setup-v0.28.0.exe'
+$exe=Join-Path $out 'Flight-Nexus-Setup-v0.28.1.exe'
 $csc=Join-Path $env:WINDIR 'Microsoft.NET\Framework64\v4.0.30319\csc.exe'
 & $csc /nologo /target:winexe /platform:x64 /optimize+ /reference:System.Windows.Forms.dll /reference:Microsoft.CSharp.dll "/resource:$wrapper,wrapper" "/resource:$config,wrapper-config" "/resource:$adapter,adapter" "/out:$exe" $cs
 if($LASTEXITCODE -ne 0){throw 'Public launcher compile failed'}

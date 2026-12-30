@@ -187,7 +187,7 @@
   {
     "entry": "app/dashboard.py",
     "bytes": 9534,
-    "sha256": "78738d558fe9e8cd7f4f74bd31bfadf559b6b0e421ad302e75d63514360e3697"
+    "sha256": "50483dd268b7f21d2e9e2da20ce588b0edc0c512d67e2d6fc52b2d0d48e8ed3a"
   },
   {
     "entry": "app/deck_joystick_bindings.py",
@@ -442,7 +442,7 @@
   {
     "entry": "app/launch_candidate.py",
     "bytes": 4238,
-    "sha256": "eb0378f17bcab436acdcd30f0c55f88b3b2c37816899f3935349d03c80e7a1dd"
+    "sha256": "de83d11e5c0b3af4ca15083ae243f599b898c03ac7c47cd665c10261a8c0f232"
   },
   {
     "entry": "app/live_palette.py",
@@ -626,8 +626,8 @@
   },
   {
     "entry": "app/updates_hotfixes_preview.py",
-    "bytes": 10180,
-    "sha256": "9a76ab93607e58efefd9b3935296a09538d36e4dbd46be34bfb9e719f733e9cc"
+    "bytes": 10359,
+    "sha256": "9934ab8b24de12ab81e2a3f3f541e79a5ba90d5326480d4d60b575feed4be5c7"
   },
   {
     "entry": "app/visual_chrome_v2.py",
