@@ -10,7 +10,7 @@ using System.Windows.Forms;
 using System.Text;
 
 class PublicLauncher {
- const string Tag="v0.28.0";
+ const string Tag="v0.28.1";
  const string WrapperSha="@WRAPPER_SHA@";
  const string ConfigSha="@CONFIG_SHA@";
  const string AdapterSha="@ADAPTER_SHA@";
@@ -111,6 +111,23 @@ class PublicLauncher {
      }
      PlainDir(root);PlainFile(marker);
      if(File.ReadAllText(marker)!=Marker)throw new IOException("Invalid public install marker.");
+     // A downloaded matching Setup is a fresh-install path, not a bootstrap
+     // migration. Any incompatible prior public layout stays byte-for-byte
+     // untouched; the user uses the installed public launcher to update.
+     bool priorBootstrap=false;
+     if(File.Exists(bootstrap)){PlainFile(bootstrap);priorBootstrap=Hash(bootstrap)!=AdapterSha;}
+     if(File.Exists(installed)){
+      PlainFile(installed);
+      priorBootstrap=priorBootstrap||(!String.Equals(Path.GetFullPath(Application.ExecutablePath),Path.GetFullPath(installed),StringComparison.OrdinalIgnoreCase)&&Hash(installed)!=Hash(Application.ExecutablePath));
+     }
+     if(Directory.Exists(versions)){
+      PlainDir(versions);
+      priorBootstrap=priorBootstrap||(!Directory.Exists(initial)&&(File.Exists(pointer)||Directory.GetDirectories(versions).Length>0));
+     }
+     if(priorBootstrap){
+      MessageBox.Show("Existing Flight Nexus public installation detected. Use its installed Start menu launcher for updates. This fresh Setup has not changed your versions, launcher or profile.","Flight Nexus",MessageBoxButtons.OK,MessageBoxIcon.Information);
+      return 0;
+     }
      Directory.CreateDirectory(versions);PlainDir(versions);
      Directory.CreateDirectory(profile);PlainDir(profile);
      Directory.CreateDirectory(initial);PlainDir(initial);

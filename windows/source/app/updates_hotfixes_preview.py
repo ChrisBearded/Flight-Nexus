@@ -117,6 +117,8 @@ class SetupNexus(Previous):
         notes.tag_configure('category',font=('Segoe UI',11,'bold'),foreground=base.CYAN,spacing1=10,spacing3=3)
         def line(text,tag=None):
             notes.insert('end',text+'\n',tag or ())
+        line('0.28.1 | Paired Flight Deck update','title')
+        line('Flight Deck v166: cargo capacity guide. Windows cockpit features are unchanged in this companion build.')
         line('Beta 43 | Cargo, Flight Assistant and Flight Deck','title')
         line('Flight Assistant: updated navigation tab, Skyline search, routing and reply pacing.')
         line('Tools: Nexus Hangar, Nexus Beacon and standalone Cargo Organizer.')

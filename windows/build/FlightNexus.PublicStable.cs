@@ -13,7 +13,7 @@ using Microsoft.Win32.SafeHandles;
 // Unsigned production-shaped prep wrapper; stable bootstrap owns app lease.
 // No direct running application launch. Verified public layout only.
 class FlightNexusPublicStable {
- const string Tag="v0.28.0";
+ const string Tag="v0.28.1";
  const string Expected="@PAYLOAD_SHA256@";
  static readonly Version MinimumRuntime=new Version(14,51,36247,0);
  static bool HasRuntime(out string installed) {

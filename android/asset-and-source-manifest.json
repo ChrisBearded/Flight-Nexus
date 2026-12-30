@@ -1,5 +1,5 @@
 {
-  "unsigned_apk_sha256": "b64e55ae4289cebe35ac93eb3abd45e49ce3d870efd26a56871699f3a21f1946",
+  "unsigned_apk_sha256": "38420a96ac0241b02181a367eb4247fbf831bb9085f9076561a987b11ae6fc45",
   "entries": [
     {
       "path": "src/AndroidGithubSource.java",
@@ -12,10 +12,10 @@
     {
       "path": "src/AndroidManifest.xml",
       "bytes": 1130,
-      "sha256": "574d55846385f1fb8ec318886789063bec214ff7335f8ede12ba38bec040f419",
+      "sha256": "74db87416907e2c3d4f9fd41abb34344940acec857fd851c8fde28d75a275b6d",
       "staged": true,
       "apk_entry_exact": null,
-      "provenance": "Exact shared tested candidate source."
+      "provenance": "Exact public v166 candidate source; Android/UI version advancement only."
     },
     {
       "path": "src/assets/alarm_loop.ogg",
@@ -323,11 +323,11 @@
     },
     {
       "path": "src/assets/mfd.html",
-      "bytes": 982169,
-      "sha256": "92e45c1719e6ab8f64e42e2b36a94876f6b187da47fda5934078ffddd4773f41",
+      "bytes": 988414,
+      "sha256": "8f17829794e512edac211ba3d6074f279cf1758a11bb9141d38ce16f2d494bd8",
       "staged": true,
       "apk_entry_exact": "assets/mfd.html",
-      "provenance": "Exact shared tested UI source; contains embedded shared interface visuals and pinned Star Citizen game data. See credits. No stock audio data URI."
+      "provenance": "Exact public v166 candidate source. Cargo iframe guide shared; no owner-specific content."
     },
     {
       "path": "src/assets/nexus_user_click.mp3",
@@ -364,10 +364,10 @@
     {
       "path": "src/DeckInterfaceUpdates.java",
       "bytes": 1408,
-      "sha256": "d97993db6b892302568d5bce0ecdedc79554752fd9e49a46e7a1768556f7effb",
+      "sha256": "cc3630f44b4b125e2fc253a698e2105bdbdad98beccaf57f5006d6cbe9a43ad2",
       "staged": true,
       "apk_entry_exact": null,
-      "provenance": "Exact shared tested candidate source."
+      "provenance": "Exact public v166 candidate source; Android/UI version advancement only."
     },
     {
       "path": "src/FlightDeckUpdatePanel.java",
@@ -539,7 +539,15 @@
       "sha256": "b30f36ba786804236a39d82f77ad0430d93074915f7d986d811d46f2ba2bddbb",
       "staged": true,
       "provenance": "Exact JVM test source; ephemeral test keypairs generated at runtime, no keys bundled."
+    },
+    {
+      "path": "tests/ExactPublicV166EnvelopeTest.java",
+      "bytes": 1900,
+      "sha256": "3ed86d9ab792147dadb04ef42ee1c48564e976a0d7b846f153d6504fdedad90d",
+      "staged": true,
+      "apk_entry_exact": null,
+      "provenance": "Public-only JVM exact signed envelope verification against synthetic release metadata; no credentials or private key."
     }
   ],
-  "comparison": "Every remaining APK member byte-identical to preceding common-tag artifact. Only three unreferenced QA HTML members removed."
+  "comparison": "Compared with exact clean signed public v164: only AndroidManifest.xml, assets/mfd.html and classes.dex changed; signature members regenerated on official signing. Every other member byte-identical. Public UI source contains the exact tested shared capacity guide, not owner material; the three visual QA HTML files remain excluded."
 }

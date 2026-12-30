@@ -1,5 +1,5 @@
 {
-  "baseline": "Public-stable v164 common stable tag source input",
+  "baseline": "Public-stable v166 common stable tag source input",
   "tool_versions": {
     "build_tools": "36.0.0",
     "platform": "android-35",
@@ -19,8 +19,8 @@
     "third-party/core-3.5.3.jar": "8d8064c1636fdaef7189dd9055c7d59950a8940a12f2293956446ec3c109fd82"
   },
   "fixture_source_sha256": {
-    "src/AndroidManifest.xml": "574d55846385f1fb8ec318886789063bec214ff7335f8ede12ba38bec040f419",
-    "src/DeckInterfaceUpdates.java": "d97993db6b892302568d5bce0ecdedc79554752fd9e49a46e7a1768556f7effb",
+    "src/AndroidManifest.xml": "74db87416907e2c3d4f9fd41abb34344940acec857fd851c8fde28d75a275b6d",
+    "src/DeckInterfaceUpdates.java": "cc3630f44b4b125e2fc253a698e2105bdbdad98beccaf57f5006d6cbe9a43ad2",
     "src/FlightDeckUpdatePanel.java": "62bca2c16377cf69cc288c68c3de0c5ca7b9b3897507e0c8f0210c6a9589c3e6",
     "src/FlightDeckUpdateReceiver.java": "81ad2c14836c91840ce8dfec86e126970b5b68bcb0e786dbe1218993ffe8fc5c",
     "src/FlightDeckUpdates.java": "d4bb944092890c5e4906a12d1763233a45347c6245ca46c54c04a8c45ebae393",
@@ -66,7 +66,7 @@
     "src/assets/fd-owner-surfaces.js": "8c6544fe2b3fd00c02d1cb6dcca236a8f2b69baa2e2b03a2aee9c0b31d6681be",
     "src/assets/fd-ship-revamp.css": "bd700e81f5bb7c4a017f9d3c63304c1058245da445401d7d069b80ad1ec1b49b",
     "src/assets/fd-ship-revamp.js": "12eb8c2712fa127eee4f9b66e6f3e9199d573a1cb2f9f9a026545d1ee77ebaee",
-    "src/assets/mfd.html": "92e45c1719e6ab8f64e42e2b36a94876f6b187da47fda5934078ffddd4773f41",
+    "src/assets/mfd.html": "8f17829794e512edac211ba3d6074f279cf1758a11bb9141d38ce16f2d494bd8",
     "src/assets/nexus_user_click.mp3": "60e089eeac138ce5301fb59dc9d649c0404a556499c8f78c15c81a7cdfde1969",
     "src/assets/onyx-exit.webp": "caf18b19dd903e155c51939e7813f573e41f26b24b3990d8dec16b9fd429e22d",
     "src/assets/onyx-listen.webp": "63c56c193ae3e84d2f3c496de56f87f13466411d2c69f80864a9567465d2bcdd",

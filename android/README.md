@@ -1,10 +1,10 @@
-# Flight Deck Android public source (v164 / 1.1.45)
+# Flight Deck Android public source (v166 / 1.1.47)
 
 This source corresponds to the exact common-tag unsigned APK, SHA-256
-`b64e55ae4289cebe35ac93eb3abd45e49ce3d870efd26a56871699f3a21f1946`.
+`38420a96ac0241b02181a367eb4247fbf831bb9085f9076561a987b11ae6fc45`.
 Package: `com.flightnexus.flightdeck`; Android 26+; target SDK 35.
-Only one stable GitHub release tag (such as `v0.28.0`) serves both platforms;
-Android versionCode 164 is independent and monotonic.
+Only one stable GitHub release tag (such as `v0.28.1`) serves both platforms;
+Android versionCode 166 is independent and monotonic.
 
 ## Build and verify
 
@@ -26,7 +26,7 @@ Android versionCode 164 is independent and monotonic.
    here. Both hashes and lengths are in asset-and-source-manifest.json.
    A different asset cannot produce the same reference hash.
 4. Run:
-   `python build.py --sdk C:/path/to/sdk --jdk C:/path/to/jdk --output out/Flight-Deck-v164-unsigned.apk`
+   `python build.py --sdk C:/path/to/sdk --jdk C:/path/to/jdk --output out/Flight-Deck-v166-unsigned.apk`
    The recipe produces a deterministic unsigned, aligned APK. It refuses
    overwrite and mismatched inputs. Official signing uses an existing
    maintainer-controlled app signing key and is not part of the public source
@@ -75,4 +75,4 @@ No private channel fallback, automatic UI cache activation, forced restart or
 app-managed downgrade. Mock transport and JVM verifier checks do not substitute
 for real signed Android device installation or live GitHub TLS testing.
 
-The three unreferenced visual QA HTML pages were omitted from both final APK and source; every remaining ZIP member is byte-identical to the preceding tested common-tag build.
+The three unreferenced visual QA HTML pages remain excluded. Compared with clean public v164, only Android manifest, bundled cargo HTML and compiled native code (bundled UI version) differ. The collapsible crate capacity guide uses actual feasible empty-grid counts for all seven sizes; contracts and placed cargo are unaffected. Counts are estimates, not global packing maxima.

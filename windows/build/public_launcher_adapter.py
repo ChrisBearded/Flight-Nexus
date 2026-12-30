@@ -9,7 +9,7 @@ def main():
     from tkinter import messagebox
     local=Path(os.environ["LOCALAPPDATA"])
     root=local/"FlightNexusPublic"
-    base=root/"versions"/"v0.28.0"/"payload"
+    base=root/"versions"/"v0.28.1"/"payload"
     # The signed installer supplies this immutable bootstrap path, not prefs.
     sys.path[:0]=[str(base/"app"),str(base/"companion-deps")]
     from public_bootstrap import make_transaction, normal_open, valid_health
