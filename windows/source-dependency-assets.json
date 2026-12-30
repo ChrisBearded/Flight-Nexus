@@ -770,7 +770,7 @@
       "sha256": "d4dff8208e14ddc8c65bda56dfaab2556faf04692f55f43852432b59444b4682",
       "provenance": "exact public-shaped beta43 fixture",
       "disposition": "source or notice copied",
-      "staged_sha256": "d4dff8208e14ddc8c65bda56dfaab2556faf04692f55f43852432b59444b4682",
+      "staged_sha256": "50483dd268b7f21d2e9e2da20ce588b0edc0c512d67e2d6fc52b2d0d48e8ed3a",
       "rights_status": "review_required"
     },
     {
@@ -1746,7 +1746,7 @@
       "provenance": "exact public-shaped beta43 fixture",
       "local_patch": "public provider, exact planned stable version; safe launch guard retained",
       "disposition": "source or notice copied",
-      "staged_sha256": "64979f89d2526b6b6e0aad380d0d69b8e83b48392c3ee7feda226d4b09c0d9b4",
+      "staged_sha256": "de83d11e5c0b3af4ca15083ae243f599b898c03ac7c47cd665c10261a8c0f232",
       "rights_status": "review_required"
     },
     {
@@ -2180,7 +2180,7 @@
       "sha256": "9a76ab93607e58efefd9b3935296a09538d36e4dbd46be34bfb9e719f733e9cc",
       "provenance": "exact public-shaped beta43 fixture",
       "disposition": "source or notice copied",
-      "staged_sha256": "9a76ab93607e58efefd9b3935296a09538d36e4dbd46be34bfb9e719f733e9cc",
+      "staged_sha256": "9934ab8b24de12ab81e2a3f3f541e79a5ba90d5326480d4d60b575feed4be5c7",
       "rights_status": "review_required"
     },
     {
