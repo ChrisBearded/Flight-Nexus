@@ -22,6 +22,20 @@ main{padding-top:12px}.kicker{display:none}h1{font-size:clamp(25px,4vw,38px)}@me
 .catAreas button[aria-pressed="true"]{border-color:#83eafa}
 #cargoViewControls[hidden],#shipDetails[hidden],#shipMap[hidden]{display:none!important}
 .autoPack{white-space:nowrap}.deliveryActions{flex-wrap:wrap}.packPreview{border:1px solid var(--edge);padding:10px;border-radius:10px;margin-top:8px}.packPreview button{margin:4px 6px 0 0}.packTip{color:var(--muted);display:block;margin-top:6px}
+
+.sceneZone{grid-column:1/-1}.pairedRows{display:grid;gap:16px;margin:12px 0}.pairedRow{display:grid;grid-template-columns:minmax(0,1fr) minmax(24px,9%) minmax(0,1fr);align-items:stretch;gap:5px}.pairedBay{min-width:0;border:1px solid #355670;border-radius:10px;padding:7px}.pairedBay h4{font-size:14px;color:var(--cyan);margin:0;text-align:center}.sceneDivider{border:1px dashed #6d8292;border-radius:6px;background:repeating-linear-gradient(135deg,#1d2935 0 7px,#344251 7px 8px);display:grid;place-items:center;color:#c4d0db;overflow:hidden}.sceneDivider span{writing-mode:vertical-rl;font-size:12px}.sceneLegend{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0;color:var(--muted);font-size:13px}.sceneLegend span{border:1px solid var(--edge);padding:5px 8px;border-radius:7px}.sceneZone .grid{max-width:100%;margin:8px auto}
+.capacityGuide{margin-top:12px;padding:10px;border:1px solid var(--edge);border-radius:12px;background:rgba(13,29,44,.65);min-width:0}
+ .capacityGuide summary{font-weight:700;color:var(--accent,#72e5ec);cursor:pointer;padding:5px 2px;overflow-wrap:normal}
+ .capacityScopes{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+ .capacityScopes button{min-width:0;overflow-wrap:anywhere;white-space:normal;font-size:clamp(.72rem,1.7vw,.9rem);line-height:1.2}
+ .capacityTitle{margin:8px 0;font-weight:650;overflow-wrap:anywhere}
+ .capacityTable table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:clamp(.68rem,1.7vw,.9rem);table-layout:fixed}
+ .capacityTable th,.capacityTable td{padding:6px 3px;border-bottom:1px solid var(--edge);text-align:right;overflow-wrap:normal}
+ .capacityTable th:first-child,.capacityTable td:first-child{text-align:left}
+ .capacityTable th{font-weight:650;color:var(--muted);white-space:normal;line-height:1.12}
+ .capacityTable td{white-space:nowrap}
+ #capacityGuideNote{line-height:1.35;margin:8px 0 0}
+ 
 </style>
 <main><header><div><p class="kicker">FLIGHT NEXUS / CARGO MFD</p><h1>Nexus Cargo Organizer</h1><p class="sub">Pick a ship, then build its cargo manifest.</p></div><span class="badge">Interactive concept</span></header>
 <nav class="phoneNav" aria-label="Cargo organizer sections"><button type="button" data-jump="manifest-panel" aria-controls="manifest-panel">Contracts</button><button type="button" data-jump="cargo-layout" aria-controls="cargo-layout">Cargo layout</button></nav>
@@ -35,6 +49,12 @@ main{padding-top:12px}.kicker{display:none}h1{font-size:clamp(25px,4vw,38px)}@me
 <section class="panel" id="cargo-layout" tabindex="-1" aria-labelledby="cargo-heading"><div class="bar"><h2 id="cargo-heading">Cargo layout</h2><div class="tools" id="cargoViewControls" hidden><button id="top" aria-pressed="true">Top view</button><button id="iso" aria-pressed="false">3D view</button></div></div>
 <div class="map" id="shipMap" hidden aria-label="Ship zones from bow to stern"><span>BOW</span><div><strong>Middle bay</strong><strong>Rear bay</strong></div><span>STERN</span></div>
 <div class="shipBar" id="bayPicker" hidden><div class="shipPicker"><label for="bayPickerBtn" id="bayPickerLabel">Cargo grid</label><select id="baySelect" hidden></select><button type="button" id="bayPickerBtn" class="mfdPickerButton" aria-expanded="false" aria-controls="bayOptions">Choose cargo grid</button><div id="bayOptions" class="pickerOptions mfdPickerOptions" aria-label="Cargo grids" hidden></div></div><p class="sub">Individual grid view. Position and orientation on the hull are not shown.</p></div>
+<details id="capacityGuide" class="capacityGuide"><summary>Crate capacity guide</summary>
+<p id="capacityGuideHint" class="sub">Select a ship to see feasible crate counts.</p>
+<div id="capacityGuideScopes" class="capacityScopes" role="group" aria-label="Capacity guide scope" hidden></div>
+<div id="capacityGuideTable" class="capacityTable" hidden></div>
+<p id="capacityGuideNote" class="sub" hidden>Empty cargo grids, one crate size at a time. Counts are feasible packing estimates, not guaranteed maxima. Unused SCU is remaining grid volume, not a promise that any larger crate fits. Existing contracts and cargo are untouched.</p>
+</details>
 <aside class="crateDock" id="crateDock" aria-label="Selected crate controls" hidden><div id="selection"></div><div id="dockSizes" class="dockSizes" aria-label="Unloaded crate sizes" hidden></div><div class="tools" id="placementTools"><button id="rotate">Rotate crate</button><button id="confirmPlace" disabled>Place crate</button><button id="remove" hidden>Return to tray</button><button id="cancel">Cancel</button></div><p id="dockStatus" aria-hidden="true"></p></aside>
 <p id="status" class="status" role="status">Select a ship to see its cargo layout.</p><div class="zones" id="zones"></div></section></div>
 <footer>Grid dimensions (width × depth × height): SCUnpacked 5.0.0-LIVE.13486822 ship data (129 cargo profiles). Grids are schematic, not a flight-availability list. Suggestions: UEX LIVE commodity catalog. Browse suggestions: 5.0 LIVE freight elevators and cargo loading docks. This preview resets on refresh. Lane widths and bay spacing are schematic. Placement checks grid geometry, not physical door clearance or in-game snap behavior.</footer><div id="dragGhost" aria-hidden="true" hidden></div></main>
@@ -148,15 +168,68 @@ const Cargo=(()=>{
   }
   return {placed,left:pending.length};
  }
- return {sizes,bays,contract,addCrates,seed,width,dims,key,voxels,occupied,canRemove,check,autoPack};
+ function capacityGuide(layout){
+  const total=layout.reduce((n,g)=>n+Array.from({length:g.cols},(_,x)=>width(x,g)?g.depth*g.height:0).reduce((a,b)=>a+b,0),0);
+  function pack(scu,reverse,transpose){
+   const occ=new Map(), placed=[], shapes=dims(scu,false)[0]===dims(scu,false)[1]?[false]:reverse?[true,false]:[false,true];
+   for(const [b,g] of layout.entries()){
+    for(let z=0;z<g.height;z++){
+     const outer=transpose?g.cols:g.depth,inner=transpose?g.depth:g.cols;
+     for(let a=0;a<outer;a++)for(let c=0;c<inner;c++){
+      const x=transpose?a:c,y=transpose?c:a;
+      if(!width(x,g)||occ.has(key(b,x,y,z))||(z&&!occ.has(key(b,x,y,z-1))))continue;
+      const p={id:'capacity-'+placed.length,scu,spot:null};
+      for(const r of shapes){
+       const spot={b,x,y,z,r};
+       if(check(p,spot,occ,layout))continue;
+       for(const v of voxels(spot,scu))occ.set(v.k,{p});
+       placed.push(spot);break;
+      }
+     }
+    }
+   }
+   return placed;
+  }
+  return {total,rows:Object.keys(sizes).map(Number).map(scu=>{
+   // Deterministic first-fit, test both rotation preferences and scan orders;
+   // choose an actual feasible count, not a theoretical or guaranteed optimum.
+   let best=[];
+   for(const reverse of [false,true])for(const transpose of [false,true]){
+    const p=pack(scu,reverse,transpose);if(p.length>best.length)best=p;
+   }
+   return {scu,count:best.length,used:best.length*scu,left:total-best.length*scu,spots:best};
+  })};
+ }
+ return {sizes,bays,contract,addCrates,seed,width,dims,key,voxels,occupied,canRemove,check,autoPack,capacityGuide};
 })();
 if(typeof module!=='undefined')module.exports=Cargo;
 
 'use strict';
-const {sizes,bays:starlancerBays,contract,addCrates,width,dims,key,voxels,occupied,canRemove,check,autoPack}=Cargo;
+const {sizes,bays:starlancerBays,contract,addCrates,width,dims,key,voxels,occupied,canRemove,check,autoPack,capacityGuide}=Cargo;
 const $=id=>document.getElementById(id), make=(tag,text='')=>{const e=document.createElement(tag);e.textContent=text;return e;};
 const button=(text,fn,pressed)=>{const e=make('button',text);e.type='button';e.onclick=fn;if(pressed!==undefined)e.setAttribute('aria-pressed',pressed);return e;};
 let plan=[],active=null,picked=null,rotation=false,target=null,view='top',layers=[0,0],highlight=false,map,editing=null,editMode='new',editResource=null,batch=null,batchResource=null,dockOpen=false,deliveryUndo=null,deliverySequence=0;
+function cargoPairScene(id,layout){
+ const rows=({
+  drak_ironclad:[[0,1],[2,3]],
+  drak_ironclad_assault:[[0,1]],
+  rsi_polaris:[[0,1]]
+ })[id];
+ if(!rows)return null;
+ const segments=[],dividers=[],gap=2,rowGap=3;
+ let y=0,cols=0,height=0;
+ for(const row of rows){
+  let x=0,depth=Math.max(...row.map(b=>layout[b].depth));
+  row.forEach((b,i)=>{
+   const g=layout[b];
+   if(i){dividers.push({x,y,w:gap,d:depth});x+=gap;}
+   segments.push({b,x,y,w:g.cols,d:g.depth,h:g.height});
+   x+=g.cols;height=Math.max(height,g.height);
+  });
+  cols=Math.max(cols,x);y+=depth+rowGap;
+ }
+ return {rows,segments,dividers,cols,depth:y-rowGap,height};
+}
 const MAX='misc_starlancer_max';
 const isCarrack=id=>id==='anvl_carrack'||id==='anvl_carrack_expedition';
 const isCaterpillar=id=>/^drak_caterpillar(?:_pirate)?$/.test(id);
@@ -429,37 +502,43 @@ function top(b,bay){
  }
  return box;
 }
-function iso(b,bay){
+function iso(b,bay,scene=null){
+ const parts=scene?.segments??[{b,x:0,y:0,w:bay.cols,d:bay.depth,h:bay.height}];
+ const total=scene??{cols:bay.cols,depth:bay.depth,height:bay.height};
  const cam=bayCamera(b),angle=cam.angle??0,t=angle*Math.PI/180;
  const cs=Math.abs(Math.cos(t))<1e-9?0:Math.cos(t),sn=Math.abs(Math.sin(t))<1e-9?0:Math.sin(t);
  const rotate=(x,y)=>[x*cs+y*sn,y*cs-x*sn];
- const corners=[[0,0],[bay.cols,0],[bay.cols,bay.depth],[0,bay.depth]].map(([x,y])=>rotate(x,y));
+ const corners=[[0,0],[total.cols,0],[total.cols,total.depth],[0,total.depth]].map(([x,y])=>rotate(x,y));
  const left=Math.min(...corners.map(p=>p[0])),back=Math.min(...corners.map(p=>p[1]));
  const cols=Math.max(...corners.map(p=>p[0]))-left,depth=Math.max(...corners.map(p=>p[1]))-back;
  const xy=(x,y)=>{const [rx,ry]=rotate(x,y);return [rx-left,ry-back];};
- const cameraPoint=(x,y,z=0)=>[24+depth*14+28*x-14*y,24+bay.height*18+10*x+11*y-18*z];
+ const cameraPoint=(x,y,z=0)=>[24+depth*14+28*x-14*y,24+total.height*18+10*x+11*y-18*z];
  const q=(x,y,z=0)=>cameraPoint(...xy(x,y),z);
  const polygon=(pts,color,a,attrs,project)=>'<polygon points="'+pts.map(p=>project(...p).join(',')).join(' ')+'" fill="'+color+'" stroke="#53718c" opacity="'+a+'" '+attrs+'/>';
  const poly=(pts,c,a=1,attrs='')=>polygon(pts,c,a,attrs,q);
 
  const top=(x,y,w,d,h=0)=>[[x,y,h],[x+w,y,h],[x+w,y+d,h],[x,y+d,h]];
- const sceneRatio=(50+depth*14+cols*28)/(45+bay.height*18+cols*10+depth*11);
- let html='<svg class="iso" role="img" aria-label="'+bay.name+' stacked crates, viewpoint '+angle+' degrees" viewBox="0 0 '+(50+depth*14+cols*28)+' '+(45+bay.height*18+cols*10+depth*11)+'">';
- const layer=layers[b];
- for(let x=0;x<bay.cols;x++)for(let y=0;y<bay.depth;y++){
-  html+=poly(top(x,y,1,1,0),width(x,bay)?'#213c53':bay.walkway?'#65452c':b?'#51412a':'#0e1c2a');
+ const sceneRatio=(50+depth*14+cols*28)/(45+total.height*18+cols*10+depth*11);
+ let html='<svg class="iso" role="img" aria-label="'+bay.name+' stacked crates, viewpoint '+angle+' degrees" viewBox="0 0 '+(50+depth*14+cols*28)+' '+(45+total.height*18+cols*10+depth*11)+'">';
+ if(scene)html+='<defs><pattern id="cargoGap" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#394653"/><path d="M0 7L7 0" stroke="#667786"/></pattern></defs>';
+ for(const part of parts){
+  const g=bays[part.b];
+  for(let x=0;x<g.cols;x++)for(let y=0;y<g.depth;y++)
+   html+=poly(top(part.x+x,part.y+y,1,1,0),width(x,g)?'#213c53':g.walkway?'#65452c':part.b?'#51412a':'#0e1c2a');
+  if(g.walkway){
+   const [wx,wy]=q(part.x+g.walkway.from+.5,part.y+g.depth/2,0.05);
+   html+='<text x="'+wx+'" y="'+wy+'" font-size="7" fill="#ffe1a8" text-anchor="middle" pointer-events="none">WALKWAY</text>';
+  }
  }
- if(bay.walkway){
-  const [wx,wy]=q(bay.walkway.from+.5,bay.depth/2,0.05);
-  html+='<text x="'+wx+'" y="'+wy+'" font-size="7" fill="#ffe1a8" text-anchor="middle" pointer-events="none">WALKWAY</text>';
- }
- const cargo=plan.flatMap(c=>c.crates.filter(p=>p.spot?.b===b).map(p=>({p,c})));
+ for(const gap of scene?.dividers??[])html+=poly(top(gap.x,gap.y,gap.w,gap.d,0),'url(#cargoGap)',1);
+ const byBay=new Map(parts.map(p=>[p.b,p]));
+ const cargo=plan.flatMap(c=>c.crates.filter(p=>byBay.has(p.spot?.b)).map(p=>({p,c})));
  const cameraDepth=(x,y)=>{const [rx,ry]=xy(x,y);return rx*10+ry*11;};
  const nearX=10*cs-11*sn>=0,nearY=10*sn+11*cs>=0;
- const depthOf=i=>{const p=i.p,[w,d]=dims(p.scu,p.spot.r);return cameraDepth(p.spot.x+w/2,p.spot.y+d/2);};
+ const depthOf=i=>{const p=i.p,[w,d]=dims(p.scu,p.spot.r);const part=byBay.get(p.spot.b);return cameraDepth(part.x+p.spot.x+w/2,part.y+p.spot.y+d/2);};
  cargo.sort((a,b)=>depthOf(a)-depthOf(b)||a.p.spot.z-b.p.spot.z);
  for(const {p,c} of cargo){
-  let {x,y,z,r}=p.spot;const [w,d,h]=dims(p.scu,r),a=x+w-.05,f=y+d-.05,l=z+h,opacity=highlight&&active!==c.id?.22:1;x+=.05;y+=.05;
+  let {x,y,z,r}=p.spot;const part=byBay.get(p.spot.b);x+=part.x;y+=part.y;const [w,d,h]=dims(p.scu,r),a=x+w-.05,f=y+d-.05,l=z+h,opacity=highlight&&active!==c.id?.22:1;x+=.05;y+=.05;
   const sx=nearX?a:x,sy=nearY?f:y;
   html+='<g class="isoCrate'+(p.id===picked?' pickedIso':'')+'" data-crate="'+p.id+'">';
   html+=poly([[x,sy,z],[a,sy,z],[a,sy,l],[x,sy,l]],resourceOf(c,p).color,opacity*.64);
@@ -471,13 +550,20 @@ function iso(b,bay){
  // Draw the working plane last: the selected landing cells must remain visible
  // and hittable even if crate faces cover the same projected screen area.
  html+='<g class="workPlane">';
- for(let x=0;x<bay.cols;x++)for(let y=0;y<bay.depth;y++){
-  if(!width(x,bay))continue;
-  const present=map.has(key(b,x,y,layer)),supported=layer===0||map.has(key(b,x,y,layer-1));
-  const kind=present?'occupied':supported?(layer===0?'floor':'support'):'floating';
-  html+=poly(top(x,y,1,1,layer),'#1f876f',1,'class="planeCell '+kind+'" data-cell="'+key(b,x,y,layer)+'"');
+ for(const part of parts){
+  const g=bays[part.b],layer=layers[part.b];
+  for(let x=0;x<g.cols;x++)for(let y=0;y<g.depth;y++){
+   if(!width(x,g))continue;
+   const present=map.has(key(part.b,x,y,layer)),supported=layer===0||map.has(key(part.b,x,y,layer-1));
+   const kind=present?'occupied':supported?(layer===0?'floor':'support'):'floating';
+   html+=poly(top(part.x+x,part.y+y,1,1,layer),'#1f876f',1,'class="planeCell '+kind+'" data-cell="'+key(part.b,x,y,layer)+'"');
+  }
  }
  html+='</g>';
+ if(scene)for(const part of parts){
+  const [tx,ty]=q(part.x+part.w/2,part.y+part.d/2,part.h+.5);
+  html+='<g pointer-events="none"><rect x="'+(tx-16)+'" y="'+(ty-12)+'" width="32" height="20" rx="5" fill="#0b1826" stroke="#73e7ef"/><text x="'+tx+'" y="'+(ty+2)+'" fill="#73e7ef" text-anchor="middle" font-size="12">G'+(part.b+1)+'</text></g>';
+ }
  const e=make('div');e.className='isoSurface';e.innerHTML=html+'</svg>';
  e.style.setProperty('--gridZoom',cam.zoom);e.style.setProperty('--gridSceneRatio',sceneRatio);
  e.onscroll=()=>{cam.left=e.scrollLeft;cam.top=e.scrollTop;};
@@ -502,14 +588,14 @@ function iso(b,bay){
   };
   node.onpointerdown=event=>{
    if(cam.panMode||event.pointerType==='touch')return;
-   const hit=crateHit(event);if(hit){const {x,y,z}=hit.p.spot;beginDrag(event,hit,b,x,y,z,e);}
+   const hit=crateHit(event);if(hit){const {x,y,z}=hit.p.spot;beginDrag(event,hit,hit.p.spot.b,x,y,z,e);}
   };
  }
  for(const node of e.querySelectorAll('[data-crate]')){
   const hit=cargo.find(i=>i.p.id===node.dataset.crate);if(!hit)continue;
   const {x,y,z}=hit.p.spot;
   node.setAttribute('aria-label',resourceLabel(hit.c,hit.p)+' '+resourceOf(hit.c,hit.p).name+', '+hit.p.scu+' SCU');
-  node.onpointerdown=event=>{if(!cam.panMode&&event.pointerType!=='touch')beginDrag(event,hit,b,x,y,z,e);};
+  node.onpointerdown=event=>{if(!cam.panMode&&event.pointerType!=='touch')beginDrag(event,hit,hit.p.spot.b,x,y,z,e);};
   node.onclick=()=>{if(!cam.panMode)select(hit.c,hit.p);};
  }
  // Handle touchscreen contacts directly on the containing element. SVG groups
@@ -523,7 +609,7 @@ function iso(b,bay){
   if(cam.panMode){pan={id:t.identifier,x:t.clientX,y:t.clientY,left:e.scrollLeft,top:e.scrollTop};return;}
   const hit=crateHit(event,t.clientX,t.clientY);if(!hit)return;
   const {x,y,z}=hit.p.spot;
-  touchId=t.identifier;beginDrag(touchEvent(t),hit,b,x,y,z);
+  touchId=t.identifier;beginDrag(touchEvent(t),hit,hit.p.spot.b,x,y,z);
  },{passive:true});
  e.addEventListener('touchmove',event=>{
   if(pan){
@@ -560,6 +646,7 @@ function iso(b,bay){
  return e;
 }
 function renderZones(){
+ renderCapacityGuide();
  $('zones').classList.toggle('aiming',!!ship&&!!current().p);$('zones').replaceChildren();
  if(isCaterpillar(ship)){
   const nav=make('section');nav.className='catOverview';
@@ -575,19 +662,38 @@ function renderZones(){
   }
   nav.append(tabs);$('zones').append(nav);
  }
+ const pair=ship?cargoPairScene(ship,bays):null, members=new Set(pair?.segments.map(p=>p.b)??[]);
  bays.forEach((bay,b)=>{
-  if(ship!==MAX&&b!==(isCaterpillar(ship)?catGrid:shownBay)&&!(isCarrack(ship)&&b===shownBay+1))return;
-  const box=make('section');box.className='zone';
-  const h=make('header'),n=plan.flatMap(c=>c.crates).filter(p=>p.spot?.b===b).reduce((n,p)=>n+p.scu,0);
-  h.append(make('h3',bay.name),make('small',n+' / '+bay.capacity+' SCU'));box.append(h,make('p',bay.caption));
+  const group=pair&&b===pair.segments[0].b?pair:null;
+  if(members.has(b)&&!group)return;
+  if(!pair&&ship!==MAX&&b!==(isCaterpillar(ship)?catGrid:shownBay)&&!(isCarrack(ship)&&b===shownBay+1))return;
+  const indices=group?group.segments.map(p=>p.b):[b];
+  const box=make('section');box.className=group?'zone sceneZone':'zone';
+  const h=make('header'),n=plan.flatMap(c=>c.crates).filter(p=>indices.includes(p.spot?.b)).reduce((n,p)=>n+p.scu,0);
+  const capacity=indices.reduce((n,i)=>n+bays[i].capacity,0);
+  h.append(make('h3',group?'Combined cargo grids':bay.name),make('small',n+' / '+capacity+' SCU'));
+  box.append(h,make('p',group?'Center divider is non-cargo space; spacing is schematic.':bay.caption));
+  if(group){const legend=make('div');legend.className='sceneLegend';
+   for(const i of indices)legend.append(make('span','Grid '+(i+1)+' · '+bays[i].capacity+' SCU'));box.append(legend);}
   {
    const controls=make('div');controls.className='tools layers';
-   for(let z=0;z<bay.height;z++)controls.append(button(z===0?'Layer 1 · Floor':'Layer '+(z+1),()=>{layers[b]=z;target=null;renderZones();say(bay.name+', layer '+(z+1)+'.');},layers[b]===z));
+   for(let z=0;z<(group?group.height:bay.height);z++)controls.append(button(z===0?'Layer 1 · Floor':'Layer '+(z+1),()=>{for(const i of indices)layers[i]=Math.min(z,bays[i].height-1);target=null;renderZones();say((group?'Combined grids':bay.name)+', layer '+(z+1)+'.');},layers[b]===z));
    const z=layers[b],legend=make('p',z===0?'Layer 1: ship floor.':'Layer '+(z+1)+': outlined cells have cargo underneath. The whole box must be supported.');
    legend.className='layerGuide';box.append(controls);
-   if(view==='top')box.append(top(b,bay));
+   if(view==='top'){
+    if(group){
+     const rows=make('div');rows.className='pairedRows';
+     for(const pair of group.rows){
+      const row=make('div');row.className='pairedRow';
+      pair.forEach((i,j)=>{
+       if(j){const gap=make('div');gap.className='sceneDivider';gap.append(make('span','Non-cargo gap'));row.append(gap);}
+       const part=make('div');part.className='pairedBay';part.append(make('h4','Grid '+(i+1)),top(i,bays[i]));row.append(part);
+      });rows.append(row);
+     }box.append(rows);
+    }else box.append(top(b,bay));
+   }
    else{
-    let surface=iso(b,bay);box.append(surface);box.restoreCargoCamera=()=>surface.restoreCargoCamera();
+    let surface=iso(b,bay,group);box.append(surface);box.restoreCargoCamera=()=>surface.restoreCargoCamera();
     const cam=bayCamera(b),zoom=make('div'),label=make('output');zoom.className='tools zoomTools';
     function resize(next){
      cam.zoom=Math.max(1,Math.min(2.5,next));
@@ -603,7 +709,7 @@ function renderZones(){
     function rotateView(value,narrate=false){
      cam.angle=Math.max(0,Math.min(360,Number(value)));angle.value=String(cam.angle);degree.textContent=cam.angle+'°';
      cam.left=cam.top=0;target=null;
-     const next=iso(b,bay);surface.replaceWith(next);surface=next;surface.restoreCargoCamera();updateTarget();
+     const next=iso(b,bay,group);surface.replaceWith(next);surface=next;surface.restoreCargoCamera();updateTarget();
      if(narrate)say('Turned the view. Cargo placement is unchanged.');
     }
     angle.oninput=()=>rotateView(angle.value);
@@ -637,12 +743,48 @@ function paintBaySelection(){
  trigger.textContent=$('baySelect').selectedOptions[0]?.textContent??'Choose cargo grid';
  for(const b of $('bayOptions').querySelectorAll('button'))b.setAttribute('aria-pressed',String(Number(b.dataset.bay)===shownBay));
 }
+let capacityScope='all',capacityResults=new Map();
+function capacityScopes(){
+ const pair=ship?cargoPairScene(ship,bays):null;
+ if(pair)return [{id:'all',label:'Whole ship',layout:bays},
+  {id:'paired',label:'Combined main grids',layout:pair.segments.map(p=>bays[p.b])},
+  ...bays.map((g,i)=>({id:'bay-'+i,label:'Grid '+(i+1)+' · '+g.name,layout:[g]}))];
+ if(!ship)return [];
+ if(ship===MAX)return [{id:'all',label:'Whole ship',layout:bays},...bays.map((g,i)=>({id:'bay-'+i,label:g.name,layout:[g]}))];
+ const i=isCaterpillar(ship)?catGrid:shownBay;
+ if(isCarrack(ship))return [{id:'all',label:'Whole ship',layout:bays},{id:'current',label:'Selected pod '+(shownBay/2+1),layout:bays.slice(shownBay,shownBay+2)},{id:'side',label:'Side grids',layout:[bays[shownBay]]},{id:'additional',label:'Additional grid',layout:[bays[shownBay+1]]}];
+ return [{id:'all',label:'Whole ship',layout:bays},{id:'current',label:isCaterpillar(ship)?catName(shownBay)+' · '+bays[i].name:bays[i].name,layout:[bays[i]]}];
+}
+function renderCapacityGuide(){
+ const details=$('capacityGuide'), hint=$('capacityGuideHint'), scopes=$('capacityGuideScopes'), table=$('capacityGuideTable'), note=$('capacityGuideNote');
+ if(!details.open)return;
+ const options=capacityScopes();
+ hint.hidden=!!options.length;scopes.hidden=table.hidden=note.hidden=!options.length;
+ if(!options.length){scopes.replaceChildren();table.replaceChildren();return;}
+ if(!options.some(x=>x.id===capacityScope))capacityScope='all';
+ scopes.replaceChildren();
+ for(const item of options){const b=button(item.label,()=>{capacityScope=item.id;renderCapacityGuide();},item.id===capacityScope);b.dataset.capacityScope=item.id;scopes.append(b);}
+ const option=options.find(x=>x.id===capacityScope),cacheKey=ship+'|'+capacityScope+'|'+shownBay+'|'+catGrid;
+ let result=capacityResults.get(cacheKey);
+ if(!result){
+  // Cache only compact counts (not the virtual positions) and never use live plan occupancy.
+  const r=capacityGuide(option.layout);result={total:r.total,rows:r.rows.map(({scu,count,used,left})=>({scu,count,used,left}))};capacityResults.set(cacheKey,result);
+ }
+ table.replaceChildren();
+ const title=make('p',option.label+' · '+result.total+' SCU of cargo-grid volume');title.className='capacityTitle';table.append(title);
+ const t=make('table');t.setAttribute('aria-label','Feasible same-size crate counts');
+ const h=make('thead'),hr=make('tr');for(const label of ['Crate','Count','Used SCU','Unused SCU']){const th=make('th',label);th.scope='col';hr.append(th);}h.append(hr);t.append(h);
+ const body=make('tbody');
+ for(const {scu,count,used,left} of result.rows){const row=make('tr');row.dataset.capacitySize=scu;for(const val of [scu+' SCU',String(count),String(used),String(left)])row.append(make('td',val));body.append(row);}
+ t.append(body);table.append(t);
+}
+$('capacityGuide').addEventListener('toggle',()=>renderCapacityGuide());
 function renderShip(){
  $('shipSelect').value=ship;
  shipMenu.update(ship);
  const selected=ShipCatalog[ship];
  $('shipDetails').hidden=!selected;$('cargoViewControls').hidden=!selected;
- $('shipMap').hidden=ship!==MAX;$('bayPicker').hidden=!selected||ship===MAX;
+ $('shipMap').hidden=ship!==MAX;$('bayPicker').hidden=!selected||ship===MAX||!!cargoPairScene(ship,bays);
  if(!selected)return;
  $('shipName').textContent=selected.name;
  $('shipStats').textContent=ShipCatalog[ship].capacity+' SCU · '+(isCarrack(ship)?'3 cargo pods':isCaterpillar(ship)?'4 modules + forward bay':ShipCatalog[ship].grids.length+' cargo grids');

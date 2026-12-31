@@ -187,7 +187,7 @@
   {
     "entry": "app/dashboard.py",
     "bytes": 9534,
-    "sha256": "50483dd268b7f21d2e9e2da20ce588b0edc0c512d67e2d6fc52b2d0d48e8ed3a"
+    "sha256": "6c4c61e6918688c4e927addb90582cd60f702b3a56cb8d9ee7d161846b420de5"
   },
   {
     "entry": "app/deck_joystick_bindings.py",
@@ -442,7 +442,7 @@
   {
     "entry": "app/launch_candidate.py",
     "bytes": 4238,
-    "sha256": "de83d11e5c0b3af4ca15083ae243f599b898c03ac7c47cd665c10261a8c0f232"
+    "sha256": "f0b33bcbf69587895b69f52732e066d2c9b176576261b2366570230a37deff60"
   },
   {
     "entry": "app/live_palette.py",
@@ -626,8 +626,8 @@
   },
   {
     "entry": "app/updates_hotfixes_preview.py",
-    "bytes": 10359,
-    "sha256": "9934ab8b24de12ab81e2a3f3f541e79a5ba90d5326480d4d60b575feed4be5c7"
+    "bytes": 10345,
+    "sha256": "d4fd100d79eb228af658489c6fed862e772573088033c1f60529b8e3f8a902de"
   },
   {
     "entry": "app/visual_chrome_v2.py",
@@ -676,8 +676,8 @@
   },
   {
     "entry": "app/assets/nexus-cargo-organizer.html",
-    "bytes": 127380,
-    "sha256": "963cd94274047ca9299f7f0aceedac3449b2685c668c313c46d093a511e1c8cc"
+    "bytes": 137395,
+    "sha256": "733281b3cea83cdc699a13fd66731a04a8ad3a61649cccd815d77480c5c59cf4"
   },
   {
     "entry": "app/head_custom_v26/accela_filter_qa.py",

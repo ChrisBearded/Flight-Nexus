@@ -1,5 +1,5 @@
 {
-  "unsigned_apk_sha256": "38420a96ac0241b02181a367eb4247fbf831bb9085f9076561a987b11ae6fc45",
+  "unsigned_apk_sha256": "dc01b8ee926a57fe8bd5dc831b130c602a4babfa136c3bad75020838303f308e",
   "entries": [
     {
       "path": "src/AndroidGithubSource.java",
@@ -12,10 +12,10 @@
     {
       "path": "src/AndroidManifest.xml",
       "bytes": 1130,
-      "sha256": "74db87416907e2c3d4f9fd41abb34344940acec857fd851c8fde28d75a275b6d",
+      "sha256": "9d2b0cb9a836e94cb3c5511a282d61abfef217ed6ffcc96a1d0c9d9af1bfead3",
       "staged": true,
       "apk_entry_exact": null,
-      "provenance": "Exact public v166 candidate source; Android/UI version advancement only."
+      "provenance": "Exact public v167 candidate source for combined cargo grids and package/UI version."
     },
     {
       "path": "src/assets/alarm_loop.ogg",
@@ -323,11 +323,11 @@
     },
     {
       "path": "src/assets/mfd.html",
-      "bytes": 988414,
-      "sha256": "8f17829794e512edac211ba3d6074f279cf1758a11bb9141d38ce16f2d494bd8",
+      "bytes": 992762,
+      "sha256": "0800bbc2189ec864ab53e352fc5809648364bcb6f661b216939a49293581442f",
       "staged": true,
       "apk_entry_exact": "assets/mfd.html",
-      "provenance": "Exact public v166 candidate source. Cargo iframe guide shared; no owner-specific content."
+      "provenance": "Exact public v167 candidate source for combined cargo grids and package/UI version."
     },
     {
       "path": "src/assets/nexus_user_click.mp3",
@@ -364,10 +364,10 @@
     {
       "path": "src/DeckInterfaceUpdates.java",
       "bytes": 1408,
-      "sha256": "cc3630f44b4b125e2fc253a698e2105bdbdad98beccaf57f5006d6cbe9a43ad2",
+      "sha256": "79268be393902bcd0c224058e657a05bcd7a4a5488ce3b35edffd92e817a3f47",
       "staged": true,
       "apk_entry_exact": null,
-      "provenance": "Exact public v166 candidate source; Android/UI version advancement only."
+      "provenance": "Exact public v167 candidate source for combined cargo grids and package/UI version."
     },
     {
       "path": "src/FlightDeckUpdatePanel.java",
@@ -549,5 +549,5 @@
       "provenance": "Public-only JVM exact signed envelope verification against synthetic release metadata; no credentials or private key."
     }
   ],
-  "comparison": "Compared with exact clean signed public v164: only AndroidManifest.xml, assets/mfd.html and classes.dex changed; signature members regenerated on official signing. Every other member byte-identical. Public UI source contains the exact tested shared capacity guide, not owner material; the three visual QA HTML files remain excluded."
+  "comparison": "Public v167 uses publicly shared v166 input source. Three ship types now display paired main grids in 2D and 3D with a schematic non-cargo divider and independent placement. No private assets or updater are included."
 }

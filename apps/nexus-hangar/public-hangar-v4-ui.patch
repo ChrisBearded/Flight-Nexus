@@ -1,0 +1,64 @@
+diff --git a/dist/client/index.html b/dist/client/index.html
+index 6ec1631..b5f7ec5 100644
+--- a/dist/client/index.html
++++ b/dist/client/index.html
+@@ -1 +1 @@
+-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src data:; connect-src 'self' blob:; frame-src 'self'; worker-src 'self' blob:; manifest-src 'self'; base-uri 'none'; form-action 'none'"><meta name="theme-color" content="#090f17"><meta name="nexus-hangar-build" content="2026122905320001">
++<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src data:; connect-src 'self' blob:; frame-src 'self'; worker-src 'self' blob:; manifest-src 'self'; base-uri 'none'; form-action 'none'"><meta name="theme-color" content="#090f17"><meta name="nexus-hangar-build" content="2026123106350001">
+@@ -226,9 +226,17 @@ body[data-view=loadout] #rhs,body[data-view=weapons] #rhs{display:none}body[data
+-</head><body><main><header><span class="brand">⟡ FLIGHT NEXUS</span></header><h1>Nexus Hangar</h1><div class="dataset-badge" aria-label="Data version"><strong id="patch"></strong><small id="patchNote"></small></div>
+-<details class="pwa-access"><summary>App &amp; offline <span id="pwa-readiness" role="status">Checking offline access…</span></summary>
+-<button id="pwa-install" type="button" hidden>Install Nexus Hangar</button>
+-<button id="hangar-sound" type="button" aria-pressed="false">Button sounds: Off</button>
+-<button id="pwa-retry" type="button" hidden>Retry offline setup</button>
+-<button id="pwa-update" type="button" hidden>Apply app update</button>
+-<p id="pwa-help">Use your browser’s Install app or Add to Home Screen option. On iPhone, open this page in Safari and choose Share, then Add to Home Screen.</p>
+-<p>Builds stay in this browser. Export and import to move them between devices.</p><small>App build 6cb8468b</small>
+-</details>
++<style id="nexus-startup-card-style">
++.nexus-startup-card{position:fixed;inset:0;z-index:99999;display:grid;place-items:center;background:#080f15;pointer-events:none;animation:nexus-startup-dismiss 2.1s ease forwards}
++.nexus-startup-card img{display:block;width:min(94vw,1200px);height:auto;max-height:76vh;object-fit:contain}
++@keyframes nexus-startup-dismiss{0%,72%{opacity:1;visibility:visible}100%{opacity:0;visibility:hidden}}
++@media(prefers-reduced-motion:reduce){.nexus-startup-card{display:none;animation:none}}
++</style><style>
++.hangar-titlebar{display:flex;align-items:center;justify-content:space-between;gap:12px}
++.hangar-titlebar h1{margin-right:auto}
++#hangar-sound{display:inline-flex;align-items:center;gap:6px;flex-shrink:0;padding:5px 9px;font-size:.78rem}
++#hangar-sound[aria-pressed=false] .sound-wave,#hangar-sound[aria-pressed=true] .sound-muted{display:none}
++#hangar-sound[aria-pressed=true]{color:#8fd7ff;border-color:#4586a9}
++.pwa-actions,.pwa-footer-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
++.pwa-actions:not(:has(> :not([hidden]))),.pwa-footer-actions:not(:has(> :not([hidden]))){display:none}
++.pwa-actions{margin:4px 0 8px;font-size:.8rem}.pwa-footer-actions{margin:6px 0;font-size:.8rem}
++[hidden]{display:none!important}
++</style><style>.public-app-version{display:inline-block;margin:0 0 8px;padding:3px 8px;border:1px solid var(--l);border-radius:6px;color:#a6bbd0;font-size:.78rem;font-weight:600}</style></head><body><div class="nexus-startup-card" aria-hidden="true"><img src="./startup-hangar.webp" alt="" width="1548" height="443"></div><main><header><span class="brand">⟡ FLIGHT NEXUS</span></header><div class="hangar-titlebar"><h1>Nexus Hangar</h1><button id="hangar-sound" type="button" aria-label="Button sounds" aria-pressed="false" title="Button sounds off"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9v6h4l5 4V5L7 9H3z"/><path class="sound-wave" d="M15 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/><path class="sound-muted" d="m16 9 6 6m0-6-6 6"/></svg><span id="hangar-sound-label">Sound off</span></button></div><div class="public-app-version" aria-label="App version">App v4</div><div class="dataset-badge" aria-label="Data version"><strong id="patch"></strong><small id="patchNote"></small></div>
++<div class="pwa-actions"><span id="pwa-readiness" role="status" hidden></span><button id="pwa-retry" type="button" hidden>Retry offline setup</button><button id="pwa-update" type="button" hidden>Apply app update</button></div>
+@@ -284,0 +293,3 @@ body[data-view=loadout] #rhs,body[data-view=weapons] #rhs{display:none}body[data
++<div class="pwa-footer-actions"><button id="pwa-install" type="button" hidden>Install Nexus Hangar</button><button id="pwa-help-toggle" type="button" aria-expanded="false" aria-controls="pwa-help" hidden>Install help</button></div>
++<p id="pwa-help" hidden>Use your browser’s Install app or Add to Home Screen option. On iPhone, open this page in Safari and choose Share, then Add to Home Screen.</p>
++<p>Builds stay in this browser. Export and import to move them between devices.</p>
+@@ -1612 +1623 @@ mountHangarPickers();
+- function paint(){toggle.textContent='Button sounds: '+(enabled?'On':'Off');toggle.setAttribute('aria-pressed',String(enabled))}
++ function paint(){document.getElementById('hangar-sound-label').textContent=enabled?'Sound on':'Sound off';toggle.title='Button sounds '+(enabled?'on':'off');toggle.setAttribute('aria-pressed',String(enabled))}
+@@ -1623 +1634 @@ mountHangarPickers();
+- const readiness=document.getElementById('pwa-readiness'),install=document.getElementById('pwa-install'),help=document.getElementById('pwa-help'),retry=document.getElementById('pwa-retry'),update=document.getElementById('pwa-update');
++ const readiness=document.getElementById('pwa-readiness'),install=document.getElementById('pwa-install'),help=document.getElementById('pwa-help'),helpToggle=document.getElementById('pwa-help-toggle'),retry=document.getElementById('pwa-retry'),update=document.getElementById('pwa-update');
+@@ -1632 +1643 @@ mountHangarPickers();
+-  if(!available){readiness.textContent='Install and offline reopening require HTTPS or localhost.';return}
++  if(!available){readiness.hidden=false;readiness.textContent='Install and offline reopening require HTTPS or localhost.';return}
+@@ -1637 +1648,3 @@ mountHangarPickers();
+-  help.hidden=installed()||Boolean(promptEvent);
++  helpToggle.hidden=installed()||Boolean(promptEvent);
++  if(helpToggle.hidden){help.hidden=true;helpToggle.setAttribute('aria-expanded','false')}
++  readiness.hidden=controlled&&navigator.onLine&&!error;
+@@ -1719,0 +1733 @@ mountHangarPickers();
++ helpToggle.onclick=()=>{help.hidden=!help.hidden;helpToggle.setAttribute('aria-expanded',String(!help.hidden));};
+diff --git a/dist/client/sw.js b/dist/client/sw.js
+index f74a9c7..1222805 100644
+--- a/dist/client/sw.js
++++ b/dist/client/sw.js
+@@ -2 +2 @@
+-const VERSION='2026122905320001';
++const VERSION='2026123106350001';
+@@ -7 +7 @@ const HTML=new URL('index.html',SCOPE).href;
+-const OPTIONAL=['manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable.png','apple-touch-icon.png'];
++const OPTIONAL=['startup-hangar.webp','manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable.png','apple-touch-icon.png'];

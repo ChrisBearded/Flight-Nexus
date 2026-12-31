@@ -1,0 +1,66 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Search Star Citizen mission variants and blueprint rewards in Nexus Beacon."><title>Nexus Beacon</title><meta name="theme-color" content="#0a1118"><link rel="manifest" href="/manifest.webmanifest?v=10" crossorigin="use-credentials"><link rel="icon" type="image/png" sizes="32x32" href="/icons/beacon-32.png"><link rel="apple-touch-icon" sizes="180x180" href="/icons/beacon-apple-180.png"><meta name="apple-mobile-web-app-title" content="Beacon">
+<style>
+:root{color-scheme:dark;--ink:#e5ecf3;--dim:#a8b8c6;--accent:#70dfef;--line:#29404d;--panel:#111d26;background:#0a1118;color:var(--ink);font:16px system-ui,sans-serif}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top right,#153b49 0,transparent 49%),#0a1118;min-height:100vh}main{max-width:1060px;margin:auto;padding:28px clamp(14px,5vw,42px) 50px}header{margin-bottom:28px}.bar,.row,.meta,.switch{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.bar{justify-content:space-between;color:var(--accent);font-size:.875rem;font-weight:700;letter-spacing:.09em}.badge{border:1px solid var(--line);padding:5px 9px;border-radius:4px;color:var(--dim);letter-spacing:.04em}h1{font-size:clamp(2.5rem,8vw,4.8rem);letter-spacing:-.06em;margin:22px 0 5px;line-height:1}p{line-height:1.58}.lead{color:var(--dim);max-width:62ch}.filters,article,.empty{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}.switch{margin-bottom:14px}button,input,select{font:inherit;color:inherit;background:#0b151e;border:1px solid #416070;border-radius:7px;min-height:44px;padding:8px 12px}button,select,summary{cursor:pointer}button[aria-pressed=true]{color:#08141b;background:var(--accent);border-color:var(--accent);font-weight:700}button:hover{border-color:var(--accent)}a{color:var(--accent);text-underline-offset:3px}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid #f4c681;outline-offset:3px}.fields{display:grid;grid-template-columns:1fr 190px auto;gap:10px;align-items:end}label{display:grid;gap:6px;font-size:.9rem;color:var(--dim)}input{width:100%;min-width:0}.sub{color:var(--dim);font-size:.9rem}#results{display:grid;gap:10px}h2{font-size:1.18rem;margin:0}.meta{font-size:.875rem;color:var(--dim);margin:7px 0;gap:5px 12px}article p{margin:8px 0}details{margin-top:12px;border-top:1px solid var(--line);padding-top:11px}summary{color:var(--accent);padding:4px 0;min-height:34px}.group{margin:8px 0 14px}.group .sub{margin:0 0 6px}.chips{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0}.chips button{font-size:.875rem;min-height:39px}.contracts{margin:8px 0;padding-left:24px}.contracts li{margin-bottom:6px}.contracts button{text-align:left}.source{display:inline-block;margin-top:8px;font-size:.9rem}footer{margin-top:22px;padding-top:12px;border-top:1px solid var(--line);color:var(--dim)}@media(max-width:550px){.fields{grid-template-columns:1fr auto}.fields label:first-child{grid-column:1/-1}.switch button{flex:1}.filters,article{padding:13px}} 
+
+.category{padding:0;background:#13212b;border:1px solid #355360;border-radius:9px;margin:0;overflow:hidden}
+.category .category-heading{list-style:none;display:flex;gap:12px;align-items:center;margin:0;padding:14px 16px;min-height:55px;color:var(--ink);font-weight:700;letter-spacing:.02em}
+.category-heading::-webkit-details-marker{display:none}
+.category-heading::before{content:'';height:8px;width:8px;border-right:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(-45deg);margin:0 5px 2px 0;flex:none}
+.category[open]>.category-heading::before{transform:rotate(45deg);margin-bottom:5px}
+.category-heading:hover{background:#1a2e39}
+.category-heading:focus-visible{outline-offset:-4px}
+.category-count{margin-left:auto;color:var(--dim);font-size:.875rem;font-weight:500;white-space:nowrap}
+.category-items{display:grid;gap:8px;padding:10px 12px 12px;border-top:1px solid var(--line)}
+.category-items article{border-radius:7px}
+@media(max-width:550px){.category-items{padding:7px}.category .category-heading{padding-inline:12px}}
+article .payout{color:#9aebce;font-size:.9rem;font-weight:600}</style><style id="beacon-wide-desktop">
+@media (min-width:1200px) and (hover:hover) and (pointer:fine) {
+ main{width:100%;max-width:none;padding-inline:clamp(20px,2.15vw,52px)}
+ .fields{grid-template-columns:minmax(0,1fr) minmax(190px,16rem) auto}
+ #results{grid-template-columns:repeat(auto-fit,minmax(min(100%,34rem),1fr));align-items:start}
+ #results>article{min-width:0}
+ #results>.empty{grid-column:1/-1}
+ #results:has(>.category){grid-template-columns:repeat(auto-fit,minmax(min(100%,33rem),1fr))}
+ #results>.category:only-child{grid-column:1/-1}
+ #results>.category:only-child .category-items{grid-template-columns:repeat(auto-fit,minmax(min(100%,32rem),1fr));align-items:start}
+}
+
+@media (min-width:551px) and (max-width:1199px) and (orientation:portrait) and (hover:hover) and (pointer:fine) {
+  main{max-width:none;padding-inline:clamp(14px,2vw,24px)}
+  #results{grid-template-columns:minmax(0,1fr)}
+}
+</style><style>
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+header{margin-bottom:20px}h1{margin-bottom:0}.search-field{align-self:end}
+.blueprint-missions{padding:0;margin:10px 0 0;list-style:none}
+.blueprint-missions>li{border-top:1px solid var(--line);padding:9px 0 4px}
+.route{color:var(--dim);font-size:.875rem;margin:0!important}
+.system-name{color:var(--accent);font-weight:700}
+.mission-link{padding:5px 0;color:var(--ink);background:none;border:0;text-align:left;font-weight:650}
+.mission-link:hover{color:var(--accent);text-decoration:underline}
+[hidden]{display:none!important}
+.fields.no-system{grid-template-columns:minmax(0,1fr) auto}
+.fields.no-system .search-field{grid-column:auto}
+.match-line{font-size:.9rem;color:var(--accent);margin:5px 0}
+#count:empty{display:none}footer details{border-top:0;margin:0}
+</style><style>
+.system-filter{display:grid;gap:6px;font-size:.9rem;color:var(--dim);min-width:0}
+details.system-picker{margin:0;padding:0;border:0;position:relative}
+.system-picker summary{display:flex;justify-content:space-between;align-items:center;gap:12px;list-style:none;border:1px solid #416070;border-radius:7px;background:#0b151e;color:var(--ink);padding:8px 12px;min-height:44px;font-size:1rem}
+.system-picker summary::-webkit-details-marker{display:none}
+.system-picker summary:after{content:'';width:7px;height:7px;border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(45deg);margin-bottom:4px}
+.system-picker[open] summary:after{transform:rotate(225deg);margin-bottom:0}
+.systems{position:absolute;top:calc(100% + 5px);left:0;right:0;z-index:4;display:grid;gap:3px;background:var(--panel);padding:5px;border:1px solid var(--line);border-radius:8px;box-shadow:0 12px 24px #0008}
+.systems button{text-align:left;min-height:42px}
+</style>
+<style id="nexus-startup-card-style">
+.nexus-startup-card{position:fixed;inset:0;z-index:99999;display:grid;place-items:center;background:#080f15;pointer-events:none;animation:nexus-startup-dismiss 2.1s ease forwards}
+.nexus-startup-card img{display:block;width:min(94vw,1200px);height:auto;max-height:76vh;object-fit:contain}
+@keyframes nexus-startup-dismiss{0%,72%{opacity:1;visibility:visible}100%{opacity:0;visibility:hidden}}
+@media(prefers-reduced-motion:reduce){.nexus-startup-card{display:none;animation:none}}
+</style>
+</head><body><div class="nexus-startup-card" aria-hidden="true"><img src="./startup-beacon.png" alt="" width="1548" height="443"></div><main>
+<header><div class="bar"><span>FLIGHT NEXUS / COMPANION</span><span class="badge">STAR CITIZEN · 5.0 LIVE</span></div><h1>Nexus Beacon</h1><button type="button" id="install-beacon" hidden>Install Beacon</button></header>
+<section class="filters" aria-label="Search the catalog"><div class="switch" aria-label="Search mode"><button id="missions" aria-pressed="true">Missions</button><button id="blueprints" aria-pressed="false">Blueprints</button></div><div class="fields"><label class="search-field"><span class="sr-only" id="search-label">Search missions</span><input id="query" type="search" placeholder="Search missions" autocomplete="off" spellcheck="false"></label><div id="system-filter" class="system-filter"><span id="system-label">Star system</span><details id="system" class="system-picker"><summary aria-labelledby="system-label system-value"><span id="system-value">All systems</span></summary><div class="systems" role="group" aria-label="Star systems"><button type="button" data-system="" aria-pressed="true">All systems</button><button type="button" data-system="Stanton" aria-pressed="false">Stanton</button><button type="button" data-system="Pyro" aria-pressed="false">Pyro</button><button type="button" data-system="Nyx" aria-pressed="false">Nyx</button></div></details></div><button id="clear" type="button">Clear</button></div></section>
+<p id="count" class="sub" aria-live="polite"></p><section id="results" aria-label="Search results"></section>
+<footer class="sub"><details><summary>Data &amp; sources</summary><p>Nyx, Pyro and Stanton · 5.0 LIVE.13486822. Catalog counts include released contracts not marked hidden in mobiGlas. Listed rewards are possible drops, not guaranteed. Some contracts assign their location when accepted.</p><p><a href="https://api.star-citizen.wiki/missions?version=5.0.0-LIVE.13486822" target="_blank" rel="noopener">Star Citizen Wiki mission data</a> · <a href="https://everark-sc.com/en/missions?reward=bp" target="_blank" rel="noopener">EverArk contracts</a> · <a href="https://cculadder.com/blueprints/" target="_blank" rel="noopener">CCU Ladder blueprints</a></p><p>Unofficial Star Citizen companion. Pyro and Stanton details also checked against the <a href="https://github.com/StarCitizenWiki/scunpacked-data/tree/95b25badeda29bf307bf35efc8fc0f2e2083e41c" target="_blank" rel="noopener">pinned game-data export</a>.</p></details></footer></main><script src="data-payouts-v13.js"></script><script src="app-payouts-v13.js"></script><script src="/install.js"></script></body></html>

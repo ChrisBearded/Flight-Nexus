@@ -38,7 +38,7 @@ extra=str(root/'companion-deps')
 sys.path.insert(0,extra)
 os.environ['PYTHONPATH']=extra+os.pathsep+os.environ.get('PYTHONPATH','')
 import dashboard as base
-base.VERSION='0.28.1'
+base.VERSION='0.28.2'
 try:
     import ctypes
     hr=ctypes.windll.shell32.SetCurrentProcessExplicitAppUserModelID('FlightNexus.Public')
@@ -75,7 +75,7 @@ try:
     except Exception:
         pass
     app.show('Overview',quiet=True)
-    r.title('Flight Nexus | 0.28.1')
+    r.title('Flight Nexus | 0.28.2')
     from auto_cockpit_theme import install as install_auto
     install_auto(app)
     r.update_idletasks()

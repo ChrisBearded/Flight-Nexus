@@ -40,7 +40,7 @@ with tempfile.TemporaryDirectory(prefix="flightdeck-audit-") as td:
  run(tools["zipalign.exe"],"-f","4",norm,out)
  run(tools["zipalign.exe"],"-c","4",out)
  badging=run(tools["aapt.exe"],"dump","badging",out)
- assert "name='com.flightnexus.flightdeck' versionCode='166' versionName='1.1.47'" in badging
+ assert "name='com.flightnexus.flightdeck' versionCode='167' versionName='1.1.48'" in badging
  with zipfile.ZipFile(out) as z:
   assert z.testzip() is None
   dexdata=z.read("classes.dex")

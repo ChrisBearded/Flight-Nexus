@@ -1,10 +1,10 @@
-# Flight Deck Android public source (v166 / 1.1.47)
+# Flight Deck Android public source (v167 / 1.1.48)
 
 This source corresponds to the exact common-tag unsigned APK, SHA-256
-`38420a96ac0241b02181a367eb4247fbf831bb9085f9076561a987b11ae6fc45`.
+`dc01b8ee926a57fe8bd5dc831b130c602a4babfa136c3bad75020838303f308e`.
 Package: `com.flightnexus.flightdeck`; Android 26+; target SDK 35.
 Only one stable GitHub release tag (such as `v0.28.1`) serves both platforms;
-Android versionCode 166 is independent and monotonic.
+Android versionCode 167 is independent and monotonic.
 
 ## Build and verify
 
@@ -26,7 +26,7 @@ Android versionCode 166 is independent and monotonic.
    here. Both hashes and lengths are in asset-and-source-manifest.json.
    A different asset cannot produce the same reference hash.
 4. Run:
-   `python build.py --sdk C:/path/to/sdk --jdk C:/path/to/jdk --output out/Flight-Deck-v166-unsigned.apk`
+   `python build.py --sdk C:/path/to/sdk --jdk C:/path/to/jdk --output out/Flight-Deck-v167-unsigned.apk`
    The recipe produces a deterministic unsigned, aligned APK. It refuses
    overwrite and mismatched inputs. Official signing uses an existing
    maintainer-controlled app signing key and is not part of the public source
@@ -75,4 +75,4 @@ No private channel fallback, automatic UI cache activation, forced restart or
 app-managed downgrade. Mock transport and JVM verifier checks do not substitute
 for real signed Android device installation or live GitHub TLS testing.
 
-The three unreferenced visual QA HTML pages remain excluded. Compared with clean public v164, only Android manifest, bundled cargo HTML and compiled native code (bundled UI version) differ. The collapsible crate capacity guide uses actual feasible empty-grid counts for all seven sizes; contracts and placed cargo are unaffected. Counts are estimates, not global packing maxima.
+The three unreferenced visual QA HTML pages remain excluded. The Ironclad, Ironclad Assault and Polaris show paired main grids in Top and 3D views with a schematic non-cargo divider. Capacity guide and placement rules remain available.

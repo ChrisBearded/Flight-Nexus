@@ -10,7 +10,7 @@ using System.Windows.Forms;
 using System.Text;
 
 class PublicLauncher {
- const string Tag="v0.28.1";
+ const string Tag="v0.28.2";
  const string WrapperSha="@WRAPPER_SHA@";
  const string ConfigSha="@CONFIG_SHA@";
  const string AdapterSha="@ADAPTER_SHA@";

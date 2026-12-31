@@ -6,7 +6,7 @@ import java.util.HashMap;
 import java.util.Map;
 /** Bundled-only UI in the public stable build. Old private signed caches and keys are intentionally not read. */
 final class DeckInterfaceUpdates {
-  static final int BUNDLED=166;
+  static final int BUNDLED=167;
   DeckInterfaceUpdates(Activity a){}
   int version(){return BUNDLED;}
   static boolean allowed(String name){return PublicStableVerifier.allowed(name);}

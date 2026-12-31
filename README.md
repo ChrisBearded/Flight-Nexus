@@ -13,10 +13,10 @@ the included desktop tools independently.
 
 ## Download Flight Nexus
 
-**[Download Windows Setup v0.28.1](https://github.com/ChrisBearded/Flight-Nexus/releases/download/v0.28.1/Flight-Nexus-Setup-v0.28.1.exe)** · 515 MB  
-**[Download Flight Deck for Android v1.1.47](https://github.com/ChrisBearded/Flight-Nexus/releases/download/v0.28.1/Flight-Deck-v166-15109c4770216300b9afcd3727f3e09c0.apk)** · 6.39 MB
+**[Download Windows Setup v0.28.2](https://github.com/ChrisBearded/Flight-Nexus/releases/download/v0.28.2/Flight-Nexus-Setup-v0.28.2.exe)** · 515 MB  
+**[Download Flight Deck for Android v1.1.48](https://github.com/ChrisBearded/Flight-Nexus/releases/download/v0.28.2/Flight-Deck-v167-93678e42816a7cd2c91d0f96fba4afd0.apk)** · 6.39 MB
 
-[Release notes, update packages, checksums and notices](https://github.com/ChrisBearded/Flight-Nexus/releases/tag/v0.28.1)
+[Release notes, update packages, checksums and notices](https://github.com/ChrisBearded/Flight-Nexus/releases/tag/v0.28.2)
 
 ### First-time setup
 
@@ -51,7 +51,7 @@ For future releases, the Windows sidebar notifies you when an authenticated upda
 | Voice Command | Local voice command recognition and configurable game controls. |
 | Flight Assistant | Search and route to supported destinations using the game navigation interface. |
 | Flight Deck MFD | Phone and tablet cockpit controls, supported telemetry, camera views, AFK reminder and cargo manifest. |
-| Nexus Cargo Organizer | Ship-specific cargo grids, 2D/3D planning, color-coded resources and independent delivery contracts, with per-contract auto-organize. Available in desktop Tools and Flight Deck. |
+| Nexus Cargo Organizer | Ship-specific cargo grids, 2D/3D planning, capacity guides, combined divided-grid views, color-coded resources and independent delivery contracts, with per-contract auto-organize. Available in desktop Tools and Flight Deck. |
 | Nexus Hangar | External ship loadout and 3D ship viewer. |
 | Nexus Beacon | External mission and blueprint reward search across Stanton, Pyro and Nyx. |
 
@@ -62,8 +62,8 @@ of the game's internal disconnect timer.
 
 ## Tools
 
-- [Nexus Hangar](https://nexus-hangar-guest.fabledhaven2048.chatgpt.site/) — ship loadouts.
-- [Nexus Beacon](https://nexus-beacon.fabledhaven2048.chatgpt.site/) — missions and blueprint rewards.
+- [Nexus Hangar](https://nexus-hangar.fabledhaven2048.chatgpt.site/) — ship views and loadouts; [public UI patch](apps/nexus-hangar/README.md).
+- [Nexus Beacon](https://nexus-beacon.fabledhaven2048.chatgpt.site/) — missions and blueprint rewards; [first-party source](apps/nexus-beacon/README.md).
 - Nexus Cargo Organizer — bundled desktop tool and Flight Deck Manifest.
 
 ## Updates and support

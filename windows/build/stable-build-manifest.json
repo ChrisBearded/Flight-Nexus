@@ -1,35 +1,39 @@
 {
-  "tag": "v0.28.1",
-  "sequence": 2,
-  "archive": "Flight-Nexus-v0.28.1-win64.zip",
-  "archive_bytes": 538115671,
+  "archive": "Flight-Nexus-v0.28.2-win64.zip",
+  "archive_bytes": 538117490,
   "archive_files": 2,
-  "archive_sha256": "4dd89761bf04753a0af6c5ad949d33d5ded94b941b67134a0def4bd46684635c",
-  "archive_unpacked_bytes": 540507532,
+  "archive_sha256": "148c40c83cc4e501a66ce9205c4732774e52528d8e5980457be247e052d0a17d",
+  "archive_unpacked_bytes": 540510694,
   "base_archive_sha256": "79700e3797d46bb79a16924e940a1115b3eb500be9abc71b0dfdb94341f1fb25",
   "base_payload_sha256": "7349e17b3c69cc6455a79906777416d402d3ac1a9dd4493220fd2dce1f10f1af",
+  "combined_cargo_grids": true,
   "entrypoint": "Flight Nexus.exe",
+  "immutable_v0280_bootstrap_unchanged": true,
+  "large_profile_bootstrap_upgrade_pending": true,
   "payload_files": 9527,
-  "payload_sha256": "2951df6b38326e56106f40ad057d718553087c44870971d0d4c17620b2146d06",
+  "payload_sha256": "1fa743cb36959cef323841abc41d58edeed3345f75a7eedac904fb4a0a5da14b",
+  "sequence": 3,
   "source_changes": {
+    "app/assets/nexus-cargo-organizer.html": {
+      "after": "733281b3cea83cdc699a13fd66731a04a8ad3a61649cccd815d77480c5c59cf4",
+      "before": "963cd94274047ca9299f7f0aceedac3449b2685c668c313c46d093a511e1c8cc"
+    },
     "app/dashboard.py": {
-      "after": "50483dd268b7f21d2e9e2da20ce588b0edc0c512d67e2d6fc52b2d0d48e8ed3a",
+      "after": "6c4c61e6918688c4e927addb90582cd60f702b3a56cb8d9ee7d161846b420de5",
       "before": "78738d558fe9e8cd7f4f74bd31bfadf559b6b0e421ad302e75d63514360e3697"
     },
     "app/launch_candidate.py": {
-      "after": "de83d11e5c0b3af4ca15083ae243f599b898c03ac7c47cd665c10261a8c0f232",
+      "after": "f0b33bcbf69587895b69f52732e066d2c9b176576261b2366570230a37deff60",
       "before": "eb0378f17bcab436acdcd30f0c55f88b3b2c37816899f3935349d03c80e7a1dd"
     },
     "app/updates_hotfixes_preview.py": {
-      "after": "9934ab8b24de12ab81e2a3f3f541e79a5ba90d5326480d4d60b575feed4be5c7",
+      "after": "d4fd100d79eb228af658489c6fed862e772573088033c1f60529b8e3f8a902de",
       "before": "9a76ab93607e58efefd9b3935296a09538d36e4dbd46be34bfb9e719f733e9cc"
     }
   },
+  "tag": "v0.28.2",
   "unsigned": true,
-  "wrapper_bytes": 540507239,
-  "wrapper_sha256": "79e9a05e067cb01327be7d7b430b1cde4a547f765f6bbb1ca2fa3770cfdcd844",
-  "wrapper_source_sha256": "4d54119aac82a155882c3d2223f464bd7119698bdfa5939f63f76e046f577db6",
-  "immutable_v0280_bootstrap_unchanged": true,
-  "large_profile_bootstrap_upgrade_pending": true,
-  "shared_features_unchanged": true
+  "wrapper_bytes": 540510401,
+  "wrapper_sha256": "aa563102ae5be77b0b6f89c2470e00fb6badcad3c4276694c4f03c02c5d55a94",
+  "wrapper_source_sha256": "539ca7e3d01b44e8a3fe8d656810ee9dae19a0e111455287310af3e233a3d6c9"
 }
