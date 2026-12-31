@@ -94,7 +94,7 @@ class Dashboard:
         for title in ['Overview']+[m['name'] for m in modules]+['Settings']:
             button=self.button(side,title,lambda t=title:self.show(t),nav=True)
             button.pack(fill='x',padx=10,pady=3); self.nav[title]=button
-        self.label(side,'FLIGHT NEXUS 0.28.2',9,MUTED,True).pack(side='bottom',anchor='w',padx=20,pady=19)
+        self.label(side,'FLIGHT NEXUS 0.28.3',9,MUTED,True).pack(side='bottom',anchor='w',padx=20,pady=19)
         self.body=tk.Frame(root,bg=BG); self.body.pack(side='left',fill='both',expand=True,padx=26,pady=24)
         self.show('Overview',quiet=True)
     def label(self,parent,text,size=11,color=TEXT,bold=False,**kwargs):

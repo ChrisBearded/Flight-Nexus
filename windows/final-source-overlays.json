@@ -121,8 +121,8 @@
   },
   {
     "entry": "android-secure-test/universal_bindings.py",
-    "bytes": 5507,
-    "sha256": "b1e18b1f338850e17690bcea2e80ea1cff42d5ee78bb722c37196c748273d85d"
+    "bytes": 5659,
+    "sha256": "56d134cdd0356eab5146cfa0dcf7cfeadd609c4ea0f6179aee538e437219c8a7"
   },
   {
     "entry": "android-secure-test/universal_digital.py",
@@ -187,7 +187,7 @@
   {
     "entry": "app/dashboard.py",
     "bytes": 9534,
-    "sha256": "6c4c61e6918688c4e927addb90582cd60f702b3a56cb8d9ee7d161846b420de5"
+    "sha256": "bd133d7df27dbe7d39f3ca3d6502ee9e2cc7a32bcd0e0cd2af8411e9e56510c3"
   },
   {
     "entry": "app/deck_joystick_bindings.py",
@@ -266,13 +266,13 @@
   },
   {
     "entry": "app/flightdeck_setup_nexus_v62.py",
-    "bytes": 23162,
-    "sha256": "1981bbff0fa2887e8a88fdb7e6a12fa76fe70ee2ad93b84b3473e3630419e959"
+    "bytes": 23361,
+    "sha256": "8988c32ca1972a4755affd8dc95f141692a3eb3b4e69e5cc22ad581a384303c4"
   },
   {
     "entry": "app/flightdeck_setup_v60.py",
-    "bytes": 27053,
-    "sha256": "b1d99d376f892f2f2a79990b6194e077f5af9e5e0b343558d7eebe9551f8e627"
+    "bytes": 28127,
+    "sha256": "fd8509278be2ce42c9ed8d55ebb4e2f65beb536960973be8ceaffad4a4c79857"
   },
   {
     "entry": "app/flight_nexus_owner_head_v26.py",
@@ -442,7 +442,7 @@
   {
     "entry": "app/launch_candidate.py",
     "bytes": 4238,
-    "sha256": "f0b33bcbf69587895b69f52732e066d2c9b176576261b2366570230a37deff60"
+    "sha256": "d90da11e36be2ea1eb2f28c44d1adc1a7dce9226e468303aecba6208fc171681"
   },
   {
     "entry": "app/live_palette.py",
@@ -616,8 +616,8 @@
   },
   {
     "entry": "app/universal_bindings.py",
-    "bytes": 5507,
-    "sha256": "b1e18b1f338850e17690bcea2e80ea1cff42d5ee78bb722c37196c748273d85d"
+    "bytes": 5659,
+    "sha256": "56d134cdd0356eab5146cfa0dcf7cfeadd609c4ea0f6179aee538e437219c8a7"
   },
   {
     "entry": "app/universal_ui.py",
@@ -626,8 +626,8 @@
   },
   {
     "entry": "app/updates_hotfixes_preview.py",
-    "bytes": 10345,
-    "sha256": "d4fd100d79eb228af658489c6fed862e772573088033c1f60529b8e3f8a902de"
+    "bytes": 10537,
+    "sha256": "0c90e3c2c4c223cef68408e4f96324c1a8fffaaea1ff11bbb14135f1053c6217"
   },
   {
     "entry": "app/visual_chrome_v2.py",
@@ -1148,5 +1148,15 @@
     "entry": "app/assets/original_abstract_banners/asset_manifest.json",
     "bytes": 4616,
     "sha256": "cfe20e6909d914f46403c1debbe13bc97fbf6aa242f308be305f9ef69c4ae0dc"
+  },
+  {
+    "entry": "app/bridge_runtime.py",
+    "bytes": 5905,
+    "sha256": "d013ab3d0f9160a7ccb087ee447e06affa58af1eaaed0bafb5e67138f204d7ad"
+  },
+  {
+    "entry": "app/bridge_runtime_entry.py",
+    "bytes": 702,
+    "sha256": "7ae4442687d8e59018ac37eb0272194d6a1c70c5a293063fb2fb0161aca6f645"
   }
 ]

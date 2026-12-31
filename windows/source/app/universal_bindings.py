@@ -82,3 +82,7 @@ class Router:
                 return self.output.tap(*b[1:],hold=.55 if action=='SCM / NAV' else .08)
             return bool(self.digital and self.digital(b,.55 if action=='SCM / NAV' else .08))
         except (OSError,ValueError,AttributeError,TypeError):return False
+
+
+# Compatibility constant required by the bundled v60 bridge.
+DUAL_PARTIAL='Landing Gear sent; VTOL not confirmed. Verify in cockpit before retrying.'

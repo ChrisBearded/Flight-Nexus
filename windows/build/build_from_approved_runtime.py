@@ -76,6 +76,6 @@ if __name__=="__main__":
  p.add_argument("--wrapper",type=pathlib.Path,required=True)
  p.add_argument("--csc",type=pathlib.Path,required=True)
  p.add_argument("--out",type=pathlib.Path,required=True)
- p.add_argument("--tag",default="v0.28.2")
+ p.add_argument("--tag",default="v0.28.3")
  a=p.parse_args()
  build(a.runtime,a.runtime_sha256,a.source,a.source_manifest,a.wrapper,a.csc,a.out,a.tag)

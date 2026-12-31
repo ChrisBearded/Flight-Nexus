@@ -2,6 +2,7 @@
 import ipaddress,json,os,socket,subprocess,sys,threading,time,re
 from pathlib import Path
 from dataclasses import dataclass
+from bridge_runtime import prepare_bridge_runtime
 PRIVATE=tuple(ipaddress.IPv4Network(x) for x in ('10.0.0.0/8','172.16.0.0/12','192.168.0.0/16'))
 FLAG=getattr(subprocess,'CREATE_NO_WINDOW',0)
 def ps(code,timeout=15):
@@ -163,11 +164,16 @@ def windows_process_birth():
         raise c.WinError(c.get_last_error())
     return (created.dwHighDateTime<<32)|created.dwLowDateTime
 class Setup:
-    def __init__(self,profile,bridge,port=8767,exe=None,detect=detect_home,ready=firewall_ready,approve=request_firewall,busy=None,spawn=subprocess.Popen,detect_remote=detect_tail,remote_ready=tail_ready,remote_approve=request_tail):
+    def __init__(self,profile,bridge,port=8767,exe=None,detect=detect_home,ready=firewall_ready,approve=request_firewall,busy=None,spawn=subprocess.Popen,detect_remote=detect_tail,remote_ready=tail_ready,remote_approve=request_tail,runtime_prepare=prepare_bridge_runtime):
         self.profile=Path(profile);self.bridge=Path(bridge);self.port=port;self.exe=Path(exe or sys.executable)
+        self.source_exe=self.exe;self.runtime_prepare=runtime_prepare;self._runtime_ready=False
         self.detect=detect;self.ready=ready;self.approve=approve;self.busy=busy;self.spawn=spawn
         self.child=None;self.home=None;self.tail=None;self.detect_remote=detect_remote;self.remote_ready=remote_ready;self.remote_approve=remote_approve;self.lock=threading.RLock();self.closing=False
         self.config=self.profile/'flightdeck_setup.json'
+    def _ensure_runtime(self):
+        if not self._runtime_ready:
+            self.exe=Path(self.runtime_prepare(self.source_exe))
+            self._runtime_ready=True
     def remote_enabled(self):
         try:return json.loads(self.config.read_text(encoding="utf8")).get("tailnet") is True
         except (OSError,ValueError,AttributeError):return False
@@ -197,6 +203,7 @@ class Setup:
         with self.lock:
             if self.closing:raise ValueError('Flight Nexus is closing.')
             if self.running():return 'Companion running'
+            self._ensure_runtime()
             self.home=self.detect()
             if self.home.category=="Public" and not (self.public_approved(self.home) or (allow_permission and allow_public)):
                 raise ValueError("Public profile detected. Enable on this trusted home LAN and approve Windows permission; no profile change is needed.")
@@ -228,7 +235,9 @@ class Setup:
             for attempt in range(3):
                 if self.closing:raise ValueError('Flight Nexus is closing.')
                 started=time.time()
-                argv=[str(self.exe),'-B','-u',str(self.bridge),'--no-initial-qr','--bind',self.home.ip,'--port',str(self.port),'--profile',str(self.profile)]
+                entry=self.bridge.parent.parent/'app'/'bridge_runtime_entry.py'
+                if not entry.is_file():raise ValueError('Flight Deck bridge entry point is missing; repair the app installation.')
+                argv=[str(self.exe),'-I','-S','-B','-u',str(entry),'--no-initial-qr','--bind',self.home.ip,'--port',str(self.port),'--profile',str(self.profile)]
                 argv+=['--manual-home-network',self.home.network]
                 if os.name=='nt':argv+=['--owner-pid',str(os.getpid()),'--owner-created',str(windows_process_birth())]
                 if self.tail:argv+=['--tailnet-address',self.tail.ip]
@@ -256,6 +265,7 @@ class Setup:
         with self.lock:
             if self.closing:raise ValueError('Flight Nexus is closing.')
             if not self.enabled():raise ValueError('Flight Deck is disabled. Select Enable / repair first.')
+            self._ensure_runtime()
             home=self.detect()
             if home.category=='Public' and not self.public_approved(home):
                 raise ValueError('Network permission changed. Select Enable / repair.')
@@ -276,6 +286,7 @@ class Setup:
         with self.lock:
             if self.closing:raise ValueError('Flight Nexus is closing.')
             if not self.enabled():return True
+            self._ensure_runtime()
             home=self.detect()
             if home.category=='Public' and not self.public_approved(home):return True
             if remote and not self.remote_enabled():return True
@@ -351,3 +362,14 @@ class Setup:
             # The startup worker checks closing after consent and stops any owned child.
             threading.Thread(target=self.stop,daemon=True).start()
 
+
+
+def resume_home_connection(setup):
+    """Resume only the saved route; ask once before provisioning a new local rule."""
+    if setup.remote_enabled():
+        return setup.start(False)
+    if not setup.enabled() and setup.config.exists():
+        return None
+    if setup.repair_needs_consent(False):
+        return ('flightdeck-repair-consent', False)
+    return setup.start(False, remote=False)

@@ -13,10 +13,10 @@ the included desktop tools independently.
 
 ## Download Flight Nexus
 
-**[Download Windows Setup v0.28.2](https://github.com/ChrisBearded/Flight-Nexus/releases/download/v0.28.2/Flight-Nexus-Setup-v0.28.2.exe)** · 515 MB  
-**[Download Flight Deck for Android v1.1.48](https://github.com/ChrisBearded/Flight-Nexus/releases/download/v0.28.2/Flight-Deck-v167-93678e42816a7cd2c91d0f96fba4afd0.apk)** · 6.39 MB
+**[Download Windows Setup v0.28.3](https://github.com/ChrisBearded/Flight-Nexus/releases/download/v0.28.3/Flight-Nexus-Setup-v0.28.3.exe)** · 515 MB
+**[Download Flight Deck for Android v1.1.48](https://github.com/ChrisBearded/Flight-Nexus/releases/download/v0.28.3/Flight-Deck-v167-93678e42816a7cd2c91d0f96fba4afd0.apk)** · 6.39 MB
 
-[Release notes, update packages, checksums and notices](https://github.com/ChrisBearded/Flight-Nexus/releases/tag/v0.28.2)
+[Release notes, update packages, checksums and notices](https://github.com/ChrisBearded/Flight-Nexus/releases/tag/v0.28.3)
 
 ### First-time setup
 

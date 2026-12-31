@@ -117,6 +117,8 @@ class SetupNexus(Previous):
         notes.tag_configure('category',font=('Segoe UI',11,'bold'),foreground=base.CYAN,spacing1=10,spacing3=3)
         def line(text,tag=None):
             notes.insert('end',text+'\n',tag or ())
+        line('0.28.3 | Local connection reliability','title')
+        line('Stable firewall identity across updates and local-only first-run consent; Windows network profiles are unchanged.')
         line('0.28.2 | Paired Flight Deck update','title')
         line('Cargo Organizer: combined 2D and 3D grids for the Ironclad, Ironclad Assault and Polaris.')
         line('Beta 43 | Cargo, Flight Assistant and Flight Deck','title')

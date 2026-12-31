@@ -160,7 +160,9 @@ class SetupNexus(current.Nexus):
         self._mount_workspace_refresh()
         self.deck_job=root.after(500,self.tick_deck)
 
-        if setup.enabled():self.run_deck(lambda:setup.start(False))
+        if setup.enabled() or not setup.config.exists():
+            from flightdeck_setup_v60 import resume_home_connection
+            self.run_deck(lambda:resume_home_connection(setup))
 
     def _mount_workspace_refresh(self):
         self._refreshing_epic=False
@@ -280,6 +282,7 @@ class SetupNexus(current.Nexus):
         if self.closing:return
         if not confirm_flightdeck_permission(self.root,remote):
             self.deck_status.set('Permission unchanged.')
+            if not self.setup.config.exists():self.setup.save(False,False)
             return
         self.deck_authorization_pending=True
         self.run_deck(lambda:self._repair_deck(remote,True))
