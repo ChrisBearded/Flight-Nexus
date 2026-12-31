@@ -1,4 +1,4 @@
-# Flight Nexus
+# Flight Nexus SC | Star Citizen Companion
 
 **One cockpit ecosystem for Star Citizen.**
 
